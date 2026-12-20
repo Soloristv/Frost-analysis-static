@@ -1,0 +1,832 @@
+
+================ TARGET frostinj 0x140684FCD ================
+addr=0x140684FCD bytes='46726f7374496e6a2e65786546726f73' text='FrostInj.exeFrostInj.exe is missing next to Fros'
+name=aFrostinjExe flags=0x5000D400
+  xref from 0x1400BA3F7 type=1 func=?
+  xref from 0x1400CA136 type=1 func=?
+  xref from 0x1400CAAF9 type=1 func=?
+  xref from 0x1400CBA99 type=1 func=?
+  xref from 0x140250C43 type=1 func=sub_1402483F0
+  xref from 0x140265B99 type=1 func=sub_1402624F6
+
+----- FUNCTION sub_1402483F0 0x1402483F0 -----
+
+----- FUNCTION sub_1402624F6 0x1402624F6 -----
+void __fastcall sub_1402624F6(__int64 a1)
+{
+  signed __int64 v1; // rax
+  void *v2; // rsp
+  __int64 v4; // r14
+  char v5; // bl
+  unsigned __int64 v6; // rax
+  _QWORD *v7; // rcx
+  _QWORD v8[388]; // [rsp+FD8h] [rbp-1360h] BYREF
+
+  v2 = alloca(v1);
+  switch ( (unsigned __int8)sub_14050C2BC() )
+  {
+    case 0u:
+      if ( *(_DWORD *)(a1 + 48) != 0 )
+        sub_140650A20("internal error: entered unreachable code: unexpected stage", 117, &stru_140CC0488);
+      v4 = sub_14050C021(*(_QWORD *)(a1 + 40));
+      v5 = ((__int64 (__rust *)(__int64))((char *)&qword_1401A7048[319] + 7))(a1 + 56);
+      sub_14050C021(v4);
+      if ( v5 != 0 )
+      {
+        switch ( (unsigned __int8)sub_14050C332(a1) )
+        {
+          case 0u:
+            return;
+          case 1u:
+            sub_140511C36(*(_QWORD *)(a1 + 32), a1);
+            v6 = (unsigned __int64)_InterlockedExchangeAdd64((volatile signed __int64 *)a1, 0xFFFFFFFFFFFFFFC0uLL) >> 6;
+            if ( v6 == 1 )
+              goto LABEL_10;
+            if ( v6 == 0 )
+              sub_140650BB0("assertion failed: prev.ref_count() >= 1", 39, &stru_140CC0970);
+            return;
+          case 2u:
+            goto LABEL_10;
+          case 3u:
+            v7 = (_QWORD *)(a1 + 32);
+            goto LABEL_12;
+          default:
+            abort();
+        }
+      }
+      else
+      {
+        LODWORD(v8[0]) = 2;
+        sub_140276C55((_QWORD *)(a1 + 32), (__int64)v8);
+        v8[1] = 0;
+        LODWORD(v8[0]) = 1;
+        sub_140276C55((_QWORD *)(a1 + 32), (__int64)v8);
+LABEL_14:
+        sub_14027CAB5((_QWORD *)a1);
+      }
+      return;
+    case 1u:
+      v7 = (_QWORD *)(a1 + 32);
+LABEL_12:
+      sub_140277F5B(v7);
+      goto LABEL_14;
+    case 2u:
+      return;
+    case 3u:
+LABEL_10:
+      sub_14027A2FF(a1);
+      return;
+    default:
+      abort();
+  }
+}
+
+
+================ TARGET decompiler 0x140686488 ================
+addr=0x140686488 bytes='6465636f6d70696c65722e6578650000' text='decompiler.exe'
+name=aDecompilerExe flags=0x5000D400
+  xref from 0x1400C6DAE type=1 func=sub_1400C6D8C
+  xref from 0x1400C89AE type=1 func=?
+  xref from 0x140250CA3 type=1 func=sub_1402483F0
+  xref from 0x140265BB4 type=1 func=sub_1402624F6
+
+----- FUNCTION sub_1400C6D8C 0x1400C6D8C -----
+_2_doubles __rust sub_1400C6D8C(int a1, int a2)
+{
+  __int64 v2; // rdi
+  __int64 v3; // rbx
+  __int64 v4; // rdi
+  __int64 v5; // rbx
+  __int64 v6; // r15
+  __int64 v7; // rax
+  __int64 v8; // r13
+  __int64 v9; // rbp
+  __int64 v10; // rbx
+  __int64 v11; // rcx
+  char v12; // r8
+  char v13; // dl
+  unsigned int v14; // r14d
+  __int64 v15; // rdi
+  __int64 v16; // r12
+  __int64 v17; // rcx
+  __int64 v18; // rsi
+  __int64 v19; // [rsp+28h] [rbp-C0h]
+  int v20; // [rsp+34h] [rbp-B4h]
+  __int64 v21; // [rsp+38h] [rbp-B0h]
+  __int64 v22; // [rsp+40h] [rbp-A8h]
+  __int64 v23; // [rsp+48h] [rbp-A0h] BYREF
+  __int64 v24; // [rsp+50h] [rbp-98h]
+  __int64 v25; // [rsp+58h] [rbp-90h]
+  __int64 v26; // [rsp+60h] [rbp-88h]
+  __int64 v27; // [rsp+68h] [rbp-80h]
+  __int64 v28; // [rsp+70h] [rbp-78h] BYREF
+  __int64 v29; // [rsp+78h] [rbp-70h]
+  __int64 v30; // [rsp+80h] [rbp-68h]
+  __int64 v31; // [rsp+90h] [rbp-58h] BYREF
+  __int64 v32; // [rsp+98h] [rbp-50h]
+  __int64 v33; // [rsp+A0h] [rbp-48h]
+
+  sub_140484260((unsigned int)&v28, a1, a2, (unsigned int)"decompiler.exe", 14);
+  v2 = v29;
+  sub_1402BAFB0(&v23, v29, v30);
+  v3 = v24;
+  sub_1402B9610(&v31, v24, v25);
+  if ( !__OFSUB__(-v23, 1) )
+    sub_1402BBDDE(v23, v3, 1, 1);
+  sub_1402BBDDE(v28, v2, 1, 1);
+  sub_1400C686D((__int64)&v28);
+  v4 = v28;
+  v5 = v29;
+  v6 = v29 + 32 * v30;
+  if ( v30 == 0 )
+  {
+    v18 = v32;
+    v17 = v29;
+    goto LABEL_20;
+  }
+  v22 = v28;
+  v19 = v32;
+  v27 = v33;
+  v21 = v29;
+  v7 = v29;
+  do
+  {
+    v8 = *(_QWORD *)v7;
+    v9 = *(_QWORD *)(v7 + 8);
+    v10 = v7 + 32;
+    if ( *(_QWORD *)(v7 + 16) != 14 )
+      goto LABEL_16;
+    v11 = 0;
+    while ( v11 != 14 )
+    {
+      v12 = *(_BYTE *)(v9 + v11) | (32 * ((unsigned __int8)(*(_BYTE *)(v9 + v11) - 65) < 0x1Au));
+      v13 = aDecompilerExe[v11++];
+      if ( v12 != ((unsigned __int8)v13 | (unsigned __int8)(32 * ((unsigned __int8)(v13 - 65) < 0x1Au))) )
+        goto LABEL_16;
+    }
+    if ( !__OFSUB__(-v8, 1) )
+    {
+      v14 = *(_DWORD *)(v7 + 24);
+      ((void (__rust *)(__int64 *, _QWORD))loc_1400C5E10)(&v23, v14);
+      v15 = v23;
+      if ( !__OFSUB__(-v23, 1) )
+      {
+        v16 = v24;
+        sub_1402B9610(&v28, v24, v25);
+        if ( v30 == v27 )
+        {
+          v26 = v29;
+          v20 = sub_1406458E0(v29, v19, v27);
+          sub_1402BBDDE(v28, v26, 1, 1);
+          sub_1402BBDDE(v15, v16, 1, 1);
+          if ( v20 == 0 )
+            ((void (__rust *)(_QWORD))loc_1400C673B)(v14);
+        }
+        else
+        {
+          sub_1402BBDDE(v28, v29, 1, 1);
+          sub_1402BBDDE(v15, v16, 1, 1);
+        }
+      }
+LABEL_16:
+      sub_1402BBDDE(v8, v9, 1, 1);
+    }
+    v7 = v10;
+  }
+  while ( v10 != v6 );
+  v17 = v6;
+  v4 = v22;
+  v5 = v21;
+  v18 = v19;
+LABEL_20:
+  sub_140089C59(v17, (unsigned __int64)(v6 - v17) >> 5);
+  sub_1402BBDDE(v4, v5, 8, 32);
+  return sub_1402BBDDE(v31, v18, 1, 1);
+}
+
+
+----- FUNCTION sub_1402483F0 0x1402483F0 -----
+
+================ TARGET pipe 0x140685F81 ================
+addr=0x140685F81 bytes='5c5c2e5c706970655c66726f73742d61' text='\\\\.\\pipe\\frost-app-�'
+name= flags=0x0
+
+================ TARGET frostmcp 0x140683020 ================
+addr=0x140683020 bytes='66726f73742d6d6370c0012f006c6f63' text='frost-mcp�\x01/'
+name=unk_140683020 flags=0x9000
+  xref from 0x1400C2E29 type=1 func=sub_1400C2BDA
+
+----- FUNCTION sub_1400C2BDA 0x1400C2BDA -----
+_2_doubles __usercall sub_1400C2BDA@<0:xmm0.8, 8:xmm1.8>(
+        __int64 *a1@<rcx>,
+        __int64 a2@<rdx>,
+        __int64 a3@<r8>,
+        __int64 a4@<r9>)
+{
+  signed __int64 v4; // rax
+  __int128 v5; // xmm6
+  void *v6; // rsp
+  __int16 v9; // ax
+  __int64 v10; // rcx
+  __int16 v11; // bp
+  __int64 v12; // rdx
+  __int64 v13; // rcx
+  __int64 v14; // rax
+  unsigned int v15; // ecx
+  unsigned __int128 v16; // rax
+  __int128 v17; // rdi
+  unsigned __int64 v18; // rcx
+  __int64 v19; // rdi
+  __int64 v20; // r14
+  __int64 v21; // rax
+  __int64 v22; // rsi
+  volatile signed __int64 *v23; // rdi
+  unsigned __int64 v24; // rcx
+  char v25; // dl
+  __int64 v26; // rsi
+  __int64 v27; // r12
+  int v28; // esi
+  __int64 v29; // rbx
+  __int128 v30; // kr1F0_16
+  unsigned __int64 v31; // r14
+  __int64 v32; // rcx
+  __int64 v33; // r15
+  __int64 v34; // rax
+  __int64 v35; // rsi
+  __int64 v36; // rax
+  bool v37; // zf
+  __int64 *v38; // rcx
+  __int64 v39; // rsi
+  __int64 v40; // r14
+  __int64 v41; // rax
+  __int64 v42; // rdx
+  __int64 v43; // rcx
+  __int64 v44; // rbx
+  __int64 v45; // rax
+  __int64 v46; // rsi
+  __int64 v47; // rcx
+  __int64 v48; // rdx
+  __int64 (__fastcall *v49)(); // r12
+  unsigned __int64 v50; // rdi
+  __int64 v51; // rbp
+  __int64 v52; // r13
+  __int64 v53; // r15
+  bool v54; // cl
+  bool v55; // dl
+  __int64 v56; // rbx
+  __int128 v57; // kr200_16
+  unsigned __int8 *v58; // rdi
+  unsigned __int8 *v59; // rax
+  unsigned __int8 *v60; // rsi
+  __int8 v61; // al
+  unsigned __int64 v62; // rax
+  __int128 v63; // xmm0
+  int v64; // eax
+  __int128 v67; // [rsp+10h] [rbp-1228h] BYREF
+  __int64 v68; // [rsp+20h] [rbp-1218h]
+  __int64 *v69; // [rsp+28h] [rbp-1210h]
+  __int64 v70; // [rsp+30h] [rbp-1208h]
+  __int128 *v71; // [rsp+38h] [rbp-1200h] BYREF
+  __int64 (__fastcall *i)(); // [rsp+40h] [rbp-11F8h]
+  _QWORD v73[2]; // [rsp+48h] [rbp-11F0h] BYREF
+  __int128 v74; // [rsp+58h] [rbp-11E0h]
+  unsigned __int64 v75; // [rsp+68h] [rbp-11D0h]
+  __int64 v76; // [rsp+70h] [rbp-11C8h]
+  __int64 v77; // [rsp+78h] [rbp-11C0h] BYREF
+  _BYTE *v78; // [rsp+80h] [rbp-11B8h]
+  unsigned __int64 v79; // [rsp+88h] [rbp-11B0h]
+  __int64 v80; // [rsp+90h] [rbp-11A8h] BYREF
+  __int64 v81; // [rsp+98h] [rbp-11A0h]
+  __int64 v82; // [rsp+A0h] [rbp-1198h]
+  __int64 v83; // [rsp+B0h] [rbp-1188h] BYREF
+  __int64 v84; // [rsp+B8h] [rbp-1180h]
+  unsigned __int64 v85; // [rsp+C0h] [rbp-1178h]
+  char v86; // [rsp+C8h] [rbp-1170h] BYREF
+  __int64 v87; // [rsp+D8h] [rbp-1160h] BYREF
+  __int64 v88; // [rsp+E0h] [rbp-1158h]
+  __int64 v89; // [rsp+E8h] [rbp-1150h]
+  __int128 v90; // [rsp+F8h] [rbp-1140h] BYREF
+  _QWORD v91[76]; // [rsp+108h] [rbp-1130h] BYREF
+  __int128 v92; // [rsp+368h] [rbp-ED0h] BYREF
+  __int128 v93; // [rsp+378h] [rbp-EC0h] BYREF
+  __m256i v94; // [rsp+5C8h] [rbp-C70h] BYREF
+  __int128 v95; // [rsp+5E8h] [rbp-C50h]
+  __int64 v96[79]; // [rsp+820h] [rbp-A18h] BYREF
+  __m256i v97[19]; // [rsp+A98h] [rbp-7A0h] BYREF
+  __int64 v98; // [rsp+CF8h] [rbp-540h]
+  char v99[600]; // [rsp+D00h] [rbp-538h] BYREF
+  _QWORD v100[78]; // [rsp+F58h] [rbp-2E0h] BYREF
+  __int128 v101; // [rsp+11E0h] [rbp-58h]
+  unsigned __int64 v102; // [rsp+1248h] [rbp+10h]
+  unsigned int v103; // [rsp+1250h] [rbp+18h]
+  __QWORD__DWORD v104; // 0:rax.12
+  __QWORD__DWORD v105; // 0:rax.12
+  __QWORD__DWORD v106; // 0:rax.12
+  __QWORD__DWORD v107; // 0:rax.12
+  _2__QWORDs v108; // 0:rax.16
+  _2_doubles v109; // 0:kr50_16.16
+  _2_doubles v110; // 0:kr1D0_16.16
+  _2_doubles v111; // 0:kr1E0_16.16
+  _2_doubles result; // 0:xmm0_8.8,8:xmm1_8.8
+
+  v6 = alloca(v4);
+  v101 = v5;
+  v88 = a3;
+  v89 = a4;
+  sub_1400B76B9(a2);
+  if ( v9 == 0 )
+  {
+    v21 = sub_14047D340(0, 76);
+    if ( v21 != 0 )
+    {
+      v22 = v21;
+      v109 = sub_140645250(v21, "Frost isn't attached to Roblox. Call attach first, or press Inject in Frost.", 76);
+      result._0 = v109._0;
+      result._1 = v109._1;
+      *a1 = 76;
+      a1[1] = v22;
+      a1[2] = 76;
+      a1[6] = 0x8000000000000000uLL;
+      return result;
+    }
+    goto LABEL_78;
+  }
+  v11 = v9;
+  *((_QWORD *)&v93 + 1) = sub_1402E22F9(v10);
+  v14 = sub_140480170(v13, v12)._0;
+  v104 = sub_140480310(v14);
+  v15 = v104._1;
+  v16 = 0x3B9ACA00 * (unsigned __int128)v104._0;
+  *((_QWORD *)&v17 + 1) = *((_QWORD *)&v16 + 1);
+  *(_QWORD *)&v17 = v15;
+  *(_OWORD *)v91 = (v17 + (unsigned __int64)v16) ^ ((unsigned __int64)(unsigned int)MEMORY[0x140EBD00A]() << 20);
+  v97[0].m256i_i64[2] = (__int64)&v93 + 8;
+  v97[0].m256i_i64[3] = (__int64)sub_1402D0630;
+  v97[1].m256i_i64[0] = (__int64)v91;
+  v97[1].m256i_i64[1] = (__int64)sub_1402D05A0;
+  sub_1402BB5D0(&v94.m256i_u64[2], &unk_140CC930A, &v97[0].m256i_u64[2]);
+  v74 = *(_OWORD *)&v94.m256i_u64[2];
+  v75 = v95;
+  v97[0].m256i_i64[2] = 0;
+  MEMORY[0x140EBF3FC](&v97[0].m256i_u64[2]);
+  v18 = 116444736000000000LL - v97[0].m256i_i64[2];
+  if ( v97[0].m256i_i64[2] > 116444736000000000LL )
+    v18 = v97[0].m256i_i64[2] - 116444736000000000LL;
+  if ( v97[0].m256i_i64[2] <= 0x19DB1DED53E7FFFLL )
+  {
+    v97[0].m256i_i64[1] = v18 / 0x989680;
+    v97[0].m256i_i32[4] = 100 * (v18 % 0x989680);
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v97[0].m256i_u32[2],
+      (unsigned int)&unk_140674F10,
+      (__int64)&stru_140685F68);
+  }
+  *(_QWORD *)&v90 = (0x9E3779B97F4A7C15uLL * (1000000000 * (v18 / 0x989680) + 100 * (unsigned int)(v18 % 0x989680)))
+                  ^ (unsigned int)MEMORY[0x140DA78F3]();
+  v97[0].m256i_i64[0] = (__int64)v91;
+  v97[0].m256i_i64[1] = (__int64)sub_1402D0630;
+  sub_1402BB5D0(&v94.m256i_u64[2], &unk_140C01127, v97);
+  v97[0].m256i_i64[0] = (__int64)v73;
+  v97[0].m256i_i64[1] = (__int64)sub_140001D25;
+  v97[0].m256i_i64[2] = (__int64)&v94.m256i_i64[2];
+  v97[0].m256i_i64[3] = (__int64)sub_140001D25;
+  sub_1402BB5D0(&v77, &unk_140CC930A, v97);
+  sub_1402BBDDE(v94.m256i_i64[0], v94.m256i_i64[1], 1, 1);
+  v71 = (__int128 *)a2;
+  sub_1400CFD29((__int64)v97, a2);
+  v19 = v97[0].m256i_i64[1];
+  sub_140484260((unsigned int)&v94, v97[0].m256i_i32[2], v97[0].m256i_i32[4], (unsigned int)"Workspace", 9);
+  v20 = v94.m256i_i64[1];
+  sub_140484260((unsigned int)&v87, v94.m256i_i32[2], v94.m256i_i32[4], (unsigned int)&unk_140683020, 9);
+  sub_1402BBDDE(v94.m256i_i64[0], v20, 1, 1);
+  sub_1402BBDDE(v97[0].m256i_i64[0], v19, 1, 1);
+  sub_140496A90(v97, v88, v89);
+  if ( v97[0].m256i_i32[0] == 2 )
+  {
+    *((_QWORD *)&v90 + 1) = v97[0].m256i_i64[1];
+    *(_QWORD *)&v90 = 2;
+LABEL_30:
+    sub_14008F925(&v90);
+    goto LABEL_31;
+  }
+  sub_140645250(&v90, v97, 624);
+  if ( (_QWORD)v90 == 2 )
+    goto LABEL_30;
+  v69 = a1;
+  sub_140645250(v96, &v90, 624);
+  sub_140645250(v99, &v94, 1224);
+  v97[0].m256i_i64[0] = 0;
+  v98 = 0;
+  if ( LODWORD(v100[0]) != 2 )
+  {
+    while ( 1 )
+    {
+      ((void (__rust *)(__m256i *, _QWORD *))loc_1404990B0)(&v94, v100);
+      if ( v94.m256i_i8[0] == 0 )
+        break;
+      sub_140645250(&v92, &v94.m256i_u64[1], 600);
+      v23 = (volatile signed __int64 *)v92;
+      if ( (_QWORD)v92 != 0 )
+      {
+        sub_140645250(&v94.m256i_u64[1], (char *)&v92 + 8, 592);
+        v94.m256i_i64[0] = (__int64)v23;
+        sub_140485560(&v92, v94.m256i_u32[7], (unsigned int)v95);
+        if ( (_BYTE)v92 != 0 )
+          v24 = 0;
+        else
+          v24 = *((_QWORD *)&v92 + 1);
+        v25 = v24 >= 0x12D;
+        if ( v24 == 300 )
+          v25 = ((_DWORD)v93 != 0) & ~(_BYTE)v92;
+        if ( v25 == 1 )
+        {
+          sub_140485B10(&v92, &v94);
+          v68 = *((_QWORD *)&v92 + 1);
+          v26 = ((__int64 (__rust *)(_QWORD, _QWORD))loc_140494FA0)(*((_QWORD *)&v92 + 1), v93);
+          sub_1402BBDDE(v92, v68, 1, 1);
+          v80 = v26;
+          if ( v26 != 0 )
+            sub_14031C559(&v80);
+        }
+        if ( _InterlockedDecrement64(v23) == 0 )
+          sub_140521D82(v23);
+      }
+      else
+      {
+        sub_14008F9C4((volatile signed __int64 **)&v92);
+      }
+      if ( LODWORD(v100[0]) == 2 )
+        goto LABEL_29;
+    }
+    if ( LODWORD(v100[0]) != 2 )
+      sub_140088B65(v100);
+    v100[0] = 2;
+  }
+LABEL_29:
+  sub_14008EA4B(v97);
+  a1 = v69;
+  if ( (_QWORD)v90 == 2 )
+    goto LABEL_30;
+LABEL_31:
+  v27 = v88;
+  v28 = v89;
+  v94.m256i_i64[0] = (__int64)&v77;
+  v94.m256i_i64[1] = (__int64)sub_140001D25;
+  sub_1402BB5D0(v97, &unk_140685A0B, &v94);
+  v29 = v97[0].m256i_i64[1];
+  sub_140484260((unsigned int)&v80, v27, v28, v97[0].m256i_i32[2], v97[0].m256i_i64[2]);
+  sub_1402BBDDE(v97[0].m256i_i64[0], v29, 1, 1);
+  sub_1400A1157(
+    (__int64)&v94,
+    (__int64)"\n"
+             "if not isfolder('frost-mcp') then makefolder('frost-mcp') end\n"
+             "local __ok, __res = xpcall(__body, function(e)\n"
+             "\tlocal lines = {}\n"
+             "\tfor line in string.gmatch(debug.traceback(), '[^\\n]+') do\n"
+             "\t\tif not string.find(line, '[string \"\"]', 1, true) then lines[#lines + 1] = line end\n"
+             "\tend\n"
+             "\treturn tostring(e) .. '\\n' .. table.concat(lines, '\\n')\n"
+             "end)\n"
+             "local __enc, __json = pcall(function() return __HS:JSONEncode({ ok = __ok, value = __ok and __ser(__res, 0,"
+             " {}, __DEPTH__) or tostring(__res) }) end)\n"
+             "if not __enc then __json = __HS:JSONEncode({ ok = false, value = 'the result could not be encoded: ' .. tos"
+             "tring(__json) }) end\n"
+             "writefile('frost-mcp/__TOKEN__.json', __json)\n",
+    663,
+    byte_140685CAA,
+    9u,
+    v78,
+    v79);
+  v30 = *(_OWORD *)&v94.m256i_u64[1];
+  v108 = sub_1402CF160(v103, v97);
+  v31 = v108._1;
+  if ( (__int64)v108._1 < 0 )
+  {
+    v32 = 0;
+    goto LABEL_33;
+  }
+  v70 = v27;
+  if ( v108._1 != 0 )
+  {
+    v33 = v108._0;
+    v34 = sub_14047D340(0, v108._1);
+    if ( v34 == 0 )
+    {
+      v32 = 1;
+LABEL_33:
+      sub_14064F081(v32, v31);
+    }
+    v35 = v34;
+    sub_140645250(v34, v33, v31);
+    sub_1400A1157((__int64)&v90, v30, *((__int64 *)&v30 + 1), byte_140685CB3, 9u, (_BYTE *)v35, v31);
+  }
+  else
+  {
+    sub_1400A1157((__int64)&v90, v30, *((__int64 *)&v30 + 1), byte_140685CB3, 9u, (_BYTE *)1, 0);
+    v35 = 1;
+    v31 = 0;
+  }
+  v97[0].m256i_i64[0] = (__int64)&stru_140678DF8;
+  v97[0].m256i_i64[1] = (__int64)sub_1402BCDF3;
+  v97[0].m256i_i64[2] = (__int64)&v86;
+  v97[0].m256i_i64[3] = (__int64)sub_1402BCDF3;
+  v97[1].m256i_i64[0] = (__int64)&v90;
+  v97[1].m256i_i64[1] = (__int64)sub_140001D25;
+  sub_1402BB5D0(&v83, &unk_140685CBC, v97);
+  sub_1402BBDDE(v90, *((_QWORD *)&v90 + 1), 1, 1);
+  sub_1402BBDDE(v31, v35, 1, 1);
+  sub_1402BBDDE(v94.m256i_i64[0], v30, 1, 1);
+  sub_140484260((unsigned int)&v94, *((_QWORD *)v71 + 9), *((_QWORD *)v71 + 10), (unsigned int)"Logs.log", 8);
+  sub_1402EDE2F(v97, &v94);
+  v36 = 0;
+  v37 = v97[0].m256i_i64[0] == 2;
+  v38 = &v97[0].m256i_i64[1];
+  if ( v97[0].m256i_i64[0] != 2 )
+    v38 = &v97[1].m256i_i64[3];
+  LOBYTE(v36) = v97[0].m256i_i64[0] == 2;
+  v39 = *v38;
+  v97[0].m256i_i64[0] = v36;
+  v97[0].m256i_i64[1] = v39;
+  if ( v37 )
+  {
+    sub_14031C559(&v97[0].m256i_u64[1]);
+    v39 = 0;
+  }
+  v40 = v84;
+  v41 = sub_1400CFC74(v84, v85, v11);
+  v44 = v70;
+  if ( v41 != 0 )
+  {
+    v97[0].m256i_i64[0] = v41;
+    v45 = sub_14047D340(0, 76);
+    if ( v45 != 0 )
+    {
+      v46 = v45;
+      sub_140645250(v45, "Frost isn't attached to Roblox. Call attach first, or press Inject in Frost.", 76);
+      sub_14031C559(v97);
+      *a1 = 76;
+      a1[1] = v46;
+      a1[2] = 76;
+      a1[6] = 0x8000000000000000uLL;
+      sub_1402BBDDE(v83, v40, 1, 1);
+      sub_1402BBDDE(v80, v81, 1, 1);
+      v47 = v87;
+      v48 = v44;
+LABEL_76:
+      sub_1402BBDDE(v47, v48, 1, 1);
+      sub_1402BBDDE(v77, v78, 1, 1);
+      v110 = sub_1402BBDDE(v73[0], v73[1], 1, 1);
+      result._0 = v110._0;
+      result._1 = v110._1;
+      return result;
+    }
+LABEL_78:
+    sub_14064F081(1, 76);
+  }
+  v75 = v39;
+  v76 = v40;
+  v69 = a1;
+  v105 = sub_140480170(v43, v42);
+  v49 = (__int64 (__fastcall *)())v105._0;
+  v97[2].m256i_i16[4] = 0;
+  v97[0].m256i_i8[0] = 0;
+  v97[1].m256i_i64[3] = 8;
+  v97[2].m256i_i64[0] = 0;
+  memset(&v97[1], 0, 24);
+  v50 = v102 / 0x3E8;
+  v51 = 1000000 * (unsigned int)(v102 % 0x3E8);
+  v52 = v81;
+  v53 = v82;
+  LODWORD(v68) = v105._1;
+  for ( i = (__int64 (__fastcall *)())v105._0; ; v49 = i )
+  {
+    while ( 1 )
+    {
+      v106 = sub_140480310(v49);
+      v54 = v106._1 < (unsigned int)v51;
+      v55 = v106._0 < v50;
+      if ( v106._0 == v50 )
+        v55 = v54;
+      if ( !v55 )
+      {
+LABEL_75:
+        ((void (__rust *)(_QWORD, __int64))loc_1404972D0)(0, 120000000);
+        sub_1400B733A(v94.m256i_i64, *((_QWORD *)v71 + 9), *((_QWORD *)v71 + 10), v75);
+        v91[0] = v94.m256i_i64[2];
+        v90 = *(_OWORD *)v94.m256i_i8;
+        sub_1402BBDDE(0, 8, 8, 24);
+        v97[2].m256i_i64[0] = v91[0];
+        *(_OWORD *)&v97[1].m256i_u64[2] = v90;
+        v107 = sub_140480310(v49);
+        *(_OWORD *)v97[1].m256i_i8 = 0x3E8 * (unsigned __int128)v107._0 + (unsigned int)v107._1 / 0xF4240uLL;
+        qmemcpy(v69, v97, 80);
+        sub_1402BBDDE(v83, v76, 1, 1);
+        sub_1402BBDDE(v80, v52, 1, 1);
+        v47 = v87;
+        v48 = v70;
+        goto LABEL_76;
+      }
+      ((void (__rust *)(_QWORD, __int64))loc_1404972D0)(0, 40000000);
+      ((void (__rust *)(__m256i *, __int64, __int64))loc_1404975B0)(&v94, v52, v53);
+      v56 = v94.m256i_i64[0];
+      if ( !__OFSUB__(-v94.m256i_i64[0], 1) )
+        break;
+      sub_14009072B(v94.m256i_i64);
+    }
+    v57 = *(_OWORD *)&v94.m256i_u64[1];
+    *(_OWORD *)&v94.m256i_u64[2] = 0;
+    *(_OWORD *)v94.m256i_i8 = v57;
+    v95 = v57;
+    sub_14046C73C(&v90);
+    if ( (_BYTE)v90 != 6 )
+      break;
+    sub_140079644(&v90);
+    sub_1402BBDDE(v56, v57, 1, 1);
+  }
+  v93 = *(_OWORD *)v91;
+  v92 = v90;
+  v97[2].m256i_i8[8] = 1;
+  LOBYTE(v51) = v90;
+  v58 = nullptr;
+  if ( (_BYTE)v90 == 5 )
+    v59 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)&v92 + 1), v93, "ok", 2);
+  else
+    v59 = nullptr;
+  v60 = byte_140686BB0;
+  if ( v59 == nullptr )
+    v59 = byte_140686BB0;
+  v37 = *v59 == 1;
+  v61 = v59[1];
+  if ( !v37 )
+    v61 = 0;
+  v97[2].m256i_i8[9] = v61;
+  if ( (_BYTE)v51 == 5 )
+    v58 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)&v92 + 1), v93, "value", 5);
+  if ( v58 != nullptr )
+    v60 = v58;
+  v62 = (unsigned __int64)jpt_1400C36FA + (int)jpt_1400C36FA[*v60];
+  switch ( *v60 )
+  {
+    case 0u:
+      v94.m256i_i8[0] = 0;
+      goto LABEL_72;
+    case 1u:
+      v63 = *(_OWORD *)v60;
+      *(_OWORD *)&v94.m256i_u64[2] = *((_OWORD *)v60 + 1);
+      *(_OWORD *)v94.m256i_i8 = v63;
+      goto LABEL_72;
+    case 2u:
+      *(_OWORD *)&v94.m256i_u64[1] = *(_OWORD *)(v60 + 8);
+      v94.m256i_i8[0] = 2;
+      goto LABEL_72;
+    case 3u:
+      sub_1402BB9B0(&v94.m256i_u64[1], *((_QWORD *)v60 + 2), *((_QWORD *)v60 + 3));
+      v94.m256i_i8[0] = 3;
+      goto LABEL_72;
+    case 4u:
+      sub_14032B8CA(&v94.m256i_u64[1], *((_QWORD *)v60 + 2), *((_QWORD *)v60 + 3));
+      v94.m256i_i8[0] = 4;
+      goto LABEL_72;
+    case 5u:
+      sub_14032BA3B(&v94.m256i_u64[1], v60 + 8);
+      v94.m256i_i8[0] = 5;
+LABEL_72:
+      sub_140089A56(v97);
+      v97[0] = v94;
+      v94.m256i_i64[0] = ((__int64 (__rust *)(__int64, __int64))loc_140494FA0)(v52, v53);
+      if ( v94.m256i_i64[0] != 0 )
+        sub_14031C559(&v94);
+      sub_140089A56(&v92);
+      sub_1402BBDDE(v56, v57, 1, 1);
+      v49 = i;
+      goto LABEL_75;
+    case 6u:
+      _enable();
+      *(_DWORD *)v58 |= (unsigned int)jpt_1400C36FA;
+      *(_DWORD *)(unsigned int)jpt_1400C36FA += (unsigned int)jpt_1400C36FA;
+      *(_BYTE *)((unsigned int)jpt_1400C36FA - 115LL) += v62;
+      __asm { jmp     rcx }
+      return result;
+    case 7u:
+      if ( (*(_DWORD *)v60 ^ 0x7466656C | *(_DWORD *)(v60 + 3) ^ 0x746C6174) != 0 )
+        goto LABEL_92;
+      v64 = 18;
+      goto LABEL_93;
+    case 8u:
+      if ( (v62 | *(_QWORD *)(v60 + 3) ^ 0x6C6F72746E6F6374LL) != 0 )
+      {
+LABEL_92:
+        v71 = &v67;
+        i = sub_1402BCDF3;
+        sub_1402BB5D0(v58, &unk_140685EF0, &v71);
+      }
+      else
+      {
+        v64 = 17;
+LABEL_93:
+        *((_DWORD *)v58 + 2) = v64;
+        *(_QWORD *)v58 = 0x8000000000000000uLL;
+      }
+      v111 = sub_1402BBDDE(v68, v60, 1, 1);
+      result._0 = v111._0;
+      result._1 = v111._1;
+      break;
+    case 9u:
+      __readeflags();
+      JUMPOUT(0x1400C54F6LL);
+    case 0xAu:
+      __asm { icebp }
+      if ( (_BYTE)v62 != 125 )
+      {
+        *(_DWORD *)(v51 + 52) <<= 24;
+        JUMPOUT(0x1400C5562LL);
+      }
+      JUMPOUT(0x1400C5569LL);
+    default:
+      abort();
+  }
+  return result;
+}
+
+
+================ TARGET module 0x14068696E ================
+addr=0x14068696E bytes='46726f73742d4d6f64756c652e646c6c' text='Frost-Module.dllFrost-Module.dll is missing next'
+name=aFrostModuleDll flags=0x5000D400
+  xref from 0x1400CA192 type=1 func=?
+  xref from 0x140250BDC type=1 func=sub_1402483F0
+  xref from 0x140265B7E type=1 func=sub_1402624F6
+
+----- FUNCTION sub_1402483F0 0x1402483F0 -----
+
+----- FUNCTION sub_1402624F6 0x1402624F6 -----
+void __fastcall sub_1402624F6(__int64 a1)
+{
+  signed __int64 v1; // rax
+  void *v2; // rsp
+  __int64 v4; // r14
+  char v5; // bl
+  unsigned __int64 v6; // rax
+  _QWORD *v7; // rcx
+  _QWORD v8[388]; // [rsp+FD8h] [rbp-1360h] BYREF
+
+  v2 = alloca(v1);
+  switch ( (unsigned __int8)sub_14050C2BC() )
+  {
+    case 0u:
+      if ( *(_DWORD *)(a1 + 48) != 0 )
+        sub_140650A20("internal error: entered unreachable code: unexpected stage", 117, &stru_140CC0488);
+      v4 = sub_14050C021(*(_QWORD *)(a1 + 40));
+      v5 = ((__int64 (__rust *)(__int64))((char *)&qword_1401A7048[319] + 7))(a1 + 56);
+      sub_14050C021(v4);
+      if ( v5 != 0 )
+      {
+        switch ( (unsigned __int8)sub_14050C332(a1) )
+        {
+          case 0u:
+            return;
+          case 1u:
+            sub_140511C36(*(_QWORD *)(a1 + 32), a1);
+            v6 = (unsigned __int64)_InterlockedExchangeAdd64((volatile signed __int64 *)a1, 0xFFFFFFFFFFFFFFC0uLL) >> 6;
+            if ( v6 == 1 )
+              goto LABEL_10;
+            if ( v6 == 0 )
+              sub_140650BB0("assertion failed: prev.ref_count() >= 1", 39, &stru_140CC0970);
+            return;
+          case 2u:
+            goto LABEL_10;
+          case 3u:
+            v7 = (_QWORD *)(a1 + 32);
+            goto LABEL_12;
+          default:
+            abort();
+        }
+      }
+      else
+      {
+        LODWORD(v8[0]) = 2;
+        sub_140276C55((_QWORD *)(a1 + 32), (__int64)v8);
+        v8[1] = 0;
+        LODWORD(v8[0]) = 1;
+        sub_140276C55((_QWORD *)(a1 + 32), (__int64)v8);
+LABEL_14:
+        sub_14027CAB5((_QWORD *)a1);
+      }
+      return;
+    case 1u:
+      v7 = (_QWORD *)(a1 + 32);
+LABEL_12:
+      sub_140277F5B(v7);
+      goto LABEL_14;
+    case 2u:
+      return;
+    case 3u:
+LABEL_10:
+      sub_14027A2FF(a1);
+      return;
+    default:
+      abort();
+  }
+}
+

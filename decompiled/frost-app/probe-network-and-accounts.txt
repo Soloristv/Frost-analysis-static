@@ -1,0 +1,2030 @@
+
+================ TARGET verify 0x140BB843F ================
+addr=0x140BB843F bytes='68747470733a2f2f66726f7374617574' text='https://frostauth-avs.pages.dev/verifybuild_tagt'
+name= flags=0x901200
+  xref from 0x14026FC75 type=1 func=sub_14026D590
+
+----- FUNCTION sub_14026D590 0x14026D590 -----
+void __rust sub_14026D590(__int64 a1)
+{
+  __int64 v2; // r14
+  _QWORD v3[314]; // [rsp+28h] [rbp-9D0h] BYREF
+
+  switch ( (unsigned __int8)sub_14050C2BC() )
+  {
+    case 0u:
+      if ( *(_DWORD *)(a1 + 48) != 0 )
+        sub_140650A20("internal error: entered unreachable code: unexpected stage", 117, &stru_140CC0488);
+      v2 = sub_14050C021(*(_QWORD *)(a1 + 40));
+      ((void (__rust *)(__int64))((char *)&qword_140163048[458] + 3))(a1 + 56);
+      sub_14050C021(v2);
+      LODWORD(v3[0]) = 2;
+      sub_14027687B((_QWORD *)(a1 + 32), (__int64)v3);
+      v3[1] = 0;
+      LODWORD(v3[0]) = 1;
+      sub_14027687B((_QWORD *)(a1 + 32), (__int64)v3);
+      goto LABEL_7;
+    case 1u:
+      sub_140278228((_QWORD *)(a1 + 32));
+LABEL_7:
+      sub_140281A9E(a1);
+      break;
+    case 2u:
+      return;
+    case 3u:
+      sub_14027B0C1(a1);
+      break;
+    default:
+      abort();
+  }
+}
+
+
+================ TARGET api_pf 0x140BB88A8 ================
+addr=0x140BB88A8 bytes='68747470733a2f2f6170692e70726f6a' text='https://api.projectfrost.live'
+name=aHttpsApiProjec flags=0x5000D400
+  xref from 0x14011FB81 type=1 func=sub_14011FB34
+  xref from 0x14012822F type=1 func=?
+  xref from 0x14024883B type=1 func=sub_1402483F0
+
+----- FUNCTION sub_14011FB34 0x14011FB34 -----
+_2_doubles __rust sub_14011FB34(_QWORD *a1, _QWORD *a2, __int64 a3, __int64 a4)
+{
+  __int64 v5; // rbx
+  const char *v6; // rcx
+  __int64 v7; // rdx
+  __int64 v8; // rax
+  __int64 v9; // r14
+  void *v10; // rax
+  void *v11; // rdi
+  __int128 v12; // xmm6
+  __int64 v13; // r15
+  __int64 v14; // r8
+  __int64 v15; // rdi
+  __int64 v16; // rbx
+  _QWORD *v17; // r14
+  char v20; // [rsp+37h] [rbp-351h] BYREF
+  __int128 v21; // [rsp+38h] [rbp-350h] BYREF
+  __int64 v22; // [rsp+48h] [rbp-340h]
+  _QWORD *v23; // [rsp+50h] [rbp-338h] BYREF
+  __int64 v24; // [rsp+58h] [rbp-330h]
+  _QWORD *v25; // [rsp+60h] [rbp-328h]
+  __int64 (__fastcall *v26)(); // [rsp+68h] [rbp-320h]
+  _QWORD v27[3]; // [rsp+70h] [rbp-318h] BYREF
+  _QWORD v28[2]; // [rsp+88h] [rbp-300h] BYREF
+  _QWORD v29[2]; // [rsp+98h] [rbp-2F0h] BYREF
+  __int64 v30[4]; // [rsp+A8h] [rbp-2E0h] BYREF
+  char v31[144]; // [rsp+C8h] [rbp-2C0h] BYREF
+  _QWORD *v32; // [rsp+158h] [rbp-230h] BYREF
+  __int128 v33; // [rsp+160h] [rbp-228h]
+  __int64 v34; // [rsp+170h] [rbp-218h]
+  __int64 v35[18]; // [rsp+178h] [rbp-210h] BYREF
+  _DWORD v36[62]; // [rsp+208h] [rbp-180h] BYREF
+  char v37[80]; // [rsp+300h] [rbp-88h] BYREF
+  _2__QWORDs v38; // 0:rax.16
+  _2_doubles v39; // 0:kr00_16.16
+  _2_doubles result; // 0:xmm0_8.8,8:xmm1_8.8
+
+  v28[0] = a3;
+  v28[1] = a4;
+  *(_QWORD *)&v21 = 0;
+  *((_QWORD *)&v21 + 1) = 1;
+  v5 = *a2 + 296LL;
+  v22 = 0;
+  v6 = "https://api.projectfrost.live";
+  if ( dword_140D3D3D0 == 0 )
+    v6 = (const char *)qword_140D3D3C0;
+  v7 = 29;
+  if ( dword_140D3D3D0 == 0 )
+    v7 = qword_140D3D3C8;
+  v29[0] = v6;
+  v29[1] = v7;
+  v23 = v29;
+  v24 = (__int64)sub_1402BCDF3;
+  v25 = v28;
+  v26 = sub_1402BCDF3;
+  sub_1402BB5D0(v27, &unk_140BB8C41, &v23);
+  sub_14028DA27(v36, v5, &unk_140C01EB0, v27);
+  if ( v36[0] != 2 )
+  {
+    v8 = sub_1403F9F9F(v37);
+    *(_QWORD *)v8 = 600;
+    *(_DWORD *)(v8 + 8) = 0;
+  }
+  sub_1403FC247(&v32, v36);
+  v9 = (__int64)v32;
+  if ( v32 == (_QWORD *)3 )
+  {
+    v23 = (_QWORD *)v33;
+    v10 = (void *)sub_14047D340(0, 58);
+    if ( v10 == nullptr )
+      sub_14064F081(1, 58);
+    v11 = v10;
+    qmemcpy(v10, "The download stopped. Check your connection and try again.", 58);
+    sub_14008924D((__int64)&v23);
+    a1[1] = 58;
+    a1[2] = v11;
+    a1[3] = 58;
+    *a1 = 1;
+    goto LABEL_10;
+  }
+  v12 = v33;
+  v13 = v34;
+  sub_140645250(v31, v35, 144);
+  v30[0] = v9;
+  *(_OWORD *)&v30[1] = v12;
+  v30[3] = v13;
+  v38 = sub_1402E9E69(v30, &v21);
+  if ( v38._0 == 1 )
+  {
+    v27[0] = v38._1;
+    v23 = nullptr;
+    v24 = 1;
+    v25 = nullptr;
+    *((_QWORD *)&v33 + 1) = 1610612768;
+    v32 = &v23;
+    *(_QWORD *)&v33 = &off_140674940;
+    if ( (unsigned __int8)sub_140480F90(v27, &v32, v14) != 0 )
+      sub_140650CF0(
+        (unsigned int)"a Display implementation returned an error unexpectedly",
+        55,
+        (unsigned int)&v20,
+        (unsigned int)&unk_140674DF0,
+        (__int64)&stru_140CCD8E8);
+    v15 = (__int64)v23;
+    v16 = v24;
+    v17 = v25;
+    sub_14031C559(v27);
+    if ( !__OFSUB__(-v15, 1) )
+    {
+      a1[1] = v15;
+      a1[2] = v16;
+      a1[3] = v17;
+      *a1 = 1;
+      sub_14008B162(v30);
+LABEL_10:
+      v39 = sub_1402BBDDE(v21, *((_QWORD *)&v21 + 1), 1, 1);
+      result._0 = v39._0;
+      result._1 = v39._1;
+      return result;
+    }
+  }
+  sub_14008B162(v30);
+  a1[3] = v22;
+  *(_QWORD *)&result._0 = v21;
+  *(_OWORD *)(a1 + 1) = v21;
+  *a1 = 0;
+  return result;
+}
+
+
+----- FUNCTION sub_1402483F0 0x1402483F0 -----
+
+================ TARGET release 0x140BB89EE ================
+addr=0x140BB89EE bytes='2f76322f72656c656173653f696e7374' text='/v2/release?install=�'
+name= flags=0x0
+
+================ TARGET blob 0x140BB8C43 ================
+addr=0x140BB8C43 bytes='2f76312f626c6f622fc0005468652064' text='/v1/blob/�'
+name= flags=0x0
+
+================ TARGET crash 0x140BB713D ================
+addr=0x140BB713D bytes='2f76312f63726173680053656e742061' text='/v1/crash'
+name= flags=0x0
+
+================ TARGET auth_ticket 0x140BB6C5A ================
+addr=0x140BB6C5A bytes='68747470733a2f2f617574682e726f62' text='https://auth.roblox.com/v1/authentication-ticket'
+name=unk_140BB6C5A flags=0x9000
+  xref from 0x140111131 type=1 func=sub_1401110DF
+
+----- FUNCTION sub_1401110DF 0x1401110DF -----
+void __rust sub_1401110DF(__int64 a1, __int64 a2, __int64 (__rust *a3)(_QWORD, _QWORD, _QWORD))
+{
+  __int64 v4; // rax
+  __int64 v5; // rsi
+  __int64 v6; // rax
+  __int64 v7; // rsi
+  __int64 v8; // rdi
+  __int64 v9; // rax
+  char v10; // cl
+  __int64 v11; // rsi
+  __int64 v12; // rcx
+  __int64 v13; // rax
+  __int64 v14; // r14
+  __int128 v15; // [rsp+50h] [rbp-138h] BYREF
+  __int64 v16; // [rsp+60h] [rbp-128h]
+  _QWORD v17[4]; // [rsp+68h] [rbp-120h] BYREF
+  _QWORD v18[12]; // [rsp+88h] [rbp-100h]
+  __int64 v19[20]; // [rsp+E8h] [rbp-A0h] BYREF
+
+  v17[0] = 0;
+  v17[1] = 1;
+  v17[2] = 0;
+  sub_1401160EE(v19, (__int64)"POST", 4, (__int64)&unk_140BB6C5A, 48, a2, a3, v17, (_QWORD *)8, 0);
+  v15 = *(_OWORD *)&v19[1];
+  v16 = v19[3];
+  if ( v19[0] == 3 )
+  {
+    *(_QWORD *)(a1 + 24) = v16;
+    *(_OWORD *)(a1 + 8) = v15;
+    *(_QWORD *)a1 = 1;
+    return;
+  }
+  qmemcpy(v18, &v19[4], sizeof(v18));
+  *(_OWORD *)&v17[1] = v15;
+  v17[3] = v16;
+  v17[0] = v19[0];
+  if ( LOWORD(v19[15]) == 401 )
+  {
+    v4 = sub_14047D340(0, 77);
+    if ( v4 == 0 )
+      sub_14064F081(1, 77);
+    v5 = v4;
+    sub_140645250(v4, "This account's cookie has expired. Add the account again with a fresh cookie.", 77);
+    *(_QWORD *)(a1 + 8) = 77;
+    *(_QWORD *)(a1 + 16) = v5;
+    *(_QWORD *)(a1 + 24) = 77;
+    *(_QWORD *)a1 = 1;
+    goto LABEL_13;
+  }
+  v6 = sub_14051392C(v17, "rbx-authentication-ticket", 25);
+  if ( v6 != 0 )
+  {
+    v7 = *(_QWORD *)(v6 + 16);
+    if ( v7 != 0 )
+    {
+      v8 = *(_QWORD *)(v6 + 8);
+      v9 = 0;
+      v10 = 0;
+      do
+      {
+        v10 |= (unsigned __int8)(*(_BYTE *)(v8 + v9) - 127) < 0xA1u && *(_BYTE *)(v8 + v9) != 9;
+        ++v9;
+      }
+      while ( v7 != v9 );
+      if ( (v10 & 1) == 0 )
+      {
+        if ( v7 >= 0 )
+        {
+          v13 = sub_14047D340(0, v7);
+          if ( v13 != 0 )
+          {
+            v14 = v13;
+            sub_140645250(v13, v8, v7);
+            *(_QWORD *)(a1 + 8) = v7;
+            *(_QWORD *)(a1 + 16) = v14;
+            *(_QWORD *)(a1 + 24) = v7;
+            v11 = 0;
+            goto LABEL_12;
+          }
+          v12 = 1;
+        }
+        else
+        {
+          v12 = 0;
+        }
+        sub_14064F081(v12, v7);
+      }
+    }
+  }
+  sub_140115F47(v19, (__int64)v17);
+  *(_QWORD *)&v15 = v19;
+  *((_QWORD *)&v15 + 1) = sub_140001D25;
+  sub_1402BB5D0(a1 + 8, &unk_140BB6CF0, &v15);
+  v11 = 1;
+  sub_1402BBDDE(v19[0], v19[1], 1, 1);
+LABEL_12:
+  *(_QWORD *)a1 = v11;
+LABEL_13:
+  sub_1402BBDDE(v18[8], v18[9], 1, 1);
+  sub_1402EA8F9(v17);
+}
+
+
+================ TARGET auth_authenticated 0x140BB69E2 ================
+addr=0x140BB69E2 bytes='68747470733a2f2f75736572732e726f' text='https://users.roblox.com/v1/users/authenticated\x1d'
+name= flags=0x0
+
+================ TARGET vault 0x140BB6BF8 ================
+addr=0x140BB6BF8 bytes='46726f7374206163636f756e74207661' text='Frost account vaultThe saved accounts belong to '
+name=unk_140BB6BF8 flags=0x9000
+  xref from 0x140110F2B type=1 func=sub_140110E6A
+  xref from 0x1401113C0 type=1 func=sub_140111345
+
+----- FUNCTION sub_140110E6A 0x140110E6A -----
+__int64 __rust sub_140110E6A(__int64 a1, __int64 a2)
+{
+  unsigned __int8 *v4; // rsi
+  char v5; // bl
+  __int64 v6; // r14
+  __int64 v7; // r14
+  __int64 v8; // r15
+  __int64 v9; // r12
+  __int64 v10; // rax
+  __int64 v11; // r12
+  __int64 v12; // r13
+  unsigned __int64 v13; // rcx
+  __int64 v14; // rax
+  __int64 v15; // rdx
+  __int64 v17; // [rsp+30h] [rbp-78h] BYREF
+  unsigned __int8 *v18; // [rsp+38h] [rbp-70h]
+  unsigned __int64 v19; // [rsp+40h] [rbp-68h]
+  __int64 v20; // [rsp+48h] [rbp-60h]
+  __int64 v21; // [rsp+50h] [rbp-58h] BYREF
+  __int64 v22; // [rsp+58h] [rbp-50h]
+  __int64 v23; // [rsp+60h] [rbp-48h]
+
+  sub_14005C160((__int64)&v17, (__int64)&unk_140D43880);
+  if ( (_DWORD)v17 == 1 )
+  {
+    v21 = (__int64)v18;
+    LOBYTE(v22) = v19;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v21,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB6BE0);
+  }
+  v4 = v18;
+  v5 = v19;
+  sub_140111077((int)&v17, *(_QWORD *)(a2 + 208), *(_QWORD *)(a2 + 216));
+  v6 = (__int64)v18;
+  sub_140497D50(&v21, v18, v19);
+  sub_1402BBDDE(v17, v6, 1, 1);
+  v7 = v21;
+  if ( __OFSUB__(-v21, 1) )
+  {
+    sub_14009072B(&v21);
+    *(_QWORD *)(a1 + 24) = 0;
+    *(_OWORD *)a1 = 0;
+  }
+  else
+  {
+    v8 = v22;
+    ((void (__rust *)(__int64 *, __int64, __int64, void *, __int64))loc_1400C69D3)(&v17, v22, v23, &unk_140BB6BF8, 19);
+    v9 = v17;
+    if ( __OFSUB__(-v17, 1) )
+    {
+      v10 = sub_14047D340(0, 67);
+      if ( v10 == 0 )
+        sub_14064F081(1, 67);
+      v11 = v10;
+      sub_140645250(v10, "The saved accounts belong to another Windows user and can't be read", 67);
+      *(_QWORD *)(a1 + 8) = 67;
+      *(_QWORD *)(a1 + 16) = v11;
+      *(_QWORD *)(a1 + 24) = 67;
+      *(_QWORD *)a1 = 1;
+    }
+    else
+    {
+      v12 = (__int64)v18;
+      sub_140008D10(&v17, (__int64)v18, v19);
+      if ( (_BYTE)v17 != 0 )
+      {
+        sub_140080291(&v17);
+        v14 = 0;
+        v15 = 0;
+      }
+      else
+      {
+        v14 = (__int64)v18;
+        v13 = v19;
+        v15 = v20;
+      }
+      *(_QWORD *)(a1 + 8) = v14;
+      *(_QWORD *)(a1 + 16) = v13;
+      *(_QWORD *)(a1 + 24) = v15;
+      *(_QWORD *)a1 = 0;
+      sub_1402BBDDE(v9, v12, 1, 1);
+    }
+    sub_1402BBDDE(v7, v8, 1, 1);
+  }
+  return sub_1400796F1(v4, v5);
+}
+
+
+----- FUNCTION sub_140111345 0x140111345 -----
+void __rust sub_140111345(_QWORD *a1, __int64 a2, __int64 *a3)
+{
+  unsigned __int8 *v6; // rbx
+  char v7; // si
+  __int64 v8; // r12
+  unsigned __int8 *v9; // r15
+  __int64 v10; // rbp
+  __int64 v11; // r14
+  void *v12; // rax
+  __int64 v13; // rsi
+  __int64 v14; // rbx
+  __int64 v15; // r12
+  __int64 v16; // r13
+  __int64 v17; // rax
+  char v18; // si
+  char v19; // [rsp+2Eh] [rbp-9Ah]
+  char v20; // [rsp+2Fh] [rbp-99h] BYREF
+  __int64 v21; // [rsp+30h] [rbp-98h] BYREF
+  unsigned __int8 *v22; // [rsp+38h] [rbp-90h]
+  unsigned __int64 v23; // [rsp+40h] [rbp-88h]
+  __int64 v24; // [rsp+50h] [rbp-78h] BYREF
+  __int64 v25; // [rsp+58h] [rbp-70h] BYREF
+  __int64 (__fastcall **v26)(); // [rsp+60h] [rbp-68h]
+  __int64 v27; // [rsp+68h] [rbp-60h]
+  __int128 v28; // [rsp+70h] [rbp-58h] BYREF
+  __int64 v29; // [rsp+80h] [rbp-48h]
+
+  sub_14005C160((__int64)&v21, (__int64)&unk_140D43880);
+  if ( (_DWORD)v21 == 1 )
+  {
+    v25 = (__int64)v22;
+    LOBYTE(v26) = v23;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v25,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB6E40);
+  }
+  v6 = v22;
+  v7 = v23;
+  sub_14000AA8C((__int64)&v21, a3);
+  v8 = v21;
+  if ( __OFSUB__(-v21, 1) )
+  {
+    *(_QWORD *)&v28 = v22;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v28,
+      (unsigned int)&off_140675030,
+      (__int64)&stru_140BB6E58);
+  }
+  v9 = v6;
+  v19 = v7;
+  v10 = (__int64)v22;
+  sub_1400C67F6((__int64)&v25, (__int64)v22, v23, (__int64)&unk_140BB6BF8, 19);
+  v11 = v25;
+  if ( __OFSUB__(-v25, 1) )
+  {
+    v12 = (void *)sub_14047D340(0, 29);
+    if ( v12 == nullptr )
+      sub_14064F081(1, 29);
+    qmemcpy(v12, "Couldn't encrypt the accounts", 29);
+    *a1 = 29;
+    a1[1] = v12;
+    a1[2] = 29;
+    sub_1402BBDDE(v8, v10, 1, 1);
+    sub_1400796F1(v6, v7);
+  }
+  else
+  {
+    v13 = (__int64)v26;
+    v14 = v27;
+    sub_1402BBDDE(v8, v10, 1, 1);
+    sub_140111077((int)&v21, *(_QWORD *)(a2 + 208), *(_QWORD *)(a2 + 216));
+    v15 = (__int64)v22;
+    v16 = v13;
+    sub_1400C6A4A((__int64)v22, v23, v13, v14);
+    if ( v17 != 0 )
+    {
+      v24 = v17;
+      *(_QWORD *)&v28 = 0;
+      *((_QWORD *)&v28 + 1) = 1;
+      v29 = 0;
+      v27 = 1610612768;
+      v25 = (__int64)&v28;
+      v26 = &off_140674940;
+      v18 = v19;
+      if ( (unsigned __int8)sub_140480F90(&v24, &v25, &v28) != 0 )
+        sub_140650CF0(
+          (unsigned int)"a Display implementation returned an error unexpectedly",
+          55,
+          (unsigned int)&v20,
+          (unsigned int)&unk_140674DF0,
+          (__int64)&stru_140CCD8E8);
+      a1[2] = v29;
+      *(_OWORD *)a1 = v28;
+      sub_14031C559(&v24);
+    }
+    else
+    {
+      *a1 = 0x8000000000000000uLL;
+      v18 = v19;
+    }
+    sub_1402BBDDE(v11, v16, 1, 1);
+    sub_1400796F1(v9, v18);
+    sub_1402BBDDE(v21, v15, 1, 1);
+  }
+}
+
+
+================ TARGET secrets 0x140BB790B ================
+addr=0x140BB790B bytes='736563726574732e6461740000ca69bb' text='secrets.dat'
+name= flags=0xF01200
+  xref from 0x140116CB2 type=1 func=sub_140116C20
+
+----- FUNCTION sub_140116C20 0x140116C20 -----
+_2_doubles __rust sub_140116C20(__int64 a1, __int64 a2, __int64 a3, signed __int64 a4, char a5, _QWORD *a6)
+{
+  __int64 v8; // rdi
+  _QWORD *v10; // r14
+  __int64 v11; // rbx
+  unsigned __int64 v12; // r12
+  __int64 v13; // rbx
+  void *v14; // rax
+  __int64 v17; // r14
+  __int64 v18; // rdx
+  __int64 v19; // rbx
+  __int64 v20; // r14
+  __m256i *v21; // rcx
+  __int128 *v22; // rax
+  __int64 v23; // rcx
+  __int64 v24; // rdi
+  __int8 v25; // al
+  __int64 v26; // rcx
+  int v27; // edx
+  __int16 v28; // r8
+  __int8 v29; // r9
+  __int64 v30; // rcx
+  __int64 v31; // rdx
+  __int64 v32; // rax
+  __int64 v33; // rbx
+  __int64 v34; // rax
+  __int64 v35; // rbp
+  __int64 v36; // rbx
+  __int64 v37; // r15
+  _OWORD *v38; // rax
+  __int64 v39; // rbx
+  __int128 v40; // kr100_16
+  __int64 v41; // rax
+  __int64 v42; // r8
+  __int64 v43; // rdi
+  char v44; // [rsp+36h] [rbp-F2h]
+  char v45; // [rsp+37h] [rbp-F1h] BYREF
+  __m256i v46; // [rsp+38h] [rbp-F0h] BYREF
+  __int64 v47; // [rsp+58h] [rbp-D0h]
+  __m256i v48; // [rsp+60h] [rbp-C8h] BYREF
+  __m256i v49; // [rsp+80h] [rbp-A8h] BYREF
+  __int128 v50; // [rsp+A0h] [rbp-88h] BYREF
+  __int64 v51; // [rsp+B0h] [rbp-78h]
+  unsigned __int8 *v52; // [rsp+B8h] [rbp-70h]
+  __int64 v53; // [rsp+C0h] [rbp-68h] BYREF
+  __int64 v54; // [rsp+C8h] [rbp-60h] BYREF
+  __int64 v55; // [rsp+D0h] [rbp-58h]
+  unsigned __int64 v56; // [rsp+D8h] [rbp-50h]
+  _2_doubles v57; // 0:kr50_16.16
+  _2_doubles v58; // 0:krF0_16.16
+  _2_doubles result; // 0:xmm0_8.8,8:xmm1_8.8
+
+  v8 = a2;
+  if ( dword_140D3D2C0 != 0 )
+  {
+    v49.m256i_i64[0] = (__int64)&off_140D3D2A0;
+    v46.m256i_i64[0] = (__int64)&v49;
+    LOBYTE(a2) = 1;
+    sub_14065E850(
+      (unsigned int)&dword_140D3D2C0,
+      a2,
+      (unsigned int)&v46,
+      (unsigned int)&unk_140673848,
+      (__int64)&stru_140CCC5F8);
+  }
+  v10 = a6;
+  if ( sub_140138922(off_140D3D2A0, qword_140D3D2A8, a3, a4) == 0 )
+  {
+    v14 = (void *)sub_14047D340(0, 31);
+    if ( v14 == nullptr )
+      sub_14064F081(1, 31);
+    result._0 = 6.476033163092748e170;
+    qmemcpy(v14, "That secret name isn't allowed.", 31);
+    *(_QWORD *)(a1 + 8) = 31;
+    *(_QWORD *)(a1 + 16) = v14;
+    *(_QWORD *)(a1 + 24) = 31;
+    *(_BYTE *)a1 = 6;
+    goto LABEL_24;
+  }
+  sub_140484260((unsigned int)&v46, *(_QWORD *)(v8 + 208), *(_QWORD *)(v8 + 216), (unsigned int)"Config", 6);
+  v11 = v46.m256i_i64[1];
+  sub_140484260((unsigned int)&v54, v46.m256i_i32[2], v46.m256i_i32[4], (unsigned int)"secrets.dat", 11);
+  sub_1402BBDDE(v46.m256i_i64[0], v11, 1, 1);
+  sub_14005C160((__int64)&v46, (__int64)&unk_140D43880);
+  if ( v46.m256i_i32[0] == 1 )
+  {
+    v49.m256i_i64[0] = v46.m256i_i64[1];
+    v49.m256i_i8[8] = v46.m256i_i8[16];
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v49,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB7918);
+  }
+  v52 = (unsigned __int8 *)v46.m256i_i64[1];
+  v44 = v46.m256i_i8[16];
+  v12 = v56;
+  v47 = v55;
+  sub_140497D50(&v46, v55, v56);
+  v13 = v46.m256i_i64[0];
+  if ( __OFSUB__(-v46.m256i_i64[0], 1) )
+  {
+    sub_14009072B(v46.m256i_i64);
+  }
+  else
+  {
+    v17 = v46.m256i_i64[1];
+    ((void (__rust *)(__m256i *, __int64, __int64, const char *, __int64))loc_1400C69D3)(
+      &v49,
+      v46.m256i_i64[1],
+      v46.m256i_i64[2],
+      "Frost secrets",
+      13);
+    v18 = v17;
+    v10 = a6;
+    sub_1402BBDDE(v13, v18, 1, 1);
+    v19 = v49.m256i_i64[0];
+    if ( !__OFSUB__(-v49.m256i_i64[0], 1) )
+    {
+      v20 = v49.m256i_i64[1];
+      sub_140008D10(&v46, v49.m256i_i64[1], v49.m256i_u64[2]);
+      if ( v46.m256i_i32[0] != 1 )
+      {
+        v51 = v46.m256i_i64[3];
+        v50 = *(_OWORD *)&v46.m256i_u64[1];
+        sub_1402BBDDE(v19, v20, 1, 1);
+        v10 = a6;
+        goto LABEL_13;
+      }
+      sub_140080291(&v46);
+      sub_1402BBDDE(v19, v20, 1, 1);
+      v10 = a6;
+    }
+  }
+  *(_QWORD *)&v50 = 0;
+  v51 = 0;
+LABEL_13:
+  if ( a5 != 0 )
+  {
+    if ( __OFSUB__(0, *v10) )
+    {
+      sub_14032D213(&v46, &v50, a3, a4);
+      if ( v46.m256i_i8[0] != 6 )
+      {
+        v21 = &v46;
+LABEL_33:
+        sub_140089A56(v21);
+        goto LABEL_34;
+      }
+      goto LABEL_34;
+    }
+    if ( a4 < 0 )
+    {
+      v23 = 0;
+      goto LABEL_21;
+    }
+    if ( a4 != 0 )
+    {
+      v32 = sub_14047D340(0, a4);
+      if ( v32 == 0 )
+      {
+        v23 = 1;
+LABEL_21:
+        sub_14064F081(v23, a4);
+      }
+      v33 = v32;
+      sub_140645250(v32, a3, a4);
+      v34 = a4;
+    }
+    else
+    {
+      v33 = 1;
+      v34 = 0;
+    }
+    v48.m256i_i64[0] = v34;
+    v48.m256i_i64[1] = v33;
+    v48.m256i_i64[2] = a4;
+    v46.m256i_i64[3] = v10[2];
+    *(_OWORD *)&v46.m256i_u64[1] = *(_OWORD *)v10;
+    v46.m256i_i8[0] = 3;
+    sub_140468CE2(&v49, &v50, &v48, &v46);
+    if ( v49.m256i_i8[0] != 6 )
+    {
+      v21 = &v49;
+      goto LABEL_33;
+    }
+LABEL_34:
+    sub_14000AA8C((__int64)&v46, (__int64 *)&v50);
+    v35 = v46.m256i_i64[0];
+    if ( __OFSUB__(-v46.m256i_i64[0], 1) )
+    {
+      v48.m256i_i64[0] = v46.m256i_i64[1];
+      sub_140650CF0(
+        (unsigned int)"called `Result::unwrap()` on an `Err` value",
+        43,
+        (unsigned int)&v48,
+        (unsigned int)&off_140675030,
+        (__int64)&stru_140BB7930);
+    }
+    v36 = v46.m256i_i64[1];
+    sub_1400C67F6((__int64)&v49, v46.m256i_i64[1], v46.m256i_i32[4], (__int64)"Frost secrets", 13);
+    v37 = v49.m256i_i64[0];
+    if ( __OFSUB__(-v49.m256i_i64[0], 1) )
+    {
+      v38 = (_OWORD *)sub_14047D340(0, 16);
+      if ( v38 == nullptr )
+        sub_14064F081(1, 16);
+      *v38 = *(_OWORD *)"Couldn't encrypt";
+      *(_QWORD *)(a1 + 8) = 16;
+      *(_QWORD *)(a1 + 16) = v38;
+      *(_QWORD *)(a1 + 24) = 16;
+      *(_BYTE *)a1 = 6;
+      sub_1402BBDDE(v35, v36, 1, 1);
+      v39 = v47;
+    }
+    else
+    {
+      v40 = *(_OWORD *)&v49.m256i_u64[1];
+      sub_1402BBDDE(v35, v36, 1, 1);
+      v39 = v47;
+      sub_1400C6A4A(v47, v12, v40, *((__int64 *)&v40 + 1));
+      if ( v41 == 0 )
+        goto LABEL_41;
+      v53 = v41;
+      v49.m256i_i64[0] = 0;
+      *(_OWORD *)&v49.m256i_u64[1] = 1u;
+      v46.m256i_i64[2] = 1610612768;
+      v46.m256i_i64[0] = (__int64)&v49;
+      v46.m256i_i64[1] = (__int64)&off_140674940;
+      if ( (unsigned __int8)sub_140480F90(&v53, &v46, v42) != 0 )
+        sub_140650CF0(
+          (unsigned int)"a Display implementation returned an error unexpectedly",
+          55,
+          (unsigned int)&v45,
+          (unsigned int)&unk_140674DF0,
+          (__int64)&stru_140CCD8E8);
+      v43 = v49.m256i_i64[0];
+      *(_OWORD *)v48.m256i_i8 = *(_OWORD *)&v49.m256i_u64[1];
+      sub_14031C559(&v53);
+      if ( !__OFSUB__(-v43, 1) )
+      {
+        *(_OWORD *)(a1 + 16) = *(_OWORD *)v48.m256i_i8;
+        *(_QWORD *)(a1 + 8) = v43;
+        *(_BYTE *)a1 = 6;
+      }
+      else
+      {
+LABEL_41:
+        *(_BYTE *)a1 = 0;
+      }
+      sub_1402BBDDE(v37, v40, 1, 1);
+    }
+    ((void (__rust *)(__int128 *))loc_140468DE8)(&v50);
+    sub_1400796F1(v52, v44);
+    v30 = v54;
+    v31 = v39;
+    goto LABEL_45;
+  }
+  v22 = (__int128 *)sub_140468B6A(v50, *((_QWORD *)&v50 + 1), a3, a4);
+  sub_14009B4AD((__int64)&v49, v22);
+  v46.m256i_i8[0] = 0;
+  if ( v49.m256i_i8[0] == 6 )
+  {
+    v48 = v46;
+  }
+  else
+  {
+    v48 = v49;
+    sub_140089A56(&v46);
+  }
+  v24 = v47;
+  v25 = v48.m256i_i8[0];
+  v26 = *(__int64 *)((char *)v48.m256i_i64 + 1);
+  v27 = *(__int32 *)((char *)&v48.m256i_i32[2] + 1);
+  v28 = *(__int16 *)((char *)&v48.m256i_i16[6] + 1);
+  v29 = v48.m256i_i8[15];
+  *(_OWORD *)(a1 + 16) = *(_OWORD *)&v48.m256i_u64[2];
+  *(_BYTE *)a1 = v25;
+  *(_QWORD *)(a1 + 1) = v26;
+  *(_DWORD *)(a1 + 9) = v27;
+  *(_WORD *)(a1 + 13) = v28;
+  *(_BYTE *)(a1 + 15) = v29;
+  ((void (__rust *)(__int128 *))loc_140468DE8)(&v50);
+  sub_1400796F1(v52, v44);
+  v57 = sub_1402BBDDE(v54, v24, 1, 1);
+  result._0 = v57._0;
+  result._1 = v57._1;
+LABEL_24:
+  v30 = *v10;
+  if ( __OFSUB__(-*v10, 1) )
+    return result;
+  v31 = v10[1];
+LABEL_45:
+  v58 = sub_1402BBDDE(v30, v31, 1, 1);
+  result._0 = v58._0;
+  result._1 = v58._1;
+  return result;
+}
+
+
+================ TARGET install_id 0x140BB6BA8 ================
+addr=0x140BB6BA8 bytes='696e7374616c6c2d6964c32000006910' text='install-id� '
+name=unk_140BB6BA8 flags=0x9000
+  xref from 0x140110AEA type=1 func=sub_140110A7A
+
+----- FUNCTION sub_140110A7A 0x140110A7A -----
+__int64 __rust sub_140110A7A(_QWORD *a1, __int64 a2)
+{
+  char v4; // si
+  __int64 v5; // r14
+  __int64 v6; // r15
+  __int64 v7; // r13
+  __int64 v8; // rbp
+  __int64 v9; // r12
+  __int64 v10; // rcx
+  __int64 v11; // rbx
+  __int64 v12; // rax
+  __int64 v13; // r14
+  __int64 v14; // rax
+  char v15; // r8
+  __int128 v16; // kr80_16
+  __int64 v17; // rbp
+  __int128 v19; // [rsp+30h] [rbp-B8h] BYREF
+  __int64 v20; // [rsp+40h] [rbp-A8h]
+  __int64 v21; // [rsp+50h] [rbp-98h]
+  __int128 v22; // [rsp+58h] [rbp-90h] BYREF
+  __int64 *v23; // [rsp+68h] [rbp-80h]
+  __int64 (*v24)(void); // [rsp+70h] [rbp-78h]
+  unsigned __int64 v25; // [rsp+78h] [rbp-70h] BYREF
+  __int64 v26; // [rsp+80h] [rbp-68h] BYREF
+  __int64 v27; // [rsp+88h] [rbp-60h] BYREF
+  __int64 v28; // [rsp+90h] [rbp-58h]
+  __int64 v29; // [rsp+98h] [rbp-50h]
+  _2__QWORDs v30; // 0:rax.16
+
+  if ( _InterlockedCompareExchange8(&byte_140D3D148, 1, 0) != 0 )
+    sub_14065DE20(&byte_140D3D148);
+  if ( 2 * qword_140D45C50 != 0 )
+    v4 = sub_14065DCB0() ^ 1;
+  else
+    v4 = 0;
+  if ( byte_140D3D149 != 0 )
+  {
+    *(_QWORD *)&v22 = &byte_140D3D148;
+    BYTE8(v22) = v4;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v22,
+      (unsigned int)&off_140675210,
+      (__int64)&stru_140BB6B90);
+  }
+  if ( __OFSUB__(0, (_QWORD)xmmword_140D3D150) )
+  {
+    sub_140484260((unsigned int)&v27, *(_QWORD *)(a2 + 208), *(_QWORD *)(a2 + 216), (unsigned int)&unk_140BB6BA8, 10);
+    v5 = v28;
+    v6 = v29;
+    ((void (__rust *)(__int128 *, __int64, __int64))loc_1404975B0)(&v22, v28, v29);
+    v7 = v22;
+    if ( __OFSUB__(-(__int64)v22, 1) )
+    {
+      sub_14009072B((__int64 *)&v22);
+      v8 = 1;
+      v7 = 0;
+    }
+    else
+    {
+      v8 = *((_QWORD *)&v22 + 1);
+    }
+    v30 = sub_14032D2D0(v8);
+    v9 = v30._1;
+    if ( (__int64)v30._1 < 0 )
+    {
+      v10 = 0;
+      goto LABEL_13;
+    }
+    v21 = v5;
+    if ( v30._1 != 0 )
+    {
+      v11 = v30._0;
+      v12 = sub_14047D340(0, v30._1);
+      if ( v12 == 0 )
+      {
+        v10 = 1;
+LABEL_13:
+        sub_14064F081(v10, v9);
+      }
+      v13 = v12;
+      sub_140645250(v12, v11, v9);
+      sub_1402BBDDE(v7, v8, 1, 1);
+      if ( v9 == 32 )
+      {
+        v14 = 0;
+        v9 = 32;
+        while ( v14 != 32 )
+        {
+          v15 = *(_BYTE *)(v13 + v14);
+          if ( (unsigned __int8)(v15 - 65) >= 0x1Au )
+          {
+            ++v14;
+            if ( (unsigned __int8)((v15 & 0xDF) - 71) >= 0xFAu || (unsigned __int8)(v15 - 58) >= 0xF6u )
+              continue;
+          }
+          goto LABEL_23;
+        }
+        sub_1402BB9B0(&v22, v13, 32);
+        v20 = (__int64)v23;
+        v19 = v22;
+        if ( !__OFSUB__(-(__int64)xmmword_140D3D150, 1) )
+          sub_1402BBDDE(xmmword_140D3D150, *((_QWORD *)&xmmword_140D3D150 + 1), 1, 1);
+        qword_140D3D160 = v20;
+        xmmword_140D3D150 = v19;
+        *a1 = 32;
+        a1[1] = v13;
+        a1[2] = 32;
+        goto LABEL_28;
+      }
+    }
+    else
+    {
+      v13 = 1;
+      sub_1402BBDDE(v7, v8, 1, 1);
+      v9 = 0;
+    }
+LABEL_23:
+    v25 = sub_140113743(0xFFFFFFFFFFFFFFFFuLL);
+    v26 = __ROL8__(sub_140113743(0xFFFFFFFFFFFFFFFFuLL), 23);
+    *(_QWORD *)&v22 = &v25;
+    *((_QWORD *)&v22 + 1) = sub_1402D0630;
+    v23 = &v26;
+    v24 = sub_1402D0630;
+    sub_1402BB5D0(&v19, &unk_140BB6BB2, &v22);
+    v16 = v19;
+    v17 = v20;
+    *(_QWORD *)&v22 = sub_140497F60(v21, v6, *((_QWORD *)&v19 + 1), v20);
+    if ( (_QWORD)v22 != 0 )
+      sub_14031C559(&v22);
+    sub_1402BB9B0(&v22, *((_QWORD *)&v16 + 1), v17);
+    v20 = (__int64)v23;
+    v19 = v22;
+    if ( !__OFSUB__(-(__int64)xmmword_140D3D150, 1) )
+      sub_1402BBDDE(xmmword_140D3D150, *((_QWORD *)&xmmword_140D3D150 + 1), 1, 1);
+    qword_140D3D160 = v20;
+    xmmword_140D3D150 = v19;
+    *(_OWORD *)a1 = v16;
+    a1[2] = v17;
+    sub_1402BBDDE(v9, v13, 1, 1);
+LABEL_28:
+    sub_1402BBDDE(v27, v21, 1, 1);
+    return sub_1400796F1((unsigned __int8 *)&byte_140D3D148, v4);
+  }
+  sub_1402BB9B0(a1, *((_QWORD *)&xmmword_140D3D150 + 1), qword_140D3D160);
+  return sub_1400796F1((unsigned __int8 *)&byte_140D3D148, v4);
+}
+
+
+================ TARGET update_log 0x140BB8DD5 ================
+addr=0x140BB8DD5 bytes='7570646174652d6c6f672e7478745b46' text='update-log.txt[FLog::src-tauri\\src\\console.rs'
+name=aUpdateLogTxtFl flags=0x5000D400
+  xref from 0x140121B4F type=1 func=sub_140120210
+  xref from 0x1402485B2 type=1 func=sub_1402483F0
+
+----- FUNCTION sub_140120210 0x140120210 -----
+_2_doubles __rust sub_140120210(
+        __int64 *a1,
+        unsigned __int8 *a2,
+        char *a3,
+        __int64 a4,
+        __int64 a5,
+        __int64 a6,
+        unsigned __int64 a7,
+        __int64 *a8)
+{
+  char v9; // bp
+  unsigned __int8 *v12; // rax
+  unsigned __int8 *v13; // r12
+  __int64 v14; // rcx
+  bool v15; // si
+  unsigned __int8 *v16; // rax
+  __int64 v17; // rcx
+  bool v18; // di
+  unsigned __int8 *v19; // rax
+  __int64 v20; // r14
+  __int64 v21; // rdx
+  unsigned __int64 v22; // r8
+  unsigned __int64 v23; // rsi
+  unsigned __int8 *v24; // rax
+  __int64 v25; // rdi
+  __int64 v26; // rax
+  __int64 v27; // rsi
+  const char *v28; // rdx
+  __int64 v29; // r8
+  unsigned __int64 v30; // rsi
+  __int64 v31; // rdi
+  __int64 v32; // rsi
+  __int64 v33; // rdi
+  __int64 v34; // r14
+  unsigned __int8 *v35; // rax
+  unsigned __int64 v36; // rsi
+  unsigned __int64 v37; // rcx
+  unsigned __int64 v38; // r8
+  __int64 v39; // rdx
+  __int64 v40; // rcx
+  __int64 v41; // rdx
+  __int64 v42; // rcx
+  unsigned int v43; // eax
+  __int64 v44; // rax
+  __int64 v45; // rdx
+  __int64 v46; // rcx
+  unsigned int v47; // eax
+  __int64 v48; // rax
+  __int64 i; // rdx
+  char v50; // r13
+  unsigned __int64 *v51; // rsi
+  __int64 v52; // rax
+  bool v53; // cf
+  __m256i *v54; // rsi
+  __int64 v55; // rax
+  __int64 v56; // rcx
+  __int64 j; // rax
+  __int64 v58; // rdx
+  unsigned __int8 v59; // al
+  __int64 v60; // rax
+  __int64 k; // rcx
+  __int64 v62; // rax
+  __int64 m; // rcx
+  __int64 v64; // rax
+  __int64 n; // rcx
+  char v66; // al
+  __int64 v67; // rcx
+  __int64 v68; // rdx
+  char v69; // al
+  __int64 v70; // rcx
+  __int64 v71; // rdx
+  __int64 v72; // rdi
+  __int64 v73; // rax
+  __int64 ii; // rdx
+  __int64 jj; // rdx
+  char v76; // si
+  __int64 v77; // rcx
+  __int64 v78; // rdx
+  unsigned int v79; // eax
+  __int64 v80; // rdx
+  unsigned int v81; // eax
+  __int64 v82; // rdx
+  __int64 v83; // rax
+  __int64 v84; // rcx
+  __int64 v85; // rdx
+  char v86; // r8
+  __int64 v87; // rax
+  __int64 v88; // rcx
+  __int64 v89; // rdx
+  char v90; // r8
+  __int64 v91; // rax
+  __int64 v92; // rdi
+  char v93; // cl
+  __int64 v94; // rsi
+  char v95; // al
+  char v96; // al
+  __int64 v97; // rax
+  __int64 v98; // rdx
+  __int64 v99; // rsi
+  __int64 v100; // r13
+  __int64 v101; // rdx
+  unsigned __int8 v102; // al
+  __int64 v103; // rax
+  __int64 kk; // rdx
+  __int64 mm; // rdx
+  __int64 nn; // rdx
+  unsigned int v107; // eax
+  __int64 v108; // rdx
+  unsigned int v109; // eax
+  __int64 v110; // rdx
+  __int64 v111; // r13
+  __int64 i1; // rax
+  __int64 i2; // rcx
+  __int64 i3; // rcx
+  char v115; // si
+  __int64 v116; // r14
+  __int64 v117; // rdi
+  unsigned __int64 v118; // rsi
+  __int64 v119; // rax
+  __int64 v120; // rsi
+  __int64 v121; // rsi
+  unsigned __int8 *v122; // rdx
+  __int64 v123; // rcx
+  __int64 v124; // rdi
+  __int64 v125; // rdx
+  __int64 v126; // rsi
+  __int128 v127; // kr1E0_16
+  __int64 v128; // rax
+  __int128 v129; // xmm0
+  __int64 v130; // r13
+  unsigned __int64 v131; // rdx
+  __int128 v132; // xmm0
+  __int64 v133; // r13
+  __int64 v134; // rcx
+  bool v135; // zf
+  int v136; // esi
+  __int64 v137; // rdi
+  __int64 v138; // rsi
+  __int64 v139; // rcx
+  __int64 v140; // rdi
+  __int64 v141; // rsi
+  __int64 v142; // rax
+  __int64 v143; // rsi
+  __int64 v144; // r13
+  unsigned __int8 *v145; // rax
+  __int64 v146; // rcx
+  __int64 v147; // rax
+  __int64 v148; // rsi
+  __int64 v149; // rax
+  __int64 v150; // rdi
+  __int64 v151; // r14
+  char i4; // bp
+  _BYTE *v153; // rdx
+  __int64 v154; // r12
+  __int64 v155; // r15
+  __int64 v156; // rcx
+  __int64 v159; // [rsp+48h] [rbp-5B0h]
+  __int64 v160; // [rsp+48h] [rbp-5B0h]
+  __int64 v161; // [rsp+48h] [rbp-5B0h]
+  unsigned __int8 v162; // [rsp+48h] [rbp-5B0h]
+  __int64 v163; // [rsp+48h] [rbp-5B0h]
+  __int64 v164; // [rsp+50h] [rbp-5A8h]
+  __int64 v165; // [rsp+50h] [rbp-5A8h]
+  __int64 v166; // [rsp+50h] [rbp-5A8h]
+  __int64 v167; // [rsp+50h] [rbp-5A8h]
+  __int64 v168; // [rsp+58h] [rbp-5A0h]
+  __int64 v169; // [rsp+58h] [rbp-5A0h]
+  __int64 v170; // [rsp+60h] [rbp-598h]
+  __int64 v171; // [rsp+68h] [rbp-590h]
+  __int64 v172; // [rsp+68h] [rbp-590h]
+  _BYTE v173[72]; // [rsp+70h] [rbp-588h] BYREF
+  char v174; // [rsp+B8h] [rbp-540h]
+  __int64 v175; // [rsp+D8h] [rbp-520h]
+  __int64 v176; // [rsp+E0h] [rbp-518h]
+  __int64 v177; // [rsp+E8h] [rbp-510h]
+  unsigned __int64 v178; // [rsp+F0h] [rbp-508h]
+  __int64 v179; // [rsp+F8h] [rbp-500h]
+  _QWORD v180[15]; // [rsp+100h] [rbp-4F8h] BYREF
+  __m256i v181; // [rsp+178h] [rbp-480h]
+  __m256i v182; // [rsp+1A0h] [rbp-458h] BYREF
+  unsigned __int8 v183; // [rsp+1C0h] [rbp-438h]
+  _BYTE v184[112]; // [rsp+1D0h] [rbp-428h] BYREF
+  __m256i v185; // [rsp+240h] [rbp-3B8h] BYREF
+  __m256i v186; // [rsp+260h] [rbp-398h]
+  unsigned __int8 *v187; // [rsp+280h] [rbp-378h]
+  __int64 v188; // [rsp+288h] [rbp-370h]
+  __m256i v189; // [rsp+290h] [rbp-368h] BYREF
+  _QWORD v190[4]; // [rsp+2B0h] [rbp-348h] BYREF
+  char v191[32]; // [rsp+2D0h] [rbp-328h] BYREF
+  __int64 v192; // [rsp+2F0h] [rbp-308h] BYREF
+  unsigned __int64 v193; // [rsp+2F8h] [rbp-300h]
+  __m256i v194; // [rsp+300h] [rbp-2F8h] BYREF
+  __m256i v195; // [rsp+320h] [rbp-2D8h] BYREF
+  __m256i v196; // [rsp+340h] [rbp-2B8h] BYREF
+  unsigned __int8 *v197; // [rsp+368h] [rbp-290h]
+  __int64 v198; // [rsp+370h] [rbp-288h] BYREF
+  __int64 v199; // [rsp+378h] [rbp-280h] BYREF
+  _BYTE v200[96]; // [rsp+380h] [rbp-278h] BYREF
+  _QWORD v201[2]; // [rsp+3E0h] [rbp-218h] BYREF
+  _QWORD v202[2]; // [rsp+3F0h] [rbp-208h] BYREF
+  _QWORD v203[4]; // [rsp+400h] [rbp-1F8h] BYREF
+  __m256i v204; // [rsp+420h] [rbp-1D8h] BYREF
+  __int128 v205; // [rsp+440h] [rbp-1B8h]
+  __m256i v206; // [rsp+450h] [rbp-1A8h]
+  __m256i v207; // [rsp+470h] [rbp-188h] BYREF
+  __int64 v208; // [rsp+498h] [rbp-160h] BYREF
+  unsigned __int8 *v209; // [rsp+4A0h] [rbp-158h]
+  unsigned __int64 v210; // [rsp+4A8h] [rbp-150h]
+  unsigned __int64 v211[4]; // [rsp+4B0h] [rbp-148h] BYREF
+  unsigned __int64 v212[4]; // [rsp+4D0h] [rbp-128h] BYREF
+  _QWORD v213[3]; // [rsp+4F8h] [rbp-100h] BYREF
+  _BYTE v214[32]; // [rsp+510h] [rbp-E8h] BYREF
+  _BYTE v215[32]; // [rsp+530h] [rbp-C8h] BYREF
+  _BYTE v216[32]; // [rsp+550h] [rbp-A8h] BYREF
+  __m256i v217; // [rsp+570h] [rbp-88h] BYREF
+  _BYTE v218[104]; // [rsp+590h] [rbp-68h] BYREF
+  _2_doubles v219; // 0:kr80_16.16
+  _2_doubles v220; // 0:kr190_16.16
+  _2_doubles result; // 0:xmm0_8.8,8:xmm1_8.8
+
+  v201[0] = a4;
+  v201[1] = a5;
+  v9 = *a3;
+  if ( *a3 == 0 )
+    goto LABEL_33;
+  if ( v9 == 5 )
+    v12 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "index", 5);
+  else
+    v12 = nullptr;
+  v13 = byte_140686BB0;
+  if ( v12 == nullptr )
+    v12 = byte_140686BB0;
+  if ( *v12 != 2 )
+  {
+LABEL_11:
+    v15 = false;
+    goto LABEL_12;
+  }
+  v14 = *((_QWORD *)v12 + 1);
+  if ( v14 != 0 )
+  {
+    if ( (_DWORD)v14 == 1 )
+    {
+      v12 = *((unsigned __int8 **)v12 + 2);
+      v15 = true;
+      goto LABEL_12;
+    }
+    goto LABEL_11;
+  }
+  v12 = *((unsigned __int8 **)v12 + 2);
+  v15 = (__int64)v12 >= 0;
+LABEL_12:
+  v177 = (__int64)v12;
+  if ( v9 == 5 )
+    v16 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "size", 4);
+  else
+    v16 = nullptr;
+  if ( v16 == nullptr )
+    v16 = byte_140686BB0;
+  if ( *v16 != 2 || (v17 = *((_QWORD *)v16 + 1)) == 2 )
+  {
+    v18 = false;
+  }
+  else
+  {
+    v170 = *((_QWORD *)v16 + 2);
+    v18 = (_DWORD)v17 == 1 || v170 >= 0;
+  }
+  if ( v9 == 5 )
+    v19 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "root", 4);
+  else
+    v19 = nullptr;
+  if ( v19 == nullptr )
+    v19 = byte_140686BB0;
+  v20 = 0;
+  v21 = *((_QWORD *)v19 + 2);
+  if ( *v19 == 3 )
+    v20 = *((_QWORD *)v19 + 2);
+  if ( !v18 || !v15 || *v19 != 3 )
+  {
+LABEL_33:
+    v25 = 72;
+    v26 = sub_14047D340(0, 72);
+    if ( v26 != 0 )
+    {
+      v27 = v26;
+      v28 = "This update isn't in Frost's public update log, so it wasn't downloaded.";
+      v29 = 72;
+LABEL_103:
+      v219 = sub_140645250(v27, v28, v29);
+      result._0 = v219._0;
+      result._1 = v219._1;
+      *a1 = v25;
+      a1[1] = v27;
+      a1[2] = v25;
+      return result;
+    }
+    goto LABEL_205;
+  }
+  v22 = *((_QWORD *)v19 + 3);
+  v198 = v170;
+  v192 = v20;
+  v193 = v22;
+  v171 = v21;
+  if ( v9 == 5 )
+  {
+    v23 = v22;
+    v24 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "sig", 3);
+    v22 = v23;
+  }
+  else
+  {
+    v24 = nullptr;
+  }
+  if ( v24 == nullptr )
+    v24 = byte_140686BB0;
+  v30 = 0;
+  v31 = 1;
+  if ( *v24 == 3 )
+  {
+    v31 = *((_QWORD *)v24 + 2);
+    v30 = *((_QWORD *)v24 + 3);
+  }
+  v199 = v170;
+  v202[0] = v20;
+  v178 = v22;
+  v202[1] = v22;
+  sub_14011E759(
+    v180,
+    (__int64)"n5LmPJ+8+YfBEJuCluIXY1JDg6nkZzCRONRLCwYsY+RWqJGfBJX5cgDgTR7KKkGS6UymAD4E5a6Zcq+p4h9Y1A==",
+    0x58u);
+  sub_14011E759(&v180[3], v31, v30);
+  v32 = v180[0];
+  v33 = v180[3];
+  if ( __OFSUB__(-v180[0], 1) || __OFSUB__(-v180[3], 1) )
+  {
+    if ( !__OFSUB__(-v180[0], 1) )
+      sub_1402BBDDE(v180[0], v180[1], 1, 1);
+    if ( __OFSUB__(-v33, 1) )
+      goto LABEL_101;
+    v45 = v180[4];
+    v46 = v33;
+    goto LABEL_100;
+  }
+  v176 = v180[1];
+  v34 = v180[4];
+  if ( v180[2] != 64 || v180[5] != 64 )
+  {
+LABEL_99:
+    sub_1402BBDDE(v33, v34, 1, 1);
+    v46 = v32;
+    v45 = v176;
+LABEL_100:
+    sub_1402BBDDE(v46, v45, 1, 1);
+    goto LABEL_101;
+  }
+  v188 = v180[3];
+  v168 = v180[0];
+  v35 = (unsigned __int8 *)sub_14047D340(0, 1);
+  if ( v35 == nullptr )
+    sub_14064F1A5(1, 1);
+  *v35 = 4;
+  v208 = 1;
+  v209 = v35;
+  v210 = 1;
+  sub_1402DAC0E(&v208, v176, 64);
+  v36 = v210;
+  v197 = a2;
+  v187 = v209;
+  if ( v210 == 0 )
+    goto LABEL_85;
+  v37 = *v209;
+  if ( ((v37 < 6) & (0x3Du >> v37)) != 1 || v210 != qword_140BC6968[v37] )
+    goto LABEL_85;
+  a2 = v209;
+  v38 = 0;
+  if ( v210 < 0x41 )
+    v38 = 65 - v210;
+  sub_1406459E0(&v184[v210], 0, v38);
+  sub_140645250(v184, a2, v36);
+  qmemcpy(v200, v184, 60);
+  *(_QWORD *)&v173[45] = *(_QWORD *)&v184[57];
+  *(_OWORD *)&v173[32] = *(_OWORD *)&v184[44];
+  *(_QWORD *)&v200[57] = *(_QWORD *)&v173[45];
+  LOBYTE(a2) = v184[0];
+  sub_14009C0F7((unsigned int)a2);
+  if ( (_BYTE)a2 != 0 )
+  {
+    sub_14009C0F7((unsigned int)a2);
+    sub_14009C0F7((unsigned int)a2);
+    if ( ((unsigned __int8)a2 & 6) == 2 )
+    {
+      v42 = (unsigned int)a2;
+      LOBYTE(v42) = (unsigned __int8)a2 & 1;
+      v43 = sub_14041060B(v42, v41);
+      v44 = sub_14000678E((__int64)v173, (__int64)&v200[1], v43);
+      LOBYTE(v44) = v174;
+    }
+    else if ( (_BYTE)a2 == 5 )
+    {
+      a2 = nullptr;
+      v47 = sub_14041060B(0, v41);
+      sub_14000678E((__int64)v184, (__int64)&v200[1], v47);
+      memset(v173, 0, 32);
+      v159 = v184[72];
+      v48 = -(__int64)v184[72];
+      do
+      {
+        *(_QWORD *)&v173[(_QWORD)a2] = *(_QWORD *)((char *)qword_14066AE80 + (_QWORD)a2)
+                                     ^ v48
+                                     & (*(_QWORD *)((char *)qword_14066AE80 + (_QWORD)a2)
+                                      ^ *(_QWORD *)&v184[(_QWORD)a2]);
+        a2 += 8;
+      }
+      while ( a2 != (unsigned __int8 *)32 );
+      v195 = *(__m256i *)v173;
+      memset(v173, 0, 32);
+      for ( i = 0; i != 4; ++i )
+        *(_QWORD *)&v173[8 * i] = qword_14066AE80[i + 4] ^ v48 & (qword_14066AE80[i + 4] ^ *(_QWORD *)&v184[8 * i + 32]);
+      v196 = *(__m256i *)v173;
+      v50 = -(char)v159 & (v184[64] ^ 1) ^ 1;
+      v189 = v195;
+      qmemcpy(v190, v173, sizeof(v190));
+      v191[0] = v50;
+      sub_140356676(&v173[32], &unk_140C318C0, &v196);
+      *(__m256i *)v173 = v195;
+      v173[64] = v50;
+      v51 = v203;
+      sub_140356787(v203, &v196);
+      memset(&v185, 0, sizeof(v185));
+      v52 = 3;
+      do
+      {
+        v185.m256i_i64[v52] = _byteswap_uint64(*v51++);
+        v53 = v52-- != 0;
+      }
+      while ( v53 );
+      v207 = v185;
+      v54 = &v182;
+      sub_140356787(&v182, &v173[32]);
+      memset(&v185, 0, sizeof(v185));
+      v55 = 3;
+      do
+      {
+        v185.m256i_i64[v55] = _byteswap_uint64(v54->m256i_i64[0]);
+        v54 = (__m256i *)((char *)v54 + 8);
+        v53 = v55-- != 0;
+      }
+      while ( v53 );
+      v194 = v185;
+      v56 = 0;
+      for ( j = 0; j != 4; ++j )
+      {
+        v58 = (v56 >> 63) + v194.m256i_i64[j];
+        v56 = ((unsigned __int64)(v56 >> 63) + __PAIR128__(v56 >> 63, v194.m256i_i64[j]) - v207.m256i_u64[j]) >> 64;
+      }
+      LOBYTE(v56) = v56 & 1;
+      v59 = sub_14041060B(v56, v58);
+      memset(&v182, 0, sizeof(v182));
+      v60 = -(__int64)v59;
+      for ( k = 0; k != 4; ++k )
+        v182.m256i_i64[k] = v190[k] ^ v60 & (v190[k] ^ *(_QWORD *)&v173[8 * k + 32]);
+      v186 = v182;
+      v185 = v195;
+      *(__m256i *)v173 = v195;
+      *(__m256i *)&v173[32] = v182;
+      v173[64] = v50;
+      v44 = v159;
+      v174 = v159;
+      LOBYTE(a2) = 5;
+    }
+    else
+    {
+      sub_140356702(&v189);
+      memset(v203, 0, sizeof(v203));
+      memset(v184, 0, 32);
+      v160 = LOBYTE(v190[0]);
+      v62 = -(__int64)LOBYTE(v190[0]);
+      for ( m = 0; m != 4; ++m )
+        *(_QWORD *)&v184[8 * m] = v203[m] ^ v62 & (v203[m] ^ v189.m256i_i64[m]);
+      v204 = *(__m256i *)v184;
+      sub_140356702(v173);
+      memset(&v194, 0, sizeof(v194));
+      memset(v184, 0, 32);
+      v164 = v173[32];
+      v64 = -(__int64)v173[32];
+      for ( n = 0; n != 4; ++n )
+        *(_QWORD *)&v184[8 * n] = v194.m256i_i64[n] ^ v64 & (v194.m256i_i64[n] ^ *(_QWORD *)&v173[8 * n]);
+      v217 = *(__m256i *)v184;
+      sub_1403562A6(&v182, &v204, &v204);
+      sub_1403562A6(v184, &v217, &v217);
+      sub_1403562A6(&v195, v184, &v217);
+      sub_1403562A6(v184, &unk_14066AE40, &v217);
+      sub_1403565D3(&v185, &v195, v184);
+      sub_1403565D3(&v195, &v185, &unk_14066AE60);
+      *(__m256i *)v184 = v217;
+      *(__m256i *)&v184[32] = v204;
+      v66 = sub_140356282(&v182, &v195);
+      v67 = v164;
+      LOBYTE(v67) = v66 & v164;
+      v69 = sub_14041060B(v67, v68);
+      v70 = v160;
+      LOBYTE(v70) = v69 & v160;
+      v44 = sub_14041060B(v70, v71);
+      qmemcpy(v173, v184, 64);
+      v173[64] = 0;
+      v174 = v44;
+    }
+  }
+  else
+  {
+    LOBYTE(v40) = 1;
+    v44 = sub_14041060B(v40, v39);
+    qmemcpy(v173, qword_14066AE80, sizeof(v173));
+    v174 = v44;
+  }
+  memset(&v189, 0, sizeof(v189));
+  v72 = v44;
+  v73 = -(__int64)(unsigned __int8)v44;
+  for ( ii = 0; ii != 4; ++ii )
+    v189.m256i_i64[ii] = qword_14066AE80[ii] ^ v73 & (qword_14066AE80[ii] ^ *(_QWORD *)&v173[ii * 8]);
+  v179 = v189.m256i_i64[1];
+  v165 = v189.m256i_i64[0];
+  *(_OWORD *)v184 = *(_OWORD *)&v189.m256i_u64[2];
+  memset(&v189, 0, sizeof(v189));
+  for ( jj = 0; jj != 4; ++jj )
+    v189.m256i_i64[jj] = qword_14066AE80[jj + 4] ^ v73 & (qword_14066AE80[jj + 4] ^ *(_QWORD *)&v173[8 * jj + 32]);
+  *(__m256i *)&v184[16] = v189;
+  v76 = v173[64];
+  sub_14009C0F7((unsigned int)a2);
+  LOBYTE(v77) = (_BYTE)a2 == 0;
+  v79 = sub_14041060B(v77, v78);
+  LOBYTE(v79) = (v79 & 1) == 0;
+  v81 = sub_14041060B(v79, v80);
+  LOBYTE(v81) = v72 & v81;
+  if ( (unsigned __int8)sub_14041060B(v81, v82) == 1 )
+  {
+    LOBYTE(v72) = (v76 ^ 1) & -(char)v72 ^ 1;
+    v161 = v72;
+    qmemcpy(v173, v184, 48);
+    v175 = 0;
+  }
+  else
+  {
+LABEL_85:
+    v175 = 1;
+    v165 = 0;
+    v161 = 1;
+  }
+  v83 = 0;
+  v84 = 0;
+  do
+  {
+    v85 = v84;
+    v86 = *(_BYTE *)(v34 + v83++);
+    v84 = v85 + (v85 != 32);
+    v184[v85] = v86;
+  }
+  while ( v83 != 32 );
+  qmemcpy(v211, v184, sizeof(v211));
+  v87 = 32;
+  v88 = 0;
+  do
+  {
+    v89 = v88;
+    v88 = v89 + (v89 != 32);
+    v90 = *(_BYTE *)(v34 + v87++);
+    v184[v89] = v90;
+  }
+  while ( v87 != 64 );
+  qmemcpy(v212, v184, sizeof(v212));
+  sub_1400163AC((__int64)v184, v211);
+  if ( *(_DWORD *)v184 == 1 )
+  {
+    v91 = 1;
+    v92 = 0;
+    v93 = v161;
+    v94 = v179;
+    goto LABEL_97;
+  }
+  v92 = *(_QWORD *)&v184[8];
+  a2 = *(unsigned __int8 **)&v184[16];
+  qmemcpy(v200, &v184[8], 32);
+  sub_1400163AC((__int64)v184, v212);
+  if ( *(_DWORD *)v184 == 1 )
+  {
+    v93 = v161;
+    v94 = v179;
+LABEL_96:
+    v91 = 1;
+    v92 = 0;
+    goto LABEL_97;
+  }
+  v189 = *(__m256i *)&v184[8];
+  v95 = sub_140016436((__int64)v200);
+  v93 = v161;
+  v94 = v179;
+  if ( v95 != 0 )
+    goto LABEL_96;
+  v96 = sub_140016436((__int64)&v189);
+  v93 = v161;
+  if ( v96 != 0 )
+    goto LABEL_96;
+  v205 = *(_OWORD *)&v200[16];
+  v206 = v189;
+  v91 = 0;
+LABEL_97:
+  v180[0] = v175;
+  v180[1] = v165;
+  v180[2] = v94;
+  qmemcpy(&v180[3], v173, 48);
+  LOBYTE(v180[9]) = v93;
+  v180[10] = v91;
+  v180[11] = v92;
+  v180[12] = a2;
+  *(_OWORD *)&v180[13] = v205;
+  v181 = v206;
+  if ( (v175 | v91) != 0 )
+  {
+    sub_140085649(v180);
+    sub_1402BBDDE(v208, v187, 1, 1);
+    v32 = v168;
+    v33 = v188;
+    goto LABEL_99;
+  }
+  v186 = *(__m256i *)&v180[5];
+  v185 = *(__m256i *)&v180[1];
+  v196 = v181;
+  v195 = *(__m256i *)&v180[11];
+  sub_140085649(v180);
+  v180[0] = &v199;
+  v180[1] = sub_1402D4680;
+  v180[2] = v202;
+  v180[3] = sub_1402BCDF3;
+  sub_1402BB5D0(v213, &unk_140BB83E7, v180);
+  v98 = v213[1];
+  v99 = v213[2];
+  *(__m256 *)v180 = ymmword_140BC5AE0;
+  memset(&v180[4], 0, 73);
+  v166 = v213[1];
+  if ( v213[2] > 0x3Fu )
+  {
+    v175 = v213[2] & 0x3F;
+    v100 = v213[1] + (v213[2] & 0x7FFFFFFFFFFFFFC0LL);
+    v180[4] = v213[2] >> 6;
+    sub_14046EABA(v180, v213[1], v213[2] >> 6);
+    v98 = v100;
+    v99 = v175;
+  }
+  sub_140645250(&v180[5], v98, v99);
+  LOBYTE(v180[13]) = v99;
+  qmemcpy(v184, v180, sizeof(v184));
+  sub_140289250(v216);
+  *(__m256i *)&v180[4] = v186;
+  *(__m256i *)v180 = v185;
+  *(_OWORD *)&v180[8] = xmmword_14066D378;
+  *(_OWORD *)&v180[10] = xmmword_14066D388;
+  v102 = sub_14041060B(v161, v101);
+  memset(v173, 0, 32);
+  v103 = -(__int64)v102;
+  for ( kk = 0; kk != 4; ++kk )
+    *(_QWORD *)&v173[kk * 8] = v180[kk] ^ v103 & (v180[kk] ^ qword_14066B778[kk]);
+  qmemcpy(v200, v173, 32);
+  memset(v173, 0, 32);
+  for ( mm = 0; mm != 4; ++mm )
+    *(_QWORD *)&v173[8 * mm] = v180[mm + 4] ^ v103 & (v180[mm + 4] ^ qword_14066B778[mm + 4]);
+  qmemcpy(&v200[32], v173, 32);
+  memset(v173, 0, 32);
+  for ( nn = 0; nn != 4; ++nn )
+    *(_QWORD *)&v173[8 * nn] = v180[nn + 8] ^ v103 & (v180[nn + 8] ^ qword_14066B778[nn + 8]);
+  qmemcpy(&v200[64], v173, 32);
+  sub_1403561AD(v214, v216);
+  v107 = sub_140356282(&v195, &unk_140C318C0);
+  LOBYTE(v107) = (v107 & 1) == 0;
+  LOBYTE(v180[0]) = sub_14041060B(v107, v108);
+  if ( LOBYTE(v180[0]) != 1
+    || (v109 = sub_140356282(&v196, &unk_140C318C0),
+        LOBYTE(v109) = (v109 & 1) == 0,
+        LOBYTE(v180[0]) = sub_14041060B(v109, v110),
+        LOBYTE(v180[0]) != 1) )
+  {
+    v153 = v180;
+    goto LABEL_201;
+  }
+  sub_14035735C(v180, &v196);
+  v173[0] = v180[4];
+  if ( LOBYTE(v180[4]) != 1 )
+  {
+    v153 = v173;
+LABEL_201:
+    sub_14064EF03(0, v153, &unk_140CA86C2, &stru_140BC5720);
+  }
+  qmemcpy(v218, v180, 32);
+  sub_140356D43(v215, v214, v218);
+  sub_140356D43(&v207, &v195, v218);
+  sub_14029905D(v173, &unk_140BC5960, v215);
+  sub_14029905D(v180, v200, &v207);
+  sub_140007818((__int64)&v189, (__int64)v173, (__int64)v180);
+  sub_140356966(&v182, v191);
+  memset(&v194, 0, sizeof(v194));
+  memset(v180, 0, 32);
+  v162 = v183;
+  v111 = -(__int64)v183;
+  for ( i1 = 0; i1 != 4; ++i1 )
+    v180[i1] = v194.m256i_i64[i1] ^ v111 & (v194.m256i_i64[i1] ^ v182.m256i_i64[i1]);
+  qmemcpy(v203, v180, sizeof(v203));
+  sub_1403562A6(v173, &v189, v203);
+  sub_1403562A6(&v173[32], v190, v203);
+  qmemcpy(v180, v173, 64);
+  LOBYTE(v180[8]) = 0;
+  LOBYTE(v180[9]) = v162;
+  memset(&v182, 0, sizeof(v182));
+  for ( i2 = 0; i2 != 4; ++i2 )
+    v182.m256i_i64[i2] = qword_14066AE80[i2] ^ v111 & (qword_14066AE80[i2] ^ v180[i2]);
+  *(__m256i *)v173 = v182;
+  memset(&v182, 0, sizeof(v182));
+  for ( i3 = 0; i3 != 4; ++i3 )
+    v182.m256i_i64[i3] = qword_14066AE80[i3 + 4] ^ v111 & (qword_14066AE80[i3 + 4] ^ v180[i3 + 4]);
+  *(__m256i *)&v173[32] = v182;
+  sub_140356787(&v182, v173);
+  sub_1403561AD(v180, &v182);
+  v115 = sub_140356282(&v195, v180);
+  sub_1402BBDDE(v208, v187, 1, 1);
+  sub_1402BBDDE(v188, v34, 1, 1);
+  sub_1402BBDDE(v168, v176, 1, 1);
+  sub_1402BBDDE(v213[0], v166, 1, 1);
+  if ( v115 == 0 )
+  {
+LABEL_101:
+    v25 = 77;
+    v97 = sub_14047D340(0, 77);
+    if ( v97 == 0 )
+      sub_14064F081(1, 77);
+    v27 = v97;
+    v28 = "The update log's head isn't signed by Frost, so the update wasn't downloaded.";
+    v29 = 77;
+    goto LABEL_103;
+  }
+  sub_14011F1A9(v184, a6, a7);
+  v180[0] = v201;
+  v180[1] = sub_1402BCDF3;
+  v180[2] = v184;
+  v180[3] = sub_140001D25;
+  sub_1402BB5D0(v173, &unk_140BB8D05, v180);
+  sub_1402BBDDE(*(_QWORD *)v184, *(_QWORD *)&v184[8], 1, 1);
+  v116 = *(_QWORD *)&v173[8];
+  v163 = *(_QWORD *)v173;
+  v117 = *(_QWORD *)&v173[16];
+  sub_140120088(v180, v171, v178);
+  v118 = v180[0];
+  if ( !__OFSUB__(-v180[0], 1) )
+  {
+    v172 = v180[1];
+    v167 = v180[2];
+    v180[0] = &unk_140CAA8A0;
+    v180[1] = 1;
+    v180[2] = v116;
+    v180[3] = v117;
+    sub_14011E5B6(&v189, v180, 2);
+    v178 = v118;
+    if ( v9 == 5 )
+      v122 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "inclusion", 9);
+    else
+      v122 = nullptr;
+    if ( v122 == nullptr )
+      v122 = byte_140686BB0;
+    sub_140122008(v180, (__int64)v122);
+    if ( __OFSUB__(0, v180[0]) )
+    {
+      v123 = 0;
+      *(_QWORD *)v173 = 0;
+      *(_QWORD *)&v173[8] = 8;
+      *(_QWORD *)&v173[16] = 0;
+      v124 = 8;
+    }
+    else
+    {
+      qmemcpy(v173, v180, 24);
+      v123 = v180[2];
+      v124 = v180[1];
+    }
+    v125 = v177;
+    if ( v177 < 0 || v177 >= v170 )
+    {
+      sub_1402BBDDE(v189.m256i_i64[0], v189.m256i_i64[1], 1, 1);
+      goto LABEL_158;
+    }
+    v169 = v116;
+    v126 = v170 - 1;
+    v127 = *(_OWORD *)v189.m256i_i8;
+    v128 = v189.m256i_i64[2];
+    if ( v123 != 0 )
+    {
+      v176 = v124 + 24 * v123;
+      while ( v126 != 0 )
+      {
+        v177 = v127;
+        if ( (v125 & 1) != 0 || v125 == v126 )
+        {
+          v132 = *(_OWORD *)(v124 + 8);
+          v180[0] = &unk_140CA86C2;
+          v180[1] = 1;
+          *(_OWORD *)&v180[2] = v132;
+          v180[4] = *((_QWORD *)&v127 + 1);
+          v180[5] = v128;
+          v133 = v125;
+          sub_14011E5B6(v184, v180, 3);
+          sub_1402BBDDE(v177, *((_QWORD *)&v127 + 1), 1, 1);
+          v131 = v133;
+          v128 = *(_QWORD *)&v184[16];
+          v127 = *(_OWORD *)v184;
+          if ( (v133 & 1) == 0 )
+          {
+            v134 = v133;
+            do
+            {
+              v131 >>= 1;
+              v126 >>= 1;
+              if ( v134 == 0 )
+                break;
+              v135 = (v134 & 2) == 0;
+              v134 = v131;
+            }
+            while ( v135 );
+          }
+        }
+        else
+        {
+          v129 = *(_OWORD *)(v124 + 8);
+          v180[0] = &unk_140CA86C2;
+          v180[1] = 1;
+          v180[2] = *((_QWORD *)&v127 + 1);
+          v180[3] = v128;
+          *(_OWORD *)&v180[4] = v129;
+          v130 = v125;
+          sub_14011E5B6(v184, v180, 3);
+          sub_1402BBDDE(v177, *((_QWORD *)&v127 + 1), 1, 1);
+          v131 = v130;
+          v128 = *(_QWORD *)&v184[16];
+          v127 = *(_OWORD *)v184;
+        }
+        v124 += 24;
+        v125 = v131 >> 1;
+        v126 >>= 1;
+        if ( v124 == v176 )
+          goto LABEL_146;
+      }
+      goto LABEL_157;
+    }
+LABEL_146:
+    if ( v126 != 0 || v128 != v167 )
+    {
+LABEL_157:
+      sub_1402BBDDE(v127, *((_QWORD *)&v127 + 1), 1, 1);
+LABEL_158:
+      v140 = *(_QWORD *)&v173[16];
+      if ( *(_QWORD *)&v173[16] != 0 )
+      {
+        v141 = *(_QWORD *)&v173[8];
+        do
+        {
+          sub_14029BC68(v141, 1, 1);
+          v141 += 24;
+          --v140;
+        }
+        while ( v140 != 0 );
+      }
+      sub_14029BC68(v173, 8, 24);
+      v142 = sub_14047D340(0, 72);
+      if ( v142 != 0 )
+      {
+        v143 = v142;
+        sub_140645250(v142, "This update isn't in Frost's public update log, so it wasn't downloaded.", 72);
+        *a1 = 72;
+        a1[1] = v143;
+        a1[2] = 72;
+LABEL_163:
+        v121 = v163;
+        sub_1402BBDDE(v178, v172, 1, 1);
+        goto LABEL_164;
+      }
+LABEL_205:
+      sub_14064F081(1, 72);
+    }
+    v136 = sub_1406458E0(*((_QWORD *)&v127 + 1), v172, v167);
+    sub_1402BBDDE(v127, *((_QWORD *)&v127 + 1), 1, 1);
+    if ( v136 != 0 )
+      goto LABEL_158;
+    v137 = *(_QWORD *)&v173[16];
+    if ( *(_QWORD *)&v173[16] != 0 )
+    {
+      v138 = *(_QWORD *)&v173[8];
+      do
+      {
+        sub_14029BC68(v138, 1, 1);
+        v138 += 24;
+        --v137;
+      }
+      while ( v137 != 0 );
+    }
+    sub_14029BC68(v173, 8, 24);
+    if ( __OFSUB__(0, a8[1]) )
+    {
+LABEL_153:
+      sub_140484260(
+        (unsigned int)v184,
+        *((_QWORD *)v197 + 26),
+        *((_QWORD *)v197 + 27),
+        (unsigned int)"update-log.txt[FLog::",
+        14);
+      v180[0] = &v198;
+      v180[1] = sub_1402D4680;
+      v180[2] = &v192;
+      v180[3] = sub_1402BCDF3;
+      sub_1402BB5D0(v173, &unk_140CBD2D9, v180);
+      v180[0] = sub_1402E9A14(v184, v173);
+      if ( v180[0] != 0 )
+        sub_14031C559(v180);
+      *a1 = 0x8000000000000000uLL;
+      sub_1402BBDDE(v178, v172, 1, 1);
+      v139 = v163;
+      goto LABEL_165;
+    }
+    v144 = *a8;
+    if ( v170 == *a8 )
+    {
+      if ( a8[3] == v193 && (unsigned int)sub_1406458E0(a8[2], v192, v193) == 0 )
+        goto LABEL_153;
+    }
+    else if ( v170 > *a8 )
+    {
+      if ( v9 == 5 )
+        v145 = (unsigned __int8 *)sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "from", 4);
+      else
+        v145 = nullptr;
+      if ( v145 == nullptr )
+        v145 = byte_140686BB0;
+      if ( *v145 != 2 || (v146 = *((_QWORD *)v145 + 1)) == 2 )
+      {
+        v147 = 0;
+      }
+      else if ( (_DWORD)v146 == 1 )
+      {
+        v147 = *((_QWORD *)v145 + 2);
+      }
+      else
+      {
+        v156 = *((_QWORD *)v145 + 2);
+        v147 = 0;
+        if ( v156 > 0 )
+          v147 = v156;
+      }
+      if ( v147 == v144 )
+      {
+        sub_140120088(v180, a8[2], a8[3]);
+        v148 = v180[0];
+        v149 = 0;
+        v150 = 1;
+        if ( __OFSUB__(-v180[0], 1) )
+          v148 = 0;
+        else
+          v150 = v180[1];
+        v151 = v180[2];
+        if ( __OFSUB__(-v180[0], 1) )
+          v151 = 0;
+        if ( v9 == 5 )
+          v149 = sub_140468B6A(*((_QWORD *)a3 + 1), *((_QWORD *)a3 + 2), "consistency", 11);
+        if ( v149 != 0 )
+          v13 = (unsigned __int8 *)v149;
+        sub_140122008(v180, (__int64)v13);
+        if ( __OFSUB__(0, v180[0]) )
+        {
+          *(_QWORD *)v184 = 0;
+          *(_QWORD *)&v184[8] = 8;
+          *(_QWORD *)&v184[16] = 0;
+          i4 = sub_14011DFF5(v144, v170, v150, v151, v172, v167, 8, 0);
+        }
+        else
+        {
+          qmemcpy(v184, v180, 24);
+          v154 = v180[2];
+          v155 = v180[1];
+          for ( i4 = sub_14011DFF5(v144, v170, v150, v151, v172, v167, v180[1], v180[2]); v154 != 0; --v154 )
+          {
+            sub_14029BC68(v155, 1, 1);
+            v155 += 24;
+          }
+        }
+        sub_14029BC68(v184, 8, 24);
+        sub_1402BBDDE(v148, v150, 1, 1);
+        v116 = v169;
+        if ( i4 != 0 )
+          goto LABEL_153;
+      }
+    }
+    sub_140067D9C(
+      a1,
+      (__int64)"Frost's update log doesn't match what this PC saw before, so the update wasn't downloaded. Tell the Frost team.",
+      111);
+    goto LABEL_163;
+  }
+  v119 = sub_14047D340(0, 72);
+  if ( v119 == 0 )
+    goto LABEL_205;
+  v120 = v119;
+  sub_140645250(v119, "This update isn't in Frost's public update log, so it wasn't downloaded.", 72);
+  *a1 = 72;
+  a1[1] = v120;
+  a1[2] = 72;
+  v121 = v163;
+LABEL_164:
+  v139 = v121;
+LABEL_165:
+  v220 = sub_1402BBDDE(v139, v116, 1, 1);
+  result._0 = v220._0;
+  result._1 = v220._1;
+  return result;
+}
+
+
+----- FUNCTION sub_1402483F0 0x1402483F0 -----
+
+================ TARGET pending 0x140BB8409 ================
+addr=0x140BB8409 bytes='70656e64696e672e7478747372632d74' text='pending.txtsrc-tauri\\src\\update.rs'
+name=aPendingTxt flags=0x5000D400
+  xref from 0x14011D5E3 type=1 func=sub_14011D5AB
+
+----- FUNCTION sub_14011D5AB 0x14011D5AB -----
+_2_doubles __rust sub_14011D5AB(int a1, int a2, int a3)
+{
+  __int64 v4; // rbx
+  __int64 v5; // [rsp+30h] [rbp-38h] BYREF
+  __int64 v6; // [rsp+38h] [rbp-30h]
+  int v7; // [rsp+40h] [rbp-28h]
+
+  sub_140484260((unsigned int)&v5, a2, a3, (unsigned int)&unk_140BB8389, 6);
+  v4 = v6;
+  sub_140484260(a1, v6, v7, (unsigned int)"pending.txt", 11);
+  return sub_1402BBDDE(v5, v4, 1, 1);
+}
+

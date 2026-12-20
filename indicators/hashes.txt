@@ -1,0 +1,80 @@
+# SHA-256 and SHA-1 hashes of analysed files (build exec-20261220-210157, 2026-12-20)
+# Layout: label, size/note, then labelled SHA-256 and SHA-1 lines.
+
+FrostSetup.exe (top-level, installer that was analysed)
+    size: 72560656 bytes | installer bundle
+    SHA-256: 07a32c3e359fb907f182d718ff91062b2f852e7d85c01064792ee4550cda71c7
+    SHA-1:   a2d6e3d9fe5826956220b65176065476072f37ba
+
+FrostSetup.exe (copy inside builds/exec-20261220-210157)
+    size: 72484294 bytes | installer bundle, older than top-level
+    SHA-256: eaf9667a687f951827b9024050cab8da25d971509964fed3417a6dfb498ee442
+    SHA-1:   557533a75adec69cd6c021f449f1db4966cbdf54
+
+FrostSetup.dll (inside .NET single-file bundle)
+    size: 378368 bytes | .NET installer assembly
+    SHA-256: 9d8070bc64d10754e6911b48c8002b34235c58db5ed1123f42f22182df01da3d
+    SHA-1:   37349ea6b37f1c6c895197a019caca75a1f126db
+
+Frost.exe (packed on disk)
+    size: 14346240 bytes | Tauri app
+    SHA-256: 07b0981322da8c9590c65909a8cf6ee00ba2033c23b9332e536052a162a52dd2
+    SHA-1:   40748fcd4a6a46c7d3670a0808b11bccbee18d3e
+
+Frost.exe (unpacked memory dump, rebuilt PE)
+    size: 14106624 bytes | Tauri app, unpacked
+    SHA-256: b851a1fdf119db2cf952ca06c501a47818cfb29fc934378457459679f0c4dce8
+    SHA-1:   350b9da97b584c1a6c65afefd0ce49a4a8ee138a
+
+FrostInj.exe
+    size: 145408 bytes | injector
+    SHA-256: 3522140d3af55460e22c4a9573399da20fe9938b3d6929495ba395b4fb421887
+    SHA-1:   077720bf084775e6c6131a6e7c101b855ac68548
+
+Frost-Module.dll (packed on disk)
+    size: 9106432 bytes | injected module
+    SHA-256: ab8bb2779a788b16d51b047e612681714700bbf272db8aefab046f43f43554d5
+    SHA-1:   d0acb712371b87a85bd608be6b12a16c8a3da98e
+
+Frost-Module.dll (unpacked memory dump, rebuilt PE)
+    size: 9547776 bytes | injected module, unpacked
+    SHA-256: 00744e69f378a71d01b93c0caa50e4a9b164cea3b4ba412b6838c9225af50b43
+    SHA-1:   d3d1867ceac46da2cc2d43879a907ea3769b5a25
+
+decompiler.exe (packed on disk)
+    size: 8842752 bytes | Luau decompiler server
+    SHA-256: 15c7a03162d0f74a54f64e851d89312d0e31198aaa1a156e5c17e2ee7f93d190
+    SHA-1:   aa72f3482c98134772cc174b116c4d1c7415f5c8
+
+decompiler.exe (unpacked memory dump, rebuilt PE)
+    size: 9875456 bytes | Luau decompiler server, unpacked
+    SHA-256: 54c09002ecf2f26b6c9e0012aff4de2db8ca551bbe6eddbb456b8aafd84aa21e
+    SHA-1:   a6171064aa4f6a2019bf9495315fed3837733282
+
+RobloxPlayerBeta.dll (Frost hijack DLL)
+    size: 58376656 bytes | Roblox DLL hijack
+    SHA-256: 2d521b72dd87f8196f77a0e5ddd82230930f4dd99511c12ad3c3c65fe624b7ce
+    SHA-1:   5b2f9a3978822ac29416be2677a3449ed187da5b
+
+# Embedded resource in the hijack DLL: RCDATA #101, 58164183 bytes (0x3778FD7)
+resource #101 of RobloxPlayerBeta.dll (hijack)
+    size: 58164183 bytes | RCDATA #101
+    SHA-256: 64a4bd4554b088ea1f57ed70fd9397c3abbb120941423b86f865436bab2d4f78
+    SHA-1:   b90472ec0ad46b449837da66694680262e23f58e
+
+# Rebuilt by sub_180011D00 from resource #101 (ChaCha20 + XPRESS Huffman; see tools/hijack_hash.py).
+# Both hard-coded SHA-256 checks inside the hijack DLL match these outputs.
+restored code chunk written to RobloxPlayerBeta.exe +0x1000
+    size: 110333952 bytes (0x6939000)
+    SHA-256: 0171b7aedbe6ecf60706a969aa988e3cb72ca290ac76f181ca65c79be9796cd7
+    SHA-1:   7f0c469ec3eab4a19ecb75e87edd0f003c71814a
+
+first 0x6938CDC bytes of that restored code chunk (the range the hijack DLL's SHA-256 check covers)
+    size: 110333148 bytes (0x6938CDC)
+    SHA-256: 54f2b387510f3dbcdadd1ff9ff6808d9e9f96f5e9e36e43af41bdfaa0b4d35cd4
+    SHA-1:   46189ff32c678adc0416384cf57b38602a969bf1
+
+restored RUNTIME_FUNCTION table written to RobloxPlayerBeta.exe +0x9454000
+    size: 3283020 bytes (0x32184C)
+    SHA-256: dde261c092a4e6dc0e81fc69511a53d5b5cd2a6d8f3fc895f42067ed3e646188
+    SHA-1:   f07832a83c61b90ffb12fbe3e7d2203df0ca5cdc

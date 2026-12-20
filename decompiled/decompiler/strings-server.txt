@@ -1,0 +1,243 @@
+# decompiler.exe (unpacked dump, image base 0x7ff6d7e70000). Filtered strings for the HTTP server and AST modules.
+# Not complete. See the full dump note in README.md.
+0x7FF6D859C4EE  t-workerH
+0x7FF6D861CE30  header_read_timeout
+0x7FF6D861D4AA  script_name
+0x7FF6D861D4B5  bytecode
+0x7FF6D861D4BF  decompilation
+0x7FF6D861D4CC  flags
+0x7FF6D861D4E6  struct JsonBatchItem with 3 elements
+0x7FF6D861D540  struct JsonBatchRequest with 4 elements
+0x7FF6D861D848  failed to park thread
+0x7FF6D861DA2D  decompile task failed: 
+0x7FF6D861DA67  Batch decompiled 
+0x7FF6D861DA8C  FROST_DECOMPILER_THREADS
+0x7FF6D861DAF8  FROST_DECOMPILER_UPLOAD_TIMEOUT_SECS
+0x7FF6D861DB1C  FROST_DECOMPILER_QUEUE_TIMEOUT_SECS
+0x7FF6D861DC82  x-script-name
+0x7FF6D861DC8F  Successfully decompiled bytecode.
+0x7FF6D861DD40  alloc::sync::Arc<decompiler::Admission>
+0x7FF6D861DE58  decompile queue full
+0x7FF6D861DE88  timed out waiting for a decompile slot
+0x7FF6D861DEAE  /decompile/raw
+0x7FF6D861DEBC  /decompile/batch
+0x7FF6D861DF10  Successfully decompiled raw bytecode.
+0x7FF6D861DF88  !unsupported decompile flag bits: 
+0x7FF6D861DFAD  invalid JSON batch: 
+0x7FF6D861E066  FROST_DECOMPILER_QUEUE_LIMIT
+0x7FF6D861E1B0  127.0.0.1:3000
+0x7FF6D861E1D9  Frost decompiler listening on 
+0x7FF6D861E1FA  Decompiling on 
+0x7FF6D861E20A  \n threads (
+0x7FF6D861E310  a shard can only be inserted by the thread that owns it, this is a bug!
+0x7FF6D861E410  \rstyle entry `
+0x7FF6D861E432  style `
+0x7FF6D861E810  request body upload timed out
+0x7FF6D861E9B7  a batch response builds
+0x7FF6D861E9E8  a batch result serializes
+0x7FF6D861EA21  unsupported decompile flag: 
+0x7FF6D861EA77  x-encode-key
+0x7FF6D861EA84  MDB1: 
+0x7FF6D861EAB9  MDB1: code too large 
+0x7FF6D861EAE9  MDB1: name too large 
+0x7FF6D861EB0B  MDB1: too many entries 
+0x7FF6D861EB55  MDB1: unsupported flags byte 0x
+0x7FF6D861EB7D  MDB1: unsupported version 
+0x7FF6D861EC15  x-decompile-style
+0x7FF6D861EC26  x-decompile-flags
+0x7FF6D861EC37  x-dont-reuse-var
+0x7FF6D861EC78  /decompile
+0x7FF6D861F638  AThread count overflowed the configured max count. Thread index = 
+0x7FF6D861F67C  , max threads = 
+0x7FF6D861F8C0  web-server\src\style.rs
+0x7FF6D861FC50  event web-server\src\main.rs:395decompiler
+0x7FF6D8620288  struct JsonBatchItem
+0x7FF6D862029C  struct JsonBatchRequest
+0x7FF6D86208E8  ThreadId
+0x7FF6D8621A18  ast\src\reconstruction_search.rs
+0x7FF6D8621A99  ast\src\formatter.rs
+0x7FF6D8621B70  ast\src\refine_names.rs
+0x7FF6D8621CA1  ast\src\deinline_safety.rs
+0x7FF6D8621E30  ast\src\closure_identity.rs
+0x7FF6D8621F79  ast\src\factor_common_tails.rs
+0x7FF6D8621FF6  ast\src\canonicalize_branches.rs
+0x7FF6D86220C0  ast\src\rebuild_table_literals.rs
+0x7FF6D862270A  ast\src\deinline.rs
+0x7FF6D8622908  ast\src\expr_deinline.rs
+0x7FF6D8622988  ast\src\reconstruction_stats.rs
+0x7FF6D8622AC0  ast\src\spell_constants.rs
+0x7FF6D8622B18  ast\src\copy_cleanup.rs
+0x7FF6D8622B30  ast\src\fold_tuple_copies.rs
+0x7FF6D8622D18  ast\src\deinline\fold.rs
+0x7FF6D8622EA0  ast\src\literal.rs
+0x7FF6D8622F98  ast\src\call_origins.rs
+0x7FF6D8623274  ast\src\local_declarations.rs
+0x7FF6D86232B0  ast\src\materialize_vectors.rs
+0x7FF6D862333C  ast\src\name_locals.rs
+0x7FF6D8623478  ast\src\inline_temps.rs
+0x7FF6D86234F0  ast\src\cleanup_final.rs
+0x7FF6D86235C0  ast\src\compound_bases.rs
+0x7FF6D86235DA  ast\src\fresh_closures.rs
+0x7FF6D86235F4  ast\src\simplify_gotos.rs
+0x7FF6D8623628  ast\src\cleanup_returns.rs
+0x7FF6D8623670  ast\src\coalesce_locals.rs
+0x7FF6D86236DE  ast\src\literal_sharing.rs
+0x7FF6D86237C0  ast\src\reroll_arithmetic.rs
+0x7FF6D862388F  ast\src\fold_function_names.rs
+0x7FF6D86238F0  ast\src\fold_import_callees.rs
+0x7FF6D8623928  ast\src\compact_conditionals.rs
+0x7FF6D8623990  ast\src\rebalance_expressions.rs
+0x7FF6D8623B20  ast\src\conditional_expressions.rs
+0x7FF6D8623B60  ast\src\materialize_value_captures.rs
+0x7FF6D8623BA0  ast\src\synthesize_terminal_helpers.rs
+0x7FF6D8624008  ast\src\deinline\evidence.rs
+0x7FF6D8624538  ast\src\naming_evidence.rs
+0x7FF6D862489B  reconstruction_prototypes
+0x7FF6D86248C6  reconstruction_single_prototype
+0x7FF6D862497D  reconstruction_force_report
+0x7FF6D8624E71  ast\src\inline_temps\usage.rs
+0x7FF6D8625848  bytecode_parameter_type_fallback
+0x7FF6D8625B9B  ast\src\lower_conditionals.rs
+0x7FF6D8625D64  ast\src\normalize_conditions\writes.rs
+0x7FF6D8626718  recorded_bytecode_parameter_annotationrecorded_bytecode_parameter_type_naming_hint
+0x7FF6D8626817  recorded_bytecode_local_type_naming_hint
+0x7FF6D8626B50   proto=p
+0x7FF6D8626F00  ast\src\for.rs
+0x7FF6D86273D9  equivalent arithmetic calls inferred from this bytecode helper; original call sites unknown
+0x7FF6D8627434   equivalent arithmetic calls inferred from this bytecode helper; original call sites unknown
+0x7FF6D862A11B  ast\src\name_spelling.rs
+0x7FF6D862A150  ast\src\numeric_facts.rs
+0x7FF6D862A278  ast\src\flatten_guards.rs
+0x7FF6D862AA90  ast\src\terminal_returns.rs
+0x7FF6D862ADC8  luau-v9-scalar-select-statements-v1
+0x7FF6D862B360  ast\src\cleanup_control_flow.rs
+0x7FF6D862B4B8  ast\src\forward_declarations.rs
+0x7FF6D862B541  ast\src\normalize_conditions.rs
+0x7FF6D862BFF0  ast\src\recover_guard_continue.rs
+0x7FF6D862C400  ast\src\materialize_call_receivers.rs
+0x7FF6D862C668  ast\src\table.rs
+0x7FF6D862C981   proto=p
+0x7FF6D862E51B  ast\src\global.rs
+0x7FF6D8631268  ast\src\evaluation_order.rs
+0x7FF6D8633080  phi_parameter_transport
+0x7FF6D8633148  phi_edge_transport
+0x7FF6D8633CC8  ast\src\dense.rs
+0x7FF6D863DAAC  read header from client timeouterror reading a body from connectionerror writing a body to connectionerror shutting down connection
+0x7FF6D863E410  \ttimeout `
+0x7FF6D863F599  IncompleteMessageUnexpectedMessageCanceledChannelClosedIoHeaderTimeoutBodyWriteShutdownMethodVersionVersionH2Uri
+0x7FF6D863F9FD  luau-lifter\src\lib.rs
+0x7FF6D863FA97  luau-lifter\src\metadata_index.rs
+0x7FF6D8640826  prototype
+0x7FF6D8640860  assertion failed: injected && !worker_thread.is_null()
+0x7FF6D86409E2  luau-lifter\src\reconstruction_candidates.rs
+0x7FF6D8640A98  luau-lifter\src\capture_effects.rs
+0x7FF6D8640C10  \n<bytecode:
+0x7FF6D8640C78  %malformed prototype graph: prototype 
+0x7FF6D8640CB9  %malformed prototype graph: prototype 
+0x7FF6D8640D73  Unknown Source of Errorfailed to decompile\n
+0x7FF6D8640EC9  luau-lifter\src\lifter.rs
+0x7FF6D8641018  luau-lifter\src\deserializer\function.rs
+0x7FF6D86410A4  mapped\nprototype 
+0x7FF6D86410CB  \nprototype 
+0x7FF6D86410EB  \nprototype 
+0x7FF6D8641138  luau-lifter\src\bytecode_validate.rs
+0x7FF6D86411E8  \nprototype 
+0x7FF6D86415BE  TYPES proto=
+0x7FF6D86415E2  TYPES proto=
+0x7FF6D8641618  TYPES-LOCAL proto=
+0x7FF6D8641A05  thread
+0x7FF6D8641AB8  0malformed prototype graph: cycle from prototype 
+0x7FF6D8641B30  %malformed prototype graph: prototype 
+0x7FF6D8641B79  %malformed prototype graph: prototype 
+0x7FF6D8641BE8  %malformed prototype graph: prototype 
+0x7FF6D8641C45  %malformed prototype graph: prototype 
+0x7FF6D8641CC8  *malformed prototype graph: main prototype 
+0x7FF6D8641D02   prototypes
+0x7FF6D8641D0F  Da NaN constant whose payload no source spelling makes, in prototype 
+0x7FF6D8641D56  ;a method name no identifier spells (NAMECALL) at prototype 
+0x7FF6D8641DF2  ) at prototype 
+0x7FF6D8641E7D  ) at prototype 
+0x7FF6D8641E95  1unsupported runtime opcode CMPPROTO at prototype 
+0x7FF6D8641ECF  =: runtime prototype identity has no faithful source predicate
+0x7FF6D8641F51  DECOMPILE
+0x7FF6D8642486  more registers than Luau allows (255)more locals at once than Luau allows (200)
+0x7FF6D86424ED  compact_style_retries
+0x7FF6D86425B7  valid Luau
+0x7FF6D8642D88  internal error: entered unreachable code: CMPPROTO must be rejected before lifting
+0x7FF6D86439DD  child prototype
+0x7FF6D8643B00  prototype budget or rootunsupported bytecode versionend_pc
+0x7FF6D8643BA0  \nprototype 
+0x7FF6D8643C95  \nprototype 
+0x7FF6D8643CBD  \nprototype 
+0x7FF6D8643CE1  \nprototype 
+0x7FF6D8643D74  closure prototype
+0x7FF6D8643DA0  \nprototype 
+0x7FF6D8643DE8  \nprototype 
+0x7FF6D8643EC6  import path
+0x7FF6D8643EFC  \nprototype 
+0x7FF6D86456E0  bytecode_proto_id
+0x7FF6D86456F1  bytecode_function_idclosure_constantretain_for_reconstructionnamed_store_foldinlined_by_compilerorphansparametersparameter_annotationsreturn_annotationparameter_name_hintsis_variadicbody
+0x7FF6D8645997  step_pcbody_pcfollow_pcprep_kindbase_registerresult_countauxbytecode_versionvm_profileexplicit_nil_args
+0x7FF6D86468F0  127.0.0.1:0
+0x7FF6D8646D93  CompletionPort
+0x7FF6D86475A0  RAYON_NUM_THREADS
+0x7FF6D8647710  owner thread
+0x7FF6D86477F0  The global thread pool has not been initialized.
+0x7FF6D8647898  ThreadPoolBuildError
+0x7FF6D86478C8  CurrentThreadAlreadyInPool
+0x7FF6D8648120  ast\src\telemetry.rs
+0x7FF6D8648150  MEDAL_PROFILE_JSON
+0x7FF6D86486E4  numeric-counter-export
+0x7FF6D86488CB  generic-export-write
+0x7FF6D86488DF  generic-export-reuse
+0x7FF6D8649264  CapturedCellReorderCapturedLoopResultRefLiveBranchRewriteForInitSuffixOrderForOriginMissingForOriginMismatchForOriginDuplicateForOriginPrepKindUnsupportedForProtocolEdgeTransferForInitEdgeTransferOrderUnmodeledCloseUnmodeledControl
+0x7FF6D864E788  mainfatal runtime error: drop of the panic payload panicked, aborting\n\t\nthread '
+0x7FF6D864E9B0  <unknown>\t\nthread '
+0x7FF6D864EC15  too many running threads in thread scope
+0x7FF6D864ECA8  fatal runtime error: current thread handle already set during thread spawn, aborting\n
+0x7FF6D864EDEE  failed to join on thread: 
+0x7FF6D864F578  3\nthread panicked while processing panic. aborting.\n
+0x7FF6D864F5AD  thread caused non-unwinding panic. aborting.\ncannot modify the panic hook from a panicking thread
+0x7FF6D864F819  Hcannot access a Thread Local Storage value during or after destruction: 
+0x7FF6D864F864  use of std::thread::current() is not possible after the thread's local data has been destroyed
+0x7FF6D864F930  fatal runtime error: init_current() was re-entrant, which indicates a bug in the Rust threading implementation, aborting\n
+0x7FF6D864FAB8  invalid port value
+0x7FF6D864FC68  Windows stdio in console mode does not support writing non-UTF-8 byte sequences
+0x7FF6D864FE28  the number of hardware threads is not known for the target platform
+0x7FF6D8650348  failed to generate unique thread ID: bitspace exhausted
+0x7FF6D86503D8  SetThreadDescription
+0x7FF6D8650400  WouldBlockfatal runtime error: an irrecoverable error occurred while synchronizing threads, aborting\n
+0x7FF6D8650465  thread name may not contain interior null bytes
+0x7FF6D8650C39  queue is not full; tail = 
+0x7FF6D8650E99  OS can't spawn worker thread: 
+0x7FF6D8651110  Cannot start a runtime from within a runtime. This happens because a function (like `block_on`) attempted to block the current thread while the thread is being used to drive asynchronous tasks.
+0x7FF6D8651898  TOKIO_WORKER_THREADS
+0x7FF6D8651FE8  The Tokio context thread-local variable has been destroyed.
+0x7FF6D8652F70  threads should not terminate unexpectedly
+0x7FF6D8653138  !inconsistent park_timeout state: 
+0x7FF6D8653340  expected `MultiThread::Context`expected `CurrentThread::Context`
+0x7FF6D8653498  `num_idle_threads` underflowed on thread exit
+0x7FF6D8653668  *inconsistent park_timeout state; actual = 
+0x7FF6D8653BD0  fatal runtime error: thread result panicked on drop, aborting\n
+0x7FF6D8653EF3  queue not empty
+0x7FF6D8654FA1  creating a new thread ID (
+0x7FF6D8654FBC  A) would exceed the maximum number of thread ID bits specified in 
+0x7FF6D8655088  <unnamed>thread '
+0x7FF6D865509B  3' attempted to panic at 'creating a new thread ID (
+0x7FF6D86550D0  A) would exceed the maximum number of thread ID bits specified in 
+0x7FF6D865551A  fatal runtime error: thread local panicked on drop, aborting\n
+0x7FF6D8655557  /!\ Tried to register the null callsite /!\\n This should never have happened and is definitely a bug. A `tracing` bug report would be appreciated.
+0x7FF6D8655618  /!\ Tried to access the null callsite's metadata /!\\n This should never have happened and is definitely a bug. A `tracing` bug report would be appreciated.
+0x7FF6D8679168  page_cross_thread_max_reclaim
+0x7FF6D8679638  no thread-local reserved for heap (%p)\n
+0x7FF6D8679660  unable to allocate memory for thread local storage\n
+0x7FF6D8679698  unable to allocate memory for a thread local heap\n
+0x7FF6D86796F0  unable to allocate memory for thread local data\n
+0x7FF6D8679848  %sthread 0x%tx: 
+0x7FF6D8679D00  corrupted thread-free list\n
+0x7FF6D8679D20  corrupted meta-data in thread-free list\n
+0x7FF6D867A148  threads
+0x7FF6D867A1B8  cannot enable large OS page support, error %lu\n
+0x7FF6D867A360  warning: unable to allocate hinted aligned OS memory (%zu bytes, error code: 0x%x, address: %p, alignment: %zu, flags: 0x%x)\n
+0x7FF6D867A3E0  unable to allocate aligned OS memory (0x%zx bytes, error code: 0x%x, address: %p, alignment: 0x%zx, flags: 0x%x)\n
+0x7FF6D867A460  out-of-memory on OS allocation, try again... (attempt %lu, 0x%zx bytes, error code: 0x%x, address: %p, alignment: 0x%zx, flags: 0x%x)\n

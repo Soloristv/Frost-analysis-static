@@ -1,0 +1,18 @@
+# Keep binaries and analysis leftovers out of the repository
+*.exe
+*.dll
+*.sys
+*.bin
+*.i64
+*.idb
+*.til
+*.pyc
+__pycache__/
+*.zip
+*.7z
+
+# Local analysis and build trees (never part of the repo)
+re/
+builds/
+cache/
+data/

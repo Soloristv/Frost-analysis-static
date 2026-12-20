@@ -1,0 +1,543 @@
+
+================ TARGET vault 0x140BB6BF8 ================
+addr=0x140BB6BF8 bytes='46726f7374206163636f756e74207661' text='Frost account vaultThe saved accounts belong to '
+name=unk_140BB6BF8 flags=0x9000
+  xref from 0x140110F2B type=1 func=sub_140110E6A
+  xref from 0x1401113C0 type=1 func=sub_140111345
+
+----- FUNCTION sub_140110E6A 0x140110E6A -----
+__int64 __rust sub_140110E6A(__int64 a1, __int64 a2)
+{
+  unsigned __int8 *v4; // rsi
+  char v5; // bl
+  __int64 v6; // r14
+  __int64 v7; // r14
+  __int64 v8; // r15
+  __int64 v9; // r12
+  __int64 v10; // rax
+  __int64 v11; // r12
+  __int64 v12; // r13
+  unsigned __int64 v13; // rcx
+  __int64 v14; // rax
+  __int64 v15; // rdx
+  __int64 v17; // [rsp+30h] [rbp-78h] BYREF
+  unsigned __int8 *v18; // [rsp+38h] [rbp-70h]
+  unsigned __int64 v19; // [rsp+40h] [rbp-68h]
+  __int64 v20; // [rsp+48h] [rbp-60h]
+  __int64 v21; // [rsp+50h] [rbp-58h] BYREF
+  __int64 v22; // [rsp+58h] [rbp-50h]
+  __int64 v23; // [rsp+60h] [rbp-48h]
+
+  sub_14005C160((__int64)&v17, (__int64)&unk_140D43880);
+  if ( (_DWORD)v17 == 1 )
+  {
+    v21 = (__int64)v18;
+    LOBYTE(v22) = v19;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v21,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB6BE0);
+  }
+  v4 = v18;
+  v5 = v19;
+  sub_140111077((int)&v17, *(_QWORD *)(a2 + 208), *(_QWORD *)(a2 + 216));
+  v6 = (__int64)v18;
+  sub_140497D50(&v21, v18, v19);
+  sub_1402BBDDE(v17, v6, 1, 1);
+  v7 = v21;
+  if ( __OFSUB__(-v21, 1) )
+  {
+    sub_14009072B(&v21);
+    *(_QWORD *)(a1 + 24) = 0;
+    *(_OWORD *)a1 = 0;
+  }
+  else
+  {
+    v8 = v22;
+    ((void (__rust *)(__int64 *, __int64, __int64, void *, __int64))loc_1400C69D3)(&v17, v22, v23, &unk_140BB6BF8, 19);
+    v9 = v17;
+    if ( __OFSUB__(-v17, 1) )
+    {
+      v10 = sub_14047D340(0, 67);
+      if ( v10 == 0 )
+        sub_14064F081(1, 67);
+      v11 = v10;
+      sub_140645250(v10, "The saved accounts belong to another Windows user and can't be read", 67);
+      *(_QWORD *)(a1 + 8) = 67;
+      *(_QWORD *)(a1 + 16) = v11;
+      *(_QWORD *)(a1 + 24) = 67;
+      *(_QWORD *)a1 = 1;
+    }
+    else
+    {
+      v12 = (__int64)v18;
+      sub_140008D10(&v17, (__int64)v18, v19);
+      if ( (_BYTE)v17 != 0 )
+      {
+        sub_140080291(&v17);
+        v14 = 0;
+        v15 = 0;
+      }
+      else
+      {
+        v14 = (__int64)v18;
+        v13 = v19;
+        v15 = v20;
+      }
+      *(_QWORD *)(a1 + 8) = v14;
+      *(_QWORD *)(a1 + 16) = v13;
+      *(_QWORD *)(a1 + 24) = v15;
+      *(_QWORD *)a1 = 0;
+      sub_1402BBDDE(v9, v12, 1, 1);
+    }
+    sub_1402BBDDE(v7, v8, 1, 1);
+  }
+  return sub_1400796F1(v4, v5);
+}
+
+
+----- FUNCTION sub_140111345 0x140111345 -----
+void __rust sub_140111345(_QWORD *a1, __int64 a2, __int64 *a3)
+{
+  unsigned __int8 *v6; // rbx
+  char v7; // si
+  __int64 v8; // r12
+  unsigned __int8 *v9; // r15
+  __int64 v10; // rbp
+  __int64 v11; // r14
+  void *v12; // rax
+  __int64 v13; // rsi
+  __int64 v14; // rbx
+  __int64 v15; // r12
+  __int64 v16; // r13
+  __int64 v17; // rax
+  char v18; // si
+  char v19; // [rsp+2Eh] [rbp-9Ah]
+  char v20; // [rsp+2Fh] [rbp-99h] BYREF
+  __int64 v21; // [rsp+30h] [rbp-98h] BYREF
+  unsigned __int8 *v22; // [rsp+38h] [rbp-90h]
+  unsigned __int64 v23; // [rsp+40h] [rbp-88h]
+  __int64 v24; // [rsp+50h] [rbp-78h] BYREF
+  __int64 v25; // [rsp+58h] [rbp-70h] BYREF
+  __int64 (__fastcall **v26)(); // [rsp+60h] [rbp-68h]
+  __int64 v27; // [rsp+68h] [rbp-60h]
+  __int128 v28; // [rsp+70h] [rbp-58h] BYREF
+  __int64 v29; // [rsp+80h] [rbp-48h]
+
+  sub_14005C160((__int64)&v21, (__int64)&unk_140D43880);
+  if ( (_DWORD)v21 == 1 )
+  {
+    v25 = (__int64)v22;
+    LOBYTE(v26) = v23;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v25,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB6E40);
+  }
+  v6 = v22;
+  v7 = v23;
+  sub_14000AA8C((__int64)&v21, a3);
+  v8 = v21;
+  if ( __OFSUB__(-v21, 1) )
+  {
+    *(_QWORD *)&v28 = v22;
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v28,
+      (unsigned int)&off_140675030,
+      (__int64)&stru_140BB6E58);
+  }
+  v9 = v6;
+  v19 = v7;
+  v10 = (__int64)v22;
+  sub_1400C67F6((__int64)&v25, (__int64)v22, v23, (__int64)&unk_140BB6BF8, 19);
+  v11 = v25;
+  if ( __OFSUB__(-v25, 1) )
+  {
+    v12 = (void *)sub_14047D340(0, 29);
+    if ( v12 == nullptr )
+      sub_14064F081(1, 29);
+    qmemcpy(v12, "Couldn't encrypt the accounts", 29);
+    *a1 = 29;
+    a1[1] = v12;
+    a1[2] = 29;
+    sub_1402BBDDE(v8, v10, 1, 1);
+    sub_1400796F1(v6, v7);
+  }
+  else
+  {
+    v13 = (__int64)v26;
+    v14 = v27;
+    sub_1402BBDDE(v8, v10, 1, 1);
+    sub_140111077((int)&v21, *(_QWORD *)(a2 + 208), *(_QWORD *)(a2 + 216));
+    v15 = (__int64)v22;
+    v16 = v13;
+    sub_1400C6A4A((__int64)v22, v23, v13, v14);
+    if ( v17 != 0 )
+    {
+      v24 = v17;
+      *(_QWORD *)&v28 = 0;
+      *((_QWORD *)&v28 + 1) = 1;
+      v29 = 0;
+      v27 = 1610612768;
+      v25 = (__int64)&v28;
+      v26 = &off_140674940;
+      v18 = v19;
+      if ( (unsigned __int8)sub_140480F90(&v24, &v25, &v28) != 0 )
+        sub_140650CF0(
+          (unsigned int)"a Display implementation returned an error unexpectedly",
+          55,
+          (unsigned int)&v20,
+          (unsigned int)&unk_140674DF0,
+          (__int64)&stru_140CCD8E8);
+      a1[2] = v29;
+      *(_OWORD *)a1 = v28;
+      sub_14031C559(&v24);
+    }
+    else
+    {
+      *a1 = 0x8000000000000000uLL;
+      v18 = v19;
+    }
+    sub_1402BBDDE(v11, v16, 1, 1);
+    sub_1400796F1(v9, v18);
+    sub_1402BBDDE(v21, v15, 1, 1);
+  }
+}
+
+
+================ TARGET accounts 0x140BB6C4E ================
+addr=0x140BB6C4E bytes='6163636f756e74732e64617468747470' text='accounts.dathttps://auth.roblox.com/v1/authentic'
+name=unk_140BB6C4E flags=0x9000
+  xref from 0x1401110AF type=1 func=sub_140111077
+
+----- FUNCTION sub_140111077 0x140111077 -----
+_2_doubles __rust sub_140111077(int a1, int a2, int a3)
+{
+  __int64 v4; // rbx
+  __int64 v5; // [rsp+30h] [rbp-38h] BYREF
+  __int64 v6; // [rsp+38h] [rbp-30h]
+  int v7; // [rsp+40h] [rbp-28h]
+
+  sub_140484260((unsigned int)&v5, a2, a3, (unsigned int)"Config", 6);
+  v4 = v6;
+  sub_140484260(a1, v6, v7, (unsigned int)&unk_140BB6C4E, 12);
+  return sub_1402BBDDE(v5, v4, 1, 1);
+}
+
+
+================ TARGET authed 0x140BB69E2 ================
+addr=0x140BB69E2 bytes='68747470733a2f2f75736572732e726f' text='https://users.roblox.com/v1/users/authenticated\x1d'
+name= flags=0x0
+
+================ TARGET secrets 0x140BB790B ================
+addr=0x140BB790B bytes='736563726574732e6461740000ca69bb' text='secrets.dat'
+name= flags=0xF01200
+  xref from 0x140116CB2 type=1 func=sub_140116C20
+
+----- FUNCTION sub_140116C20 0x140116C20 -----
+_2_doubles __rust sub_140116C20(__int64 a1, __int64 a2, __int64 a3, signed __int64 a4, char a5, _QWORD *a6)
+{
+  __int64 v8; // rdi
+  _QWORD *v10; // r14
+  __int64 v11; // rbx
+  unsigned __int64 v12; // r12
+  __int64 v13; // rbx
+  void *v14; // rax
+  __int64 v17; // r14
+  __int64 v18; // rdx
+  __int64 v19; // rbx
+  __int64 v20; // r14
+  __m256i *v21; // rcx
+  __int128 *v22; // rax
+  __int64 v23; // rcx
+  __int64 v24; // rdi
+  __int8 v25; // al
+  __int64 v26; // rcx
+  int v27; // edx
+  __int16 v28; // r8
+  __int8 v29; // r9
+  __int64 v30; // rcx
+  __int64 v31; // rdx
+  __int64 v32; // rax
+  __int64 v33; // rbx
+  __int64 v34; // rax
+  __int64 v35; // rbp
+  __int64 v36; // rbx
+  __int64 v37; // r15
+  _OWORD *v38; // rax
+  __int64 v39; // rbx
+  __int128 v40; // kr100_16
+  __int64 v41; // rax
+  __int64 v42; // r8
+  __int64 v43; // rdi
+  char v44; // [rsp+36h] [rbp-F2h]
+  char v45; // [rsp+37h] [rbp-F1h] BYREF
+  __m256i v46; // [rsp+38h] [rbp-F0h] BYREF
+  __int64 v47; // [rsp+58h] [rbp-D0h]
+  __m256i v48; // [rsp+60h] [rbp-C8h] BYREF
+  __m256i v49; // [rsp+80h] [rbp-A8h] BYREF
+  __int128 v50; // [rsp+A0h] [rbp-88h] BYREF
+  __int64 v51; // [rsp+B0h] [rbp-78h]
+  unsigned __int8 *v52; // [rsp+B8h] [rbp-70h]
+  __int64 v53; // [rsp+C0h] [rbp-68h] BYREF
+  __int64 v54; // [rsp+C8h] [rbp-60h] BYREF
+  __int64 v55; // [rsp+D0h] [rbp-58h]
+  unsigned __int64 v56; // [rsp+D8h] [rbp-50h]
+  _2_doubles v57; // 0:kr50_16.16
+  _2_doubles v58; // 0:krF0_16.16
+  _2_doubles result; // 0:xmm0_8.8,8:xmm1_8.8
+
+  v8 = a2;
+  if ( dword_140D3D2C0 != 0 )
+  {
+    v49.m256i_i64[0] = (__int64)&off_140D3D2A0;
+    v46.m256i_i64[0] = (__int64)&v49;
+    LOBYTE(a2) = 1;
+    sub_14065E850(
+      (unsigned int)&dword_140D3D2C0,
+      a2,
+      (unsigned int)&v46,
+      (unsigned int)&unk_140673848,
+      (__int64)&stru_140CCC5F8);
+  }
+  v10 = a6;
+  if ( sub_140138922(off_140D3D2A0, qword_140D3D2A8, a3, a4) == 0 )
+  {
+    v14 = (void *)sub_14047D340(0, 31);
+    if ( v14 == nullptr )
+      sub_14064F081(1, 31);
+    result._0 = 6.476033163092748e170;
+    qmemcpy(v14, "That secret name isn't allowed.", 31);
+    *(_QWORD *)(a1 + 8) = 31;
+    *(_QWORD *)(a1 + 16) = v14;
+    *(_QWORD *)(a1 + 24) = 31;
+    *(_BYTE *)a1 = 6;
+    goto LABEL_24;
+  }
+  sub_140484260((unsigned int)&v46, *(_QWORD *)(v8 + 208), *(_QWORD *)(v8 + 216), (unsigned int)"Config", 6);
+  v11 = v46.m256i_i64[1];
+  sub_140484260((unsigned int)&v54, v46.m256i_i32[2], v46.m256i_i32[4], (unsigned int)"secrets.dat", 11);
+  sub_1402BBDDE(v46.m256i_i64[0], v11, 1, 1);
+  sub_14005C160((__int64)&v46, (__int64)&unk_140D43880);
+  if ( v46.m256i_i32[0] == 1 )
+  {
+    v49.m256i_i64[0] = v46.m256i_i64[1];
+    v49.m256i_i8[8] = v46.m256i_i8[16];
+    sub_140650CF0(
+      (unsigned int)"called `Result::unwrap()` on an `Err` value",
+      43,
+      (unsigned int)&v49,
+      (unsigned int)&off_1406750F0,
+      (__int64)&stru_140BB7918);
+  }
+  v52 = (unsigned __int8 *)v46.m256i_i64[1];
+  v44 = v46.m256i_i8[16];
+  v12 = v56;
+  v47 = v55;
+  sub_140497D50(&v46, v55, v56);
+  v13 = v46.m256i_i64[0];
+  if ( __OFSUB__(-v46.m256i_i64[0], 1) )
+  {
+    sub_14009072B(v46.m256i_i64);
+  }
+  else
+  {
+    v17 = v46.m256i_i64[1];
+    ((void (__rust *)(__m256i *, __int64, __int64, const char *, __int64))loc_1400C69D3)(
+      &v49,
+      v46.m256i_i64[1],
+      v46.m256i_i64[2],
+      "Frost secrets",
+      13);
+    v18 = v17;
+    v10 = a6;
+    sub_1402BBDDE(v13, v18, 1, 1);
+    v19 = v49.m256i_i64[0];
+    if ( !__OFSUB__(-v49.m256i_i64[0], 1) )
+    {
+      v20 = v49.m256i_i64[1];
+      sub_140008D10(&v46, v49.m256i_i64[1], v49.m256i_u64[2]);
+      if ( v46.m256i_i32[0] != 1 )
+      {
+        v51 = v46.m256i_i64[3];
+        v50 = *(_OWORD *)&v46.m256i_u64[1];
+        sub_1402BBDDE(v19, v20, 1, 1);
+        v10 = a6;
+        goto LABEL_13;
+      }
+      sub_140080291(&v46);
+      sub_1402BBDDE(v19, v20, 1, 1);
+      v10 = a6;
+    }
+  }
+  *(_QWORD *)&v50 = 0;
+  v51 = 0;
+LABEL_13:
+  if ( a5 != 0 )
+  {
+    if ( __OFSUB__(0, *v10) )
+    {
+      sub_14032D213(&v46, &v50, a3, a4);
+      if ( v46.m256i_i8[0] != 6 )
+      {
+        v21 = &v46;
+LABEL_33:
+        sub_140089A56(v21);
+        goto LABEL_34;
+      }
+      goto LABEL_34;
+    }
+    if ( a4 < 0 )
+    {
+      v23 = 0;
+      goto LABEL_21;
+    }
+    if ( a4 != 0 )
+    {
+      v32 = sub_14047D340(0, a4);
+      if ( v32 == 0 )
+      {
+        v23 = 1;
+LABEL_21:
+        sub_14064F081(v23, a4);
+      }
+      v33 = v32;
+      sub_140645250(v32, a3, a4);
+      v34 = a4;
+    }
+    else
+    {
+      v33 = 1;
+      v34 = 0;
+    }
+    v48.m256i_i64[0] = v34;
+    v48.m256i_i64[1] = v33;
+    v48.m256i_i64[2] = a4;
+    v46.m256i_i64[3] = v10[2];
+    *(_OWORD *)&v46.m256i_u64[1] = *(_OWORD *)v10;
+    v46.m256i_i8[0] = 3;
+    sub_140468CE2(&v49, &v50, &v48, &v46);
+    if ( v49.m256i_i8[0] != 6 )
+    {
+      v21 = &v49;
+      goto LABEL_33;
+    }
+LABEL_34:
+    sub_14000AA8C((__int64)&v46, (__int64 *)&v50);
+    v35 = v46.m256i_i64[0];
+    if ( __OFSUB__(-v46.m256i_i64[0], 1) )
+    {
+      v48.m256i_i64[0] = v46.m256i_i64[1];
+      sub_140650CF0(
+        (unsigned int)"called `Result::unwrap()` on an `Err` value",
+        43,
+        (unsigned int)&v48,
+        (unsigned int)&off_140675030,
+        (__int64)&stru_140BB7930);
+    }
+    v36 = v46.m256i_i64[1];
+    sub_1400C67F6((__int64)&v49, v46.m256i_i64[1], v46.m256i_i32[4], (__int64)"Frost secrets", 13);
+    v37 = v49.m256i_i64[0];
+    if ( __OFSUB__(-v49.m256i_i64[0], 1) )
+    {
+      v38 = (_OWORD *)sub_14047D340(0, 16);
+      if ( v38 == nullptr )
+        sub_14064F081(1, 16);
+      *v38 = *(_OWORD *)"Couldn't encrypt";
+      *(_QWORD *)(a1 + 8) = 16;
+      *(_QWORD *)(a1 + 16) = v38;
+      *(_QWORD *)(a1 + 24) = 16;
+      *(_BYTE *)a1 = 6;
+      sub_1402BBDDE(v35, v36, 1, 1);
+      v39 = v47;
+    }
+    else
+    {
+      v40 = *(_OWORD *)&v49.m256i_u64[1];
+      sub_1402BBDDE(v35, v36, 1, 1);
+      v39 = v47;
+      sub_1400C6A4A(v47, v12, v40, *((__int64 *)&v40 + 1));
+      if ( v41 == 0 )
+        goto LABEL_41;
+      v53 = v41;
+      v49.m256i_i64[0] = 0;
+      *(_OWORD *)&v49.m256i_u64[1] = 1u;
+      v46.m256i_i64[2] = 1610612768;
+      v46.m256i_i64[0] = (__int64)&v49;
+      v46.m256i_i64[1] = (__int64)&off_140674940;
+      if ( (unsigned __int8)sub_140480F90(&v53, &v46, v42) != 0 )
+        sub_140650CF0(
+          (unsigned int)"a Display implementation returned an error unexpectedly",
+          55,
+          (unsigned int)&v45,
+          (unsigned int)&unk_140674DF0,
+          (__int64)&stru_140CCD8E8);
+      v43 = v49.m256i_i64[0];
+      *(_OWORD *)v48.m256i_i8 = *(_OWORD *)&v49.m256i_u64[1];
+      sub_14031C559(&v53);
+      if ( !__OFSUB__(-v43, 1) )
+      {
+        *(_OWORD *)(a1 + 16) = *(_OWORD *)v48.m256i_i8;
+        *(_QWORD *)(a1 + 8) = v43;
+        *(_BYTE *)a1 = 6;
+      }
+      else
+      {
+LABEL_41:
+        *(_BYTE *)a1 = 0;
+      }
+      sub_1402BBDDE(v37, v40, 1, 1);
+    }
+    ((void (__rust *)(__int128 *))loc_140468DE8)(&v50);
+    sub_1400796F1(v52, v44);
+    v30 = v54;
+    v31 = v39;
+    goto LABEL_45;
+  }
+  v22 = (__int128 *)sub_140468B6A(v50, *((_QWORD *)&v50 + 1), a3, a4);
+  sub_14009B4AD((__int64)&v49, v22);
+  v46.m256i_i8[0] = 0;
+  if ( v49.m256i_i8[0] == 6 )
+  {
+    v48 = v46;
+  }
+  else
+  {
+    v48 = v49;
+    sub_140089A56(&v46);
+  }
+  v24 = v47;
+  v25 = v48.m256i_i8[0];
+  v26 = *(__int64 *)((char *)v48.m256i_i64 + 1);
+  v27 = *(__int32 *)((char *)&v48.m256i_i32[2] + 1);
+  v28 = *(__int16 *)((char *)&v48.m256i_i16[6] + 1);
+  v29 = v48.m256i_i8[15];
+  *(_OWORD *)(a1 + 16) = *(_OWORD *)&v48.m256i_u64[2];
+  *(_BYTE *)a1 = v25;
+  *(_QWORD *)(a1 + 1) = v26;
+  *(_DWORD *)(a1 + 9) = v27;
+  *(_WORD *)(a1 + 13) = v28;
+  *(_BYTE *)(a1 + 15) = v29;
+  ((void (__rust *)(__int128 *))loc_140468DE8)(&v50);
+  sub_1400796F1(v52, v44);
+  v57 = sub_1402BBDDE(v54, v24, 1, 1);
+  result._0 = v57._0;
+  result._1 = v57._1;
+LABEL_24:
+  v30 = *v10;
+  if ( __OFSUB__(-*v10, 1) )
+    return result;
+  v31 = v10[1];
+LABEL_45:
+  v58 = sub_1402BBDDE(v30, v31, 1, 1);
+  result._0 = v58._0;
+  result._1 = v58._1;
+  return result;
+}
+

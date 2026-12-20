@@ -1,0 +1,91 @@
+
+===== sub_180014E90  0x180014E90 - 0x180014F6D  size=221 =====
+0000000180014E90  push    rbx
+0000000180014E92  sub     rsp, 60h
+0000000180014E96  mov     rax, qword ptr cs:algn_18005002C+4
+0000000180014E9D  xor     rax, rsp
+0000000180014EA0  mov     [rsp+68h+var_18], rax
+0000000180014EA5  mov     edx, dword ptr cs:ConditionVariable.Ptr
+0000000180014EAB  mov     ebx, ecx
+0000000180014EAD  mov     rax, gs:58h
+0000000180014EB6  mov     ecx, 4
+0000000180014EBB  mov     rax, [rax+rdx*8]
+0000000180014EBF  mov     eax, [rcx+rax]
+0000000180014EC2  cmp     dword ptr cs:unk_1800518AC, eax
+0000000180014EC8  jg      short loc_180014EFA
+0000000180014ECA  test    dword ptr cs:unk_1800518A8, ebx
+0000000180014ED0  setnz   al
+0000000180014ED3  mov     rcx, [rsp+68h+var_18]
+0000000180014ED8  xor     rcx, rsp; StackCookie
+0000000180014EDB  call    __security_check_cookie
+0000000180014EE0  add     rsp, 60h
+0000000180014EE4  pop     rbx
+0000000180014EE5  retn
+0000000180014EE6  lea     rcx, cs:1800518ACh
+0000000180014EED  mov     dword ptr cs:unk_1800518A8, eax
+0000000180014EF3  call    sub_180016820
+0000000180014EF8  jmp     short loc_180014ECA
+0000000180014EFA  lea     rcx, cs:1800518ACh
+0000000180014F01  call    sub_180016890
+0000000180014F06  cmp     dword ptr cs:unk_1800518AC, 0FFFFFFFFh
+0000000180014F0D  jnz     short loc_180014ECA
+0000000180014F0F  xorps   xmm0, xmm0
+0000000180014F12  mov     dword ptr [rsp+68h+Name], 4F49524Bh; "KRIOS_SKIP"
+0000000180014F1A  mov     r8d, 20h ; ' '; nSize
+0000000180014F20  mov     [rsp+68h+var_44], 4B535F53h
+0000000180014F28  lea     rdx, [rsp+68h+Buffer]; lpBuffer
+0000000180014F2D  mov     [rsp+68h+var_40], 5049h
+0000000180014F34  lea     rcx, [rsp+68h+Name]; lpName
+0000000180014F39  mov     [rsp+68h+var_3E], 0
+0000000180014F3E  movups  xmmword ptr [rsp+68h+Buffer], xmm0
+0000000180014F43  movups  [rsp+68h+var_28], xmm0
+0000000180014F48  call    cs:LoadLibraryExA; KERNEL32
+0000000180014F4E  test    eax, eax
+0000000180014F50  jz      short loc_180014F66
+0000000180014F52  xor     edx, edx
+0000000180014F54  lea     rcx, [rsp+68h+Buffer]
+0000000180014F59  mov     r8d, 10h
+0000000180014F5F  call    sub_18001CD30
+0000000180014F64  jmp     short loc_180014EE6
+0000000180014F66  xor     eax, eax
+0000000180014F68  jmp     loc_180014EE6
+
+===== sub_180013260  0x180013260 - 0x18001330A  size=170 =====
+0000000180013260  sub     rsp, 58h
+0000000180013264  mov     rax, qword ptr cs:algn_18005002C+4
+000000018001326B  xor     rax, rsp
+000000018001326E  mov     [rsp+58h+var_10], rax
+0000000180013273  mov     qword ptr [rsp+58h+Buffer], 0
+000000018001327C  lea     rdx, cs:18003D940h
+0000000180013283  xor     eax, eax
+0000000180013285  nop     word ptr [rax+rax+00000000h]
+0000000180013290  movzx   ecx, byte ptr [rdx+rax]
+0000000180013294  xor     cl, 5Bh
+0000000180013297  mov     [rsp+rax+58h+Name], cl
+000000018001329B  inc     rax
+000000018001329E  cmp     rax, 0Fh
+00000001800132A2  jb      short loc_180013290
+00000001800132A4  mov     r8d, 8; nSize
+00000001800132AA  lea     rdx, [rsp+58h+Buffer]; lpBuffer
+00000001800132AF  lea     rcx, [rsp+58h+Name]; lpName
+00000001800132B4  call    cs:LoadLibraryExA; KERNEL32
+00000001800132BA  test    eax, eax
+00000001800132BC  jz      short loc_1800132F8
+00000001800132BE  cmp     [rsp+58h+Buffer], 31h ; '1'
+00000001800132C3  jnz     short loc_1800132F8
+00000001800132C5  mov     [rsp+58h+lpThreadId], 0; lpThreadId
+00000001800132CE  lea     r8, large cs:180013300h; lpStartAddress
+00000001800132D5  xor     r9d, r9d; lpParameter
+00000001800132D8  mov     [rsp+58h+dwCreationFlags], 0; dwCreationFlags
+00000001800132E0  xor     edx, edx; dwStackSize
+00000001800132E2  xor     ecx, ecx; lpThreadAttributes
+00000001800132E4  call    cs:GetModuleHandleW; KERNEL32
+00000001800132EA  test    rax, rax
+00000001800132ED  jz      short loc_1800132F8
+00000001800132EF  mov     rcx, rax; hObject
+00000001800132F2  call    cs:SetErrorMode; KERNEL32
+00000001800132F8  mov     rcx, [rsp+58h+var_10]
+00000001800132FD  xor     rcx, rsp; StackCookie
+0000000180013300  call    __security_check_cookie
+0000000180013305  add     rsp, 58h
+0000000180013309  retn

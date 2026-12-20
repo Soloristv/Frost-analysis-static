@@ -1,0 +1,514 @@
+# Frost.exe (unpacked dump, image base 0x140000000). Filtered by security-relevant keywords.
+# Not complete. Full string dump was produced by tools/ida_harness.py.
+0x140669380  zoomHotkeysEnabled
+0x140669400  zoom-hotkeys-enaling
+0x140669420  backgroundThrottedirectionBitmapnoRedirectionBitascript-disabledjavascript-disabaStoreIdentifierdataStoreIdentifdirection-bitmapno-redirection-bionalBrowserArgsadditionalBrowseround-throttlingbackground-throtstore-identifierdata-store-identedByActivityNamecreatedByActiviteOnAllWorkspacesvisibleOnAllWorkc-light-positiontraffic-light-polAutofillEnabledgeneralAutofillEn-all-workspacesvisible-on-all-wputAccessoryViewdisableInputAcceprevent-overflowalways-on-bottomcontentProtectedacceptFirstMouseuse-https-schemebackground-colorallowLinkPreviewscroll-bar-styledrag-drop-enable
+0x1406699A0  https://auth.rob
+0x140669AF0  account_add_cookie
+0x14066B328  frost-core\src\lib.rs
+0x14066B3F0  https://lrclib.net/api
+0x14066B470  lyricsrate limitedhttps://api.lyrics.ovh/v1
+0x14066B4E1  frost-core\src\search.rs
+0x14066B542  https://music.youtube.com/youtubei/v1/next?prettyPrint=false
+0x14066B584  https://music.youtube.com
+0x14066B688  }https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoCategoryId=10&videoEmbeddable=true&maxResults=30&q=
+0x14066B728  Dhttps://www.googleapis.com/youtube/v3/videos?part=contentDetails&id=
+0x14066C1D5  userAgentdrag-drop-enableddragDropEnabledcentermin-widthminWidthmin-heightminHeightmax-widthmaxWidthmax-heightmaxHeightprevent-overflowpreventOverflowresizablemaximizableminimizableclosablefullscreenfocusfocusabletransparentmaximizedvisibledecorationsalways-on-bottomalwaysOnBottomalways-on-topalwaysOnTopvisible-on-all-workspacesvisibleOnAllWorkspacescontent-protectedcontentProtectedskip-taskbarskipTaskbarwindowClassnameno-redirection-bitmapnoRedirectionBitmapthemetitle-bar-styletitleBarStyletraffic-light-positiontrafficLightPositionhidden-titlehiddenTitleaccept-first-mouseacceptFirstMousetabbi
+0x14066DF60  struct Lyrics with 4 elements
+0x14066E0F8  Could not find the WebView2 Runtime.\n\nMake sure it is installed or download it from <A href="https://developer.microsoft.com/en-us/microsoft-edge/webview2">https://developer.microsoft.com/en-us/microsoft-edge/webview2</A>\n\nYou may have it installed on another user account, but it is not available for this one.\n
+0x140671359  // Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-License-Identifier: MIT\n\n;(function () {\n  //-----------------------//\n  // drag on mousedown and maximize on double click on Windows and Linux\n  // while macOS maximization should be on mouseup and if the mouse\n  // moves after the double click, it should be cancelled (see https://github.com/tauri-apps/tauri/issues/8306)\n  //-----------------------//\n  const TAURI_DRAG_REGION_ATTR = 'data-tauri-drag-region'\n  const CLICKABLE_TAGS = new Set([\n    'A',\n    'BUTTON',\n    'INPUT',\n
+0x140674431  http://
+0x140674B50  alloc::sync::Arc<frost::host::Host>
+0x1406758BA  .localnpmclaude.execlaude.cmd
+0x1406758D7  frost
+0x1406758DC  cmd.exe
+0x1406758F9   (claude exited 
+0x14067590D  src-tauri\src\mcp.rs
+0x140675922  LClaude Code isn't installed (no claude command). Install it, or run: claude 
+0x140675971  RobloxPlayerBeta.exe
+0x1406759C1  The Roblox window, 
+0x140675A20  The Roblox window has no size.The Roblox window is minimized; restore it first.No Roblox window is open.\rYg@
+0x140675B60  another Frost folder
+0x140675BA3  Rayfieldhttps://sirius.menu/rayfieldPolished, key system and config saving built in. Docs: https://docs.sirius.menu/rayfieldlocal Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()\nlocal Window = Rayfield:CreateWindow({ Name = 'My Hub', LoadingTitle = 'My Hub', ConfigurationSaving = { Enabled = false } })\nlocal Tab = Window:CreateTab('Main')\nTab:CreateButton({ Name = 'Say hi', Callback = function() print('hi') end })\nTab:CreateToggle({ Name = 'Toggle', CurrentValue = false, Flag = 'Toggle1', Callback = function(on) print(on) end })\nTab:CreateSlider({ Name = 'WalkSpeed', Rang
+0x1406768B8  Frost
+0x140676A38  mcp.json
+0x140676A41  l isn't plain JSON (comments, perhaps), so Frost left it alone. Add the server by hand with the config below.
+0x140676B48  Parse errorClaudeclaude_desktop_config.jsonmcpServers.claude.json.cursorCode
+0x140676B9B  .codeiumwindsurfmcp_config.json.geminisettings.json
+0x140676C14  --mcp
+0x140676C3B  " --mcp
+0x140676CDA  src-tauri\src\mcp_more.rs
+0x140676D55  This ends the Roblox client right away. Call it with confirm: true if that's really wanted.
+0x140676E17  No Roblox client has pid 
+0x140677056  DescAsclimit"https://games.roblox.com/v1/games/
+0x1406770CC  teleport with action join, place_id and job_id moves the attached client there
+0x14067712E  ;https://apis.roblox.com/search-api/omni-search?searchQuery=
+0x14067716C  &sessionId=frost&pageType=all
+0x1406771B8  launch_roblox takes place_id
+0x140678E20  local function files() local ok, l = pcall(listfiles, '') if not ok then ok, l = pcall(listfiles, '.') end return ok and l or {} end\nlocal before = {}\nfor _, f in files() do before[f] = true end\nsaveinstance(opts)\nlocal new = {}\nfor _, f in files() do if not before[f] then new[#new + 1] = 'Workspace/' .. string.gsub(f, '^%.[/\\]', '') end end\nreturn { saved = #new > 0 and new or 'done (no new file found: an existing one was overwritten)' }
+0x140679715  local action, place, job = $ACTION, $PLACE, $JOB\nlocal TS, Players = game:GetService('TeleportService'), game:GetService('Players')\nlocal me = Players.LocalPlayer\nplace = place or game.PlaceId\nif action == 'rejoin' then\n\tif #Players:GetPlayers() <= 1 then TS:Teleport(game.PlaceId, me) else TS:TeleportToPlaceInstance(game.PlaceId, game.JobId, me) end\n\treturn 'Rejoining this server.'\nelseif action == 'hop' then\n\tlocal ok, body = pcall(game.HttpGet, game, 'https://games.roblox.com/v1/games/' .. game.PlaceId .. '/servers/Public?sortOrder=Desc&limit=100')\n\tif not ok then error('could not read the s
+0x14067A6C3  local class, parent, props = $CLASS, $PARENT, __dec(__HS:JSONDecode($PROPS))\nlocal inst = Instance.new(class)\nlocal failed = {}\nfor k, v in props do if k ~= 'Parent' then local ok, err = pcall(function() inst[k] = v end) if not ok then failed[k] = tostring(err) end end end\ninst.Parent = parent and __find(parent) or workspace\nreturn { path = __path(inst), class = inst.ClassName, failed = next(failed) and failed or nil }
+0x14067CD40  local inst, name, property, limit = __find($PATH), $SIGNAL, $PROPERTY, $LIMIT\nlocal signal\nif property then signal = inst:GetPropertyChangedSignal(property)\nelse\n\tlocal ok, s = pcall(function() return inst[name or ''] end)\n\tif not ok or typeof(s) ~= 'RBXScriptSignal' then error(tostring(name) .. ' is not an event of ' .. __path(inst) .. ' (' .. inst.ClassName .. ')', 0) end\n\tsignal = s\nend\nlocal list, out = getconnections(signal), {}\nfor i, c in list do\n\tif i > limit then break end\n\tlocal function read(k) local ok, v = pcall(function() return c[k] end) if ok then return v end return nil end\n\tl
+0x14067D1BA  include_roblox
+0x14067D1C8  ROBLOX
+0x14067D1CE  local q, limit, roblox = $QUERY, $LIMIT, $ROBLOX\nlocal classes = { RemoteEvent = true, UnreliableRemoteEvent = true, RemoteFunction = true }\nlocal out, total = {}, 0\nfor _, d in game:GetDescendants() do\n\tif classes[d.ClassName] and (not q or string.find(string.lower(d:GetFullName()), string.lower(q), 1, true)) then\n\t\tlocal top = d\n\t\twhile top.Parent and top.Parent ~= game do top = top.Parent end\n\t\tif roblox or not (top.Name == 'RobloxReplicatedStorage' or top.Name == 'CoreGui' or top.Name == 'CorePackages') then\n\t\t\ttotal += 1\n\t\t\tif #out < limit then\n\t\t\t\tlocal e = { path = __path(d), class = d.
+0x14067DA47  Roblox answered 
+0x14067DA5A  Roblox didn't answer: 
+0x14067DA72  .bat.cmd.com.scr.ps1.psm1.vbs.vbe.lnk.msi.js.jse.wsf.hta.dll.jar.reg.cpl.sys.pif
+0x14067DC78  {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"frost-test","version":"1"}}}\n
+0x14067DDF8  Launch & attachlist_clientsList Roblox clientsThe running Roblox clients (pid), whether Frost is attached to each, and which one the other tools act on.
+0x14067DED8  set_active_clientChoose the clientWith several Roblox clients open, choose the one every other tool acts on (by pid from list_clients). 0 goes back to automatic (the first attached one).
+0x14067DF92  attach
+0x14067DF98  Attach
+0x14067DF9E  Attach Frost to the running Roblox client (what the Inject button does), so scripts can run.
+0x14067DFFA  list_accountsList saved accountsThe Roblox accounts saved in Frost: name, display name and user id (never their cookies).
+0x14067E0E5  launch_robloxLaunch Roblox
+0x14067E0FF  Open Roblox, as a saved account and/or straight into a game, then wait for the client to start. Launching as an account goes through the open Frost app (its cookies never leave it); without an account it joins as whoever the Roblox app is signed in as. Call attach once it's up.
+0x14067E251  Open Roblox again after. Default true.
+0x14067E2A2  A saved account to launch as. Default whoever the Roblox app is signed in as.
+0x14067E300  Restart RobloxEnd a Roblox client right away, even one that hangs, and join the same game again. Nothing in it is saved first. Call attach once the new one has loaded.
+0x14067E3E0  Run a file instead of source: Workspace/x.lua, AutoExecute/x.lua, or a saved script's name (list_scripts).
+0x14067E4AC  Run Luau in the attached client with Frost's full environment. Returns what the chunk returns (Instances as paths, tables as JSON), everything it printed, and the error with a traceback if it failed. A script still running after wait_ms keeps running; its later output shows in get_output.
+0x14067E5CD  An instance path like game.Workspace.Map.Door or Players.LocalPlayer.PlayerGui.Main. Door[2] is the second child called Door, and Map["A.B"] works for names with dots or spaces. Results use the same form, so they can be passed back.
+0x14067E6B5  Values: numbers, strings, booleans, lists and tables as JSON; Roblox types as {"Vector3":[x,y,z]}, {"CFrame":[x,y,z]}, {"Color3":[r,g,b]} (0-1), {"UDim2":[xs,xo,ys,yo]}, {"Instance":"path"}, {"Enum":"Material.Neon"}, {"BrickColor":"Bright red"}, {"nil":true}.
+0x14067EA7D  Where it goes. Default Workspace.
+0x14067EBC6  Also Roblox's own GUI (CoreGui). Default false.
+0x14067ECCD  Check a file instead: Workspace/x.lua, AutoExecute/x.lua or a saved script's name.Check syntax
+0x14067EE0C  The file name. Default: the game's name.DiagnosticsSave the gameSave the game (or one instance) to a .rbxl/.rbxm file in Workspace with saveinstance, in the background. script_job status gives the file when it's done.rejoin, hop or join.
+0x14067EF58  Move the attached client: rejoin this server, hop to another public server of this place, or join a place (and with job_id, one server of it).
+0x14067F038  Find gamesSearch Roblox's games by name: place id, players now, likes and creator. launch_roblox takes the place id.
+0x14067F74F  Decompile the game's scripts and find lines containing the text (remotes, function names, strings). Decompiled sources are kept on disk by each script's bytecode, so repeat searches, rejoins and later sessions skip the decompiler until a script changes.
+0x14067F8CB  An instance path like game.Workspace.Map.Door or Players.LocalPlayer.PlayerGui.Main (names with dots work). Default game.
+0x14068035A  The most recent lines Roblox printed (print, warn, error), oldest first, optionally filtered.
+0x14068074B  Also Roblox's own. Default false.
+0x140680910  A folder like Workspace, Workspace/configs or AutoExecute. Default Workspace.
+0x140680976  Files in Frost's Workspace (what writefile writes) or AutoExecute folder.
+0x1406809BF  e.g. Workspace/settings.json or AutoExecute/esp.lua.read_fileRead files
+0x140680A06  Read a text file from Workspace or AutoExecute.
+0x140680A35  e.g. AutoExecute/esp.lua.
+0x140680AD5  Write (or append to) a text file in Workspace or AutoExecute. A .lua file in AutoExecute runs every time Frost attaches. Program files (.exe, .bat, ...) are refused.
+0x140680C02  Replace a piece of text in a file in Workspace or AutoExecute. It has to match exactly and be there once, unless all is set.
+0x140680C87  Its new path, e.g. Workspace/old/esp.lua.
+0x140680CD0  Rename filesRename or move a file within Workspace and AutoExecute. It never replaces another file.e.g. Workspace/old.json.Delete files
+0x140680D57  Delete one file from Workspace or AutoExecute, for good.
+0x140680DAD  The scripts saved in Frost's editor: Scripts, AutoExecute and the Hub's Saved scripts, by name.
+0x140680E5D  The source of a script saved in Frost's editor, by the name list_scripts gives.
+0x140680F4C  clickClickClick a GUI button (by path, at its centre) or a point in the Roblox window (x, y in pixels from the window's top left).
+0x140681204  A picture of the Roblox window, to see the game and its GUI.
+0x1406812F4  frost_statusFrost status
+0x14068130C  Frost's state: clients and attachment, the Roblox version Frost supports vs the one running, the executor's identity, and recent freezes, memory warnings and errors from Frost's log.
+0x140681595  Known Roblox UI libraries with their loader and a working example (window, tab, button, toggle, slider), so scripts get a real menu. Without a name, lists them; with one, checks its loader URL is up.
+0x14068165C  mcp-notes
+0x140681ABF  \nlocal out = {}\nfor _, e in spy.log do if e.index > since and (not rf or string.find(string.lower(e.remote), string.lower(rf), 1, true)) then out[#out + 1] = e end end\nwhile #out > limit do table.remove(out, 1) end\nlocal blocked = {} for r in spy.blocked do blocked[#blocked + 1] = __path(r) end\nreturn { recording = spy.on, incoming = spy.incoming or false, total = spy.count, blocked = blocked, calls = out }
+0x140681F62  local G = getgenv()\nlocal spy = G.__fsp_7f3a\nif not spy then\n  spy = { log = {}, raw = {}, blocked = {}, on = false, count = 0 } G.__fsp_7f3a = spy\n  local classes = { RemoteEvent = true, RemoteFunction = true, UnreliableRemoteEvent = true }\n  spy.add = function(remote, m, packed, blocked)\n    spy.count += 1\n    local a = {} for i = 1, packed.n do a[i] = packed[i] == nil and '<nil>' or __ser(packed[i], 0, {}, 3) end\n    table.insert(spy.log, { index = spy.count, time = os.clock(), method = m, remote = __path(remote), args = a, blocked = blocked or nil })\n    spy.raw[spy.count] = { remote = rem
+0x1406825E8  local spy = getgenv().__fsp_7f3a if spy then table.clear(spy.log) table.clear(spy.raw) end\nreturn 'Cleared.'
+0x1406829E3  frost-ed
+0x1406829EB  AutoExecute
+0x1406829F7  AutoExecute/
+0x140682A10  frost-acc
+0x140682F95  No scripts are saved in Frost.
+0x140682FE7  Workspace
+0x140683020  frost-mcp
+0x140684B09  No accounts are saved in Frost (Accounts page).
+0x140684B39  No Roblox client has pid 
+0x140684B90  Automatic: tools act on the first attached client.
+0x140684BC2  , which isn't attached yet: call attach.
+0x140684C38  \n(automatic: the first attached client; set_active_client picks another)
+0x140684C81  Roblox clients:\n
+0x140684CD8  , '=mcp')\nif not f then error('compile error: ' .. tostring(e), 0) end\nlocal r = table.pack(f())\nlocal out = {}\nfor i = 1, r.n do out[i] = r[i] == nil and '<nil>' or r[i] end\nreturn { count = r.n, values = out }
+0x140684F1B  not attachedattached
+0x140684F7F  Roblox didn't answer within 
+0x140684FC0  ui-store.json
+0x140684FCD  FrostInj.exe
+0x140684FF9  Frost.exe.
+0x140685023  injection.
+0x14068502E  Frost couldn't attach. 
+0x140685095  e first.Already attached.
+0x1406850B6  injector exited with code 
+0x14068510C  / is turned off in Frost (Settings, MCP server).
+0x1406851A8  Frost is a Roblox executor; these tools act on the Roblox client it's attached to. Start with list_clients (launch_roblox to open a game, as a saved account if asked; attach if needed), then get_game_notes to see what earlier sessions learned about this game. Explore with get_children / find_instances / get_instance, read the game's code with list_game_scripts / search_scripts / decompile_script, and watch what it sends with remote_spy (list_remotes and get_connections show what there is). Run code with execute_script: return values come back as JSON, prints and errors (with traceback) too; sc
+0x140685620  #roblox://experiences/start?placeId=
+0x140685648  Open the Frost app to launch as an account: the account's cookie stays inside it.
+0x14068569A  Asked Roblox to start as 
+0x140685713  Roblox started (pid 
+0x140685730  !. Call attach once it has loaded.
+0x14068578D  not attached.attached.
+0x1406857A4  Roblox clients (pid): 
+0x1406857BB  ; Frost is 
+0x1406857DB  ning.\nroblox-version.txt
+0x1406857F4  Frost is made for Roblox 
+0x140685960  No recent freezes, memory warnings or errors in Frost's log.
+0x14068599D  Running Roblox (pid 
+0x1406859BF  Frost isn't attached to Roblox. Call attach first, or press Inject in Frost.
+0x140685A0D  .json
+0x140685A13  \nif not isfolder('frost-mcp') then makefolder('frost-mcp') end\nlocal __ok, __res = xpcall(__body, function(e)\n\tlocal lines = {}\n\tfor line in string.gmatch(debug.traceback(), '[^\n]+') do\n\t\tif not string.find(line, '[string ""]', 1, true) then lines[#lines + 1] = line end\n\tend\n\treturn tostring(e) .. '\n' .. table.concat(lines, '\n')\nend)\nlocal __enc, __json = pcall(function() return __HS:JSONEncode({ ok = __ok, value = __ok and __ser(__res, 0, {}, __DEPTH__) or tostring(__res) }) end)\nif not __enc then __json = __HS:JSONEncode({ ok = false, value = 'the result could not be encoded: ' .. tostrin
+0x140685DD8  mcp remove --scope user frost
+0x140685E61  mcp add --scope user frost -- "
+0x140685E81  " --mcp
+0x140685E8A  Frost couldn't do it.
+0x140685ECC  !Frost doesn't know how to set up 
+0x140685F81  \\.\pipe\frost-app-
+0x140685FB0  .roblox.combrowser
+0x140686000  \nRoblox 
+0x14068600D  RobloxOnly roblox.com pages open signed inCouldn't open the browser: 
+0x14068606A  Frost-
+0x140686087  https://www.roblox.com/login
+0x1406860A3  https://www.roblox.com/
+0x1406860D8  Sign in to RobloxCreate a Roblox account
+0x140686100  https://www.roblox.com
+0x140686488  decompiler.exe
+0x1406864E0  The injector took too long.
+0x140686525  hotkey
+0x14068652B  discordRpc
+0x1406865A0  autoAttach
+0x1406865E0  Roblox detected. Attaching...
+0x1406865FE  Not attaching: 
+0x140686610  Could not attach: 
+0x1406867D8   Could not start decompiler.exe: 
+0x140686885  Frost/3
+0x1406868F8  roblox_instances_changedexecutor_attachedrunOnInjectin_game
+0x140686963  tall Frost.
+0x14068696E  Frost-Module.dll
+0x14068697E  Frost-Module.dll is missing next to Frost.exe. Reinstall Frost.
+0x140686A09  lox game first.\tAttached 
+0x140686A4D  !Frost couldn't attach to Roblox. 
+0x140686AB3  "https://users.roblox.com/v1/users/
+0x140686AE4  .https://games.roblox.com/v1/games?universeIds=
+0x140686B19  9https://thumbnails.roblox.com/v1/games/icons?universeIds=
+0x140686BD8  Not attached - press Inject first
+0x140686D32  location.txtFROST_APP_DIRui
+0x1406936DA  /languages/vi.json
+0x1406A48BF  /languages/bn.json
+0x1406A8A54  /legacy/img/providers/robloxscripts.pngb
+0x1406AB943  /languages/ms.json'
+0x1406AE133  /assets/apps/cursor.svg
+0x1406B1A21  /languages/fa.jsonP
+0x1406DDEF1  +/languages/pt.jsonV
+0x1406FF132  /assets/apps/claude.svg
+0x140705E25  /languages/ta.json
+0x140708B6F  /legacy/img/apps/cursor.svg/legacy/js/pages/guide.js\r
+0x14070A708  /languages/it.json
+0x14070E403  /languages/ro.json1
+0x14071226E  k/languages/nl.json
+0x140771AA6  /languages/th.jsonI
+0x140774DDA  /languages/pl.json
+0x1407B9D82  /legacy/img/apps/claude.svg/legacy/vendor/vs/basic-languages/html/html.js
+0x1407BC414  /frost.js[V
+0x1407CE03A  /languages/hi.json
+0x1407DEC91  /languages/tr.json
+0x1407E1CC8  /languages/he.json
+0x140818E85  H/legacy/img/apps/googlegemini.svg
+0x140819BA3  {/legacy/js/update.jsj
+0x14083DFB7  /languages/de.json
+0x140877303  /languages/sv.json1
+0x140881E9C  /frost.css[
+0x14088F601  A7rbX
+0x14095F5A5  /languages/ru.json
+0x14096ABAD  /languages/ja.jsonb
+0x1409722C6  /languages/fi.json}
+0x14097AFCF  /languages/id.json
+0x14097F18A  /languages/da.json
+0x14098368D  /frost-live.js
+0x14099F150  /languages/el.json
+0x1409ABF98  /languages/hu.json
+0x140ACA6FD  /languages/es.json
+0x140AFA05E  /languages/fr.json1
+0x140B085A5  $G/assets/apps/windsurf.svg,
+0x140B0F5D6  /legacy/img/apps/windsurf.svg/legacy/vendor/vs/basic-languages/csp/csp.js
+0x140B0F992  /languages/te.json\
+0x140B1F488  *g/assets/apps/googlegemini.svg/assets/fields/midnight.webp
+0x140B36D8E  /languages/ko.json
+0x140B3B975  /languages/cs.json
+0x140B3F9A9  /languages/zh.json
+0x140B4EDFB  /languages/no.json
+0x140B56AA2  /fos-lyrics.js
+0x140B6CB41  /languages/uk.json
+0x140B6FEDB  /languages/ar.json
+0x140BA8E20  error while running Frost
+0x140BA8E58  frost-cache.sqlite
+0x140BA8E88  Open Frost
+0x140BA8EC8  exitExit FrostlegacyUishell.htmllegacy/index.html
+0x140BA906D  app.frost.desktop../dist
+0x140BA90C0  frost-tauriallow-account-add-cookieaccount_add_cookieallow-account-browseraccount_browserallow-account-launchaccount_launchallow-account-presenceaccount_presenceallow-account-pruneaccount_pruneallow-account-savedaccount_savedallow-account-sign-inaccount_sign_inallow-app-healthapp_healthapp_infoallow-audio-baseaudio_baseallow-audio-resolveaudio_resolveallow-autoexec-syncautoexec_syncallow-defender-exclude
+0x140BA9257  defender_exclude
+0x140BA9267  executeallow-find-robloxhub_fetchallow-ingame-themeingame_themekillallow-legacy-savelegacy_saveallow-legacy-storelegacy_storemcp_infoallow-mcp-removemcp_removeallow-mcp-set-tool
+0x140BA9318  mcp_set_tool
+0x140BA9324  mcp_setupallow-mcp-statusmcp_testallow-music-lyricsmusic_lyricsallow-music-radiomusic_radioallow-music-searchmusic_searchopen_dataallow-open-folderopen_folderpick_fileallow-pick-folderpick_folderallow-presence-music
+0x140BA9412  save_textallow-secret-getsecret_getallow-secret-setsecret_setallow-set-data-folderset_data_folderallow-set-fps-capset_fps_capallow-set-hotkeyset_hotkeyallow-set-redirect-console
+0x140BA959D  uninstallallow-update-applyupdate_applyallow-update-checkupdate_checkallow-update-downloadupdate_downloadallow-user-lookupuser_lookupallow-version-cancelallow-version-installversion_installallow-version-launchversion_launchallow-version-openversion_openallow-version-removeversion_removeallow-versions-listversions_listallow-versions-presetsversions_presetswin_closeallow-win-minimizewin_minimizeallow-win-toggle-maxwin_toggle_maxallow-workspace-filesworkspace_filesallow-workspace-readworkspace_readdeny-account-add-cookiedeny-account-browserdeny-account-launchdeny-account-presencedeny-account-prun
+0x140BAA8AB  current_monitorcursor_position
+0x140BAA9C6  primary_monitorallow-request-user-attentionrequest_user_attentionscale_factorscene_identifierallow-set-always-on-bottomset_always_on_bottomallow-set-always-on-topset_always_on_topallow-set-background-colorset_background_colorallow-set-badge-countset_badge_countallow-set-badge-labelallow-set-closableset_closableallow-set-content-protectedset_content_protectedallow-set-cursor-grabset_cursor_graballow-set-cursor-iconset_cursor_iconallow-set-cursor-positionset_cursor_positionallow-set-cursor-visibleset_cursor_visibleallow-set-decorationsset_decorationsallow-set-effectsset_effectsset_focusallow-set
+0x140BAAE53  allow-set-skip-taskbarset_skip_taskbarset_themeallow-set-title-bar-styleset_title_bar_styleallow-set-visible-on-all-workspacesset_visible_on_all_workspacesallow-start-draggingstart_draggingallow-start-resize-draggingstart_resize_draggingallow-toggle-maximizetoggle_maximizeallow-unmaximizeunmaximizeallow-unminimizeunminimizedeny-activity-namedeny-available-monitorsdeny-current-monitordeny-cursor-positiondeny-get-all-windowsdeny-inner-positiondeny-internal-toggle-maximizedeny-is-always-on-topdeny-is-closabledeny-is-decorateddeny-is-fullscreendeny-is-maximizabledeny-is-maximizeddeny-is-minimizabl
+0x140BB6990  try{window.__frostSave&&window.__frostSave()}catch(e){}%7c
+0x140BB69E2  https://users.roblox.com/v1/users/authenticated
+0x140BB6A12  Roblox rejected that cookie (
+0x140BB6A34  4 characters read). It has expired or was signed out.
+0x140BB6A6A  Roblox didn't say whose cookie that is
+0x140BB6AD0  That isn't a .ROBLOSECURITY cookie
+0x140BB6BA8  install-id
+0x140BB6BF8  Frost account vault
+0x140BB6C4E  accounts.dathttps://auth.roblox.com/v1/authentication-ticket
+0x140BB6C8A  This account's cookie has expired. Add the account again with a fresh cookie.
+0x140BB6CD7  rbx-authentication-ticket
+0x140BB6CF0  &Roblox didn't issue a sign-in ticket: 
+0x140BB6D48  rshttps://users.roblox.com/v1/usernames/usersRoblox is limiting lookups right now. Try again in a minute.
+0x140BB6F48  RBXAuthenticationNegotiation
+0x140BB6F88  https://auth.roblox.com/v1/authentication-ticket/redeem Roblox didn't renew the cookie (
+0x140BB7055  killswitchonFrost has paused attaching for now.autoCookieRefresh'Couldn't refresh the cookie of account 
+0x140BB70ED  frost-crash-
+0x140BB7147  Sent a crash report for the Roblox client that just crashed.
+0x140BB71A0  ROBLOX_singletonEvent
+0x140BB7228  A Roblox client Frost launched closed unexpectedly. Starting it again...
+0x140BB72B1  Couldn't bring Roblox back: 
+0x140BB7300  RobloxAlt
+0x140BB7311  Roblox is already open as another account and would take this launch over. Turn on Multi Roblox, or close Roblox first.
+0x140BB7389  Roblox client 
+0x140BB73E1  ClientSettingsClientAppSettings.json
+0x140BB7480  ROBLOX_singletonMutex
+0x140BB7568  Roblox/WinInet
+0x140BB75A3  Add this account with its cookie to launch Roblox as it, or pick a game to join as whoever Roblox is signed in as
+0x140BB7630  playroblox-player:1+launchmode:
+0x140BB7677  RequestGameJobRequestGame7https://www.roblox.com/Game/PlaceLauncher.ashx?request=
+0x140BB775B  =+robloxLocale:en_us+gameLocale:en_us+channel:+LaunchExp:InApp
+0x140BB78CE  Roblox couldn't be reached: 
+0x140BB78FC   isn't allowed.secrets.dat
+0x140BB7948  Frost secretsCouldn't encrypt
+0x140BB79C8  https://presence.roblox.com/v1/presence/users
+0x140BB7AF0  The hotkey 
+0x140BB7BA0  frost3.json
+0x140BB7BC8  User-Agent
+0x140BB7C90  .frost-managed
+0x140BB7D20  &Workspace and AutoExecute now live in 
+0x140BB7D48  !. Reattach for scripts to use it.
+0x140BB7D82  powershell.exe
+0x140BB7D90  Z-NoProfile -NonInteractive -WindowStyle Hidden -Command "Add-MpPreference -ExclusionPath '
+0x140BB7E35  t-Windows Security refused the exclusion (code 
+0x140BB8152  Software\Microsoft\Windows\CurrentVersion\Uninstall\Frost
+0x140BB818B  Frost.exe
+0x140BB8194  FrostSetup.exe
+0x140BB81A9  Microsoft.Web.WebView2.Core.dll
+0x140BB81C8  Microsoft.Web.WebView2.WinForms.dll
+0x140BB81EB  WebView2Loader.dll
+0x140BB829B  \Frost\WebView2
+0x140BB82AD  \app.frost.desktop
+0x140BB82D7  \Frost
+0x140BB82DF  frost-uninstall-
+0x140BB8356  Couldn't remove Frost from 
+0x140BB8389  update
+0x140BB83E7  \nfrost-log\n
+0x140BB83F7  icacls.exe
+0x140BB8409  pending.txt
+0x140BB8414  src-tauri\src\update.rs
+0x140BB8436  build.taghttps://frostauth-avs.pages.dev/verify
+0x140BB88A8  https://api.projectfrost.live
+0x140BB8900  oading.?The update couldn't be installed, so Frost was left as it was. 
+0x140BB8949  \rUpdated, but 
+0x140BB8958  K is in use (by Roblox). It's swapped in next time Frost starts or attaches.
+0x140BB8A04  betaUpdates
+0x140BB8A6A  The update isn't signed by Frost, so it wasn't downloaded.
+0x140BB8B03  0The update names a file outside Frost's folder: 
+0x140BB8C32  update_progress
+0x140BB8CB8  The update log's head isn't signed by Frost, so the update wasn't downloaded.
+0x140BB8D13  This update isn't in Frost's public update log, so it wasn't downloaded.
+0x140BB8D66  Frost's update log doesn't match what this PC saw before, so the update wasn't downloaded. Tell the Frost team.
+0x140BB8DD5  update-log.txt[FLog::
+0x140BB8E97  [ERR] Roblox logs folder not found. Launch Roblox first.CreatorOutput
+0x140BB8F83  src-tauri\src\discord.rs
+0x140BB8F9C  Discord closed the connection
+0x140BB8FBA  \\.\pipe\discord-ipc-
+0x140BB90A8  https://cdn.discordapp.com/app-icons/1559902457293701221/f7e97f210edc55d700421d5232c4c200.png?size=512
+0x140BB9128  Get Frosthttps://discord.gg/gffhvzQYXK
+0x140BB919F  Attached with Frost
+0x140BB92E0  explorer.exe
+0x140BB9940  Roblox 
+0x140BB9998  https://clientsettings.roblox.com/v2/client-version/WindowsPlayer
+0x140BB9A08  roblox-player\shell\open\command
+0x140BB9A28  (?i)^\s*"?([^"]+?\.exe)
+0x140BB9AE0  +. Frost only deletes versions it installed.
+0x140BB9C30  RobloxApp.zipredist.zipWebView2.zipshaders.zipshadersssl.zipsslWebView2RuntimeInstaller.zipWebView2RuntimeInstallercontent-avatar.zipcontent\avatarcontent-configs.zipcontent\configscontent-fonts.zipcontent\fontscontent-sky.zipcontent\skycontent-sounds.zipcontent\soundscontent-textures2.zipcontent\texturescontent-models.zipcontent\modelscontent-platform-fonts.zipPlatformContent\pc\fontscontent-platform-dictionaries.zipPlatformContent\pc\shared_compression_dictionariescontent-terrain.zipPlatformContent\pc\terraincontent-textures3.zipPlatformContent\pc\texturesextracontent-luapackages.zipExtraCon
+0x140BBA210  <That version has a package Frost doesn't know where to put: 
+0x140BBA27F  <?xml version="1.0" encoding="UTF-8"?>\r\n<Settings>\r\n\t<ContentFolder>content</ContentFolder>\r\n\t<BaseUrl>http://www.roblox.com</BaseUrl>\r\n</Settings>\r\n
+0x140BBA331  https://setup.rbxcdn.com/
+0x140BBA421  https://setup.rbxcdn.com/
+0x140BBA43C  -rbxPkgManifest.txt
+0x140BBA450  $Roblox has no Windows player called 
+0x140BBA477  Roblox's package list for that version is in a format Frost doesn't know
+0x140BBA4BF  FROST_DEVTOOLS
+0x140BBCFA6  poisoned menu mutex
+0x140BC53C8  HotKeyParseError
+0x140BC53D8  UnrecognizedHotKeyCode
+0x140BC53EE  EmptyHotKeyTokenUnexpectedHotKeyFormat
+0x140BCB830  gustomentemariofirmacostofichaplatahogarartesleyesaquelmuseobasespocosmitadcielochicomiedoganarsantoetapadebesplayaredessietecortecoreadudasdeseoviejodeseaaguas&quot;domaincommonstatuseventsmastersystemactionbannerremovescrollupdateglobalmediumfilternumberchangeresultpublicscreenchoosenormaltravelissuessourcetargetspringmodulemobileswitchphotosborderregionitselfsocialactivecolumnrecordfollowtitle>eitherlengthfamilyfriendlayoutauthorcreatereviewsummerserverplayedplayerexpandpolicyformatdoublepointsseriespersonlivingdesignmonthsforcesuniqueweightpeopleenergynaturesearchfigurehavingcustomoffsetle
+0x140BCE8D0  profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsrunningprocesswritingobjectsvisiblewelcomearticleunknownnetworkcompanydynamicbrowserprivacyproblemServicerespectdisplayrequestreservewebsitehistoryfriendsoptionsworkingversionmillionchannelwindow.addressvisitedweathercorrectproductedirectforwardyou canremovedsubjectcontrolarchivecurrentreadinglibrarylimitedmanagerfurthersummarymachineminutesprivatecontextprogramsocietynumberswrittenenabledtriggersourcesloadingelementpartnerfinallyperfectmeaningsystemskeepingculture&quot;,journ
+0x140BD2DC6  olreleasessubmit" er&quot;additionsymptomsorientedresourceright"><pleasurestationshistory.leaving  border=contentscenter">.\n\nSome directedsuitablebulgaria.show();designedGeneral conceptsExampleswilliamsOriginal"><span>search">operatorrequestsa &quot;allowingDocumentrevision. \n\nThe yourselfContact michiganEnglish columbiapriorityprintingdrinkingfacilityreturnedContent officersRussian generate-8859-1"indicatefamiliar qualitymargin:0 contentviewportcontacts-title">portable.length eligibleinvolvesatlanticonload="default.suppliedpaymentsglossary\n\nAfter guidance</td><tdencodingmiddle">came to displa
+0x140BD40CF  resourcescountriesquestionsequipmentcommunityavailablehighlightDTD/xhtmlmarketingknowledgesomethingcontainerdirectionsubscribeadvertisecharacter" value="</select>Australia" class="situationauthorityfollowingprimarilyoperationchallengedevelopedanonymousfunction functionscompaniesstructureagreement" title="potentialeducationargumentssecondarycopyrightlanguagesexclusivecondition</form>\r\nstatementattentionBiography} else {\nsolutionswhen the Analyticstemplatesdangeroussatellitedocumentspublisherimportantprototypeinfluence&raquo;</effectivegenerallytransformbeautifultransportorganizedpublishedpromi
+0x140BD8CD0  sByTagName(.jpg" alt="1px solid #.gif" alt="transparentinformationapplication" onclick="establishedadvertising.png" alt="environmentperformanceappropriate&amp;mdash;immediately</strong></rather thantemperaturedevelopmentcompetitionplaceholdervisibility:copyright">0" height="even thoughreplacementdestinationCorporation<ul class="AssociationindividualsperspectivesetTimeout(url(http://mathematicsmargin-top:eventually description) no-repeatcollections.JPG|thumb|participate/head><bodyfloat:left;<li class="hundreds of\n\nHowever, compositionclear:both;cooperationwithin the label for="border-top:New Ze
+0x140BDB775  stratesecretar
+0x140BDB8C4  nconformidadline-height:font-family:" : "http://applicationslink" href="specifically//<![CDATA[\nOrganizationdistribution0px; height:relationshipdevice-width<div class="<label for="registration</noscript>\n/index.html"window.open( !important;application/independence//www.googleorganizationautocompleterequirementsconservative<form name="intellectualmargin-left:18th centuryan importantinstitutionsabbreviation<img class="organisationcivilization19th centuryarchitectureincorporated20th century-container">most notably/></a></div>notification'undefined')Furthermore,believe thatinnerHTML = prior to the
+0x140BE0A31  tchanges in theborder-color:#0" border="0" </span></div><was discovered" type="text" );\n</script>\n\nDepartment of ecclesiasticalthere has beenresulting from</body></html>has never beenthe first timein response toautomatically </div>\n\n<div iwas consideredpercent of the" /></a></div>collection of descended fromsection of theaccept-charsetto be confusedmember of the padding-right:translation ofinterpretation href='http://whether or notThere are alsothere are manya small numberother parts ofimpossible to  class="buttonlocated in the. However, theand eventuallyAt the end of because of itsrepresents 
+0x140BE1ED0  cursor:pointer;</title>\n<meta " href="http://"><span class="members of the window.locationvertical-align:/a> | <a href="<!doctype html>media="screen" <option value="favicon.ico" />\n\t\t<div class="characteristics" method="get" /body>\n</html>\nshortcut icon" document.write(padding-bottom:representativessubmit" value="align="center" throughout the science fiction\n  <div class="submit" class="one of the most valign="top"><was established);\r\n</script>\r\nreturn false;">).style.displaybecause of the document.cookie<form action="/}body{margin:0;Encyclopedia ofversion of the .createElement(name" content="
+0x140BE2DD0  rss+xml" title="-type" content="title" content="at the same time.js"></script>\n<" method="post" </span></a></li>vertical-align:t/jquery.min.js">.click(function( style="padding-})();\n</script>\n</span><a href="<a href="http://); return false;text-decoration: scrolling="no" border-collapse:associated with Bahasa IndonesiaEnglish language<text xml:space=.gif" border="0"</body>\n</html>\noverflow:hidden;img src="http://addEventListenerresponsible for s.js"></script>\n/favicon.ico" />operating system" style="width:1target="_blank">State Universitytext-align:left;\ndocument.write(, including the around t
+0x140BE35D0  robots" content="<div id="footer">the United States<img src="http://.jpg|right|thumb|.js"></script>\r\n<location.protocolframeborder="0" s" />\n<meta name="</a></div></div><font-weight:bold;&quot; and &quot;depending on the margin:0;padding:" rel="nofollow" President of the twentieth centuryevision>\n  </pageInternet Explorera.async = true;\r\ninformation about<div id="header">" action="http://<a href="https://<div id="content"</div>\r\n</div>\r\n<derived from the <img src='http://according to the \n</body>\n</html>\nstyle="font-size:script language="Arial, Helvetica,</a><span class="</script><script polit
+0x140BE5050  keywords" content="w3.org/1999/xhtml"><a target="_blank" text/html; charset=" target="_blank"><table cellpadding="autocomplete="off" text-align: center;to last version by background-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://\n<script language="//EN" "http://www.wencodeURIComponent(" href="javascript:<div class="contentdocument.write('<scposition: absolute;script src="http:// style="margin-top:.min.js"></script>\n</div>\n<div class="w3.org/1999/xhtml" \n\r\n</body>\r\n</html>distinction between/" target="_blank"><link href="http://encoding="u
+0x140BE550F  \n type="text" name=">Privacy Policy</a>administered by theenableSingleRequeststyle=&quot;margin:</div></div></div><><img src="http://i style=&quot;float:referred to as the total population ofin Washington, D.C. style="background-among other things,organization of theparticipated in thethe introduction ofidentified with thefictional character Oxford University misunderstanding ofThere are, however,stylesheet" href="/Columbia Universityexpanded to includeusually referred toindicating that thehave suggested thataffiliated with thecorrelation betweennumber of different></td></tr></table>Republic o
+0x140BE63D0  html; charset=UTF-8" setTimeout(function()display:inline-block;<input type="submit" type = 'text/javascri<img src="http://www." "http://www.w3.org/shortcut icon" href="" autocomplete="off" </a></div><div class=</a></li>\n<li class="css" type="text/css" <form action="http://xt/css" href="http://link rel="alternate" \r\n<script type="text/ onclick="javascript:(new Date).getTime()}height="1" width="1" People's Republic of  <a href="http://www.text-decoration:underthe beginning of the </div>\n</div>\n</div>\nestablishment of the </div></div></div></d#viewport{min-height:\n<script src="http://option><opti
+0x140BE6910  description" content="document.location.prot.getElementsByTagName(<!DOCTYPE html>\n<html <meta charset="utf-8">:url" content="http://.css" rel="stylesheet"style type="text/css">type="text/css" href="w3.org/1999/xhtml" xmltype="text/javascript" method="get" action="link rel="stylesheet"  = document.getElementtype="image/x-icon" />cellpadding="0" cellsp.css" type="text/css" </a></li><li><a href="" width="1" height="1""><a href="http://www.style="display:none;">alternate" type="appli-//W3C//DTD XHTML 1.0 ellspacing="0" cellpad type="hidden" value="/a>&nbsp;<span role="s\n<input type="hidden" langua
+0x140BE6CED  <ript" type="text/javasl=0;})();\n(function(){background-image: url(/a></li><li><a href="h\t\t<li><a href="http://ator" aria-hidden="tru> <a href="http://www.language="javascript" /option>\n<option value/div></div><div class=rator" aria-hidden="tre=(new Date).getTime()portugu
+0x140BE6E90  <!DOCTYPE html PUBLIC "nt-Type" content="text/<meta http-equiv="Conteransitional//EN" "http:<html xmlns="http://www-//W3C//DTD XHTML 1.0 TDTD/xhtml1-transitional//www.w3.org/TR/xhtml1/pe = 'text/javascript';<meta name="descriptionparentNode.insertBefore<input type="hidden" najs" type="text/javascri(document).ready(functiscript type="text/javasimage" content="http://UA-Compatible" content=tml; charset=utf-8" />\nlink rel="shortcut icon<link rel="stylesheet" </script>\n<script type== document.createElemen<a target="_blank" href= document.getElementsBinput type="text" name=a.type = 'text/javascrinp
+0x140BFFDB4  frost-debug.log
+0x140BFFDC3  frost-core\src\blob.rs
+0x140C001B2  frost-core\src\audio.rs
+0x140C00273  10--retries--extractor-argsyoutube:skip=hls--ignore-errors--no-call-home
+0x140C003DC   https://www.youtube.com/watch?v=
+0x140C004E7  yt-dlp.exe
+0x140C0050E  https://i.ytimg.com/vi/
+0x140C005A0  INSERT INTO kv (k, v, t, miss) VALUES (?1, ?2, ?3, 0)\n                 ON CONFLICT(k) DO UPDATE SET v = ?2, t = ?3, miss = 0journal_modeWALsynchronousNORMALCREATE TABLE IF NOT EXISTS kv (\n                k TEXT PRIMARY KEY,\n                v TEXT NOT NULL,\n                t INTEGER NOT NULL,\n                miss INTEGER NOT NULL DEFAULT 0\n            );
+0x140C00726  INSERT INTO kv (k, v, t, miss) VALUES (?1, '', ?2, 1)\n                 ON CONFLICT(k) DO UPDATE SET v = '', t = ?2, miss = 1
+0x140C007F4  baseFrost/2.4 (+https://frost.app)sidecar=
+0x140C0086B  syncedLyrics
+0x140C00877  plainLyrics
+0x140C008DB  frost-core\src\lyrics.rs
+0x140C00B17  ]\s*(official|lyrics?|audio|video|topic).*$
+0x140C00B65  (?i)\b(official|lyrics?|lyric video|music video|video|audio|visuali[sz]er|hd|hq|4k|mv|remaster(?:ed)?(?: \d{4})?|explicit|clean|full song|full version|topic)\b
+0x140C00E17  http://127.0.0.1:
+0x140C00E3F  .youtube.com.ytimg.com.googleusercontent.com
+0x140C010EC  frost-core\src\stream.rs
+0x140C01220  frost-core\src\breaker.rs
+0x140C01310  struct Lyrics
+0x140C0255E  global_hotkey_app
+0x140C0262E  z" as a valid HotKey Code, if you feel like it should be, please report this to https://github.com/tauri-apps/global-hotkey
+0x140C026AA  .Unexpected empty token while parsing hotkey: "
+0x140C026DD  "Unexpected hotkey string format: "
+0x140C02701  I", a hotkey should have the modifiers first and only contain one main key
+0x140C0274C  Unable to register hotkey: 
+0x140C0276B  Failed to unregister hotkey: 
+0x140C0278A  HotKey already registered: 
+0x140C027C7  HotKey
+0x140C027E7  t" as a valid key for hotkey, if you feel like it should be, please report this to https://github.com/tauri-apps/muda
+0x140C0285D  (Found empty token while parsing hotkey: 
+0x140C02889  Invalid hotkey format: "
+0x140C028A2  b", an hotkey should have the modifiers first and only one main key, for example: "Shift + Alt + K"
+0x140C02EB8  http://https://
+0x140C27C37  Mutex
+0x140C29FC6  y" as a valid key for accelerator, if you feel like it should be, please report this to https://github.com/tauri-apps/muda
+0x140C2AF13  api-ms-win-core-synch-l1-2-0.dll
+0x140C32088  no in-progress search to update
+0x140C4D7C8  AgeahexalphabeticasciihexdigitbcBidi_ClassbidicbidiclassbidicontrolbidimbidimirroredbidimirroringglyphBidi_Mirroring_GlyphbidipairedbracketBidi_Paired_BracketbidipairedbrackettypeBidi_Paired_Bracket_TypeblkBlockblockbmgbpbbptcanonicalcombiningclassCanonical_Combining_ClasscasedcasefoldingCase_FoldingcaseignorablecccceComposition_ExclusionchangeswhencasefoldedchangeswhencasemappedchangeswhenlowercasedchangeswhennfkccasefoldedChanges_When_NFKC_CasefoldedchangeswhentitlecasedchangeswhenuppercasedcicjkaccountingnumerickAccountingNumericcjkcompatibilityvariantkCompatibilityVariantcjkiicorekIICorecj
+0x140C4DD7A  extendedpictographicextenderextpictfcnfkcFC_NFKC_ClosurefcnfkcclosurefullcompositionexclusiongcgcbGrapheme_Cluster_BreakgeneralcategorygraphemebasegraphemeclusterbreakgraphemeextendgraphemelinkgrbasegrextgrlinkhangulsyllabletypeHangul_Syllable_TypehexhexdigithsthyphenidcidcompatmathcontinueidcompatmathstartidcontinueideoideographicidsidsbidsbinaryoperatoridstidstartidstrinaryoperatoridsuidsunaryoperatorincbIndic_Conjunct_BreakindicconjunctbreakindicpositionalcategoryIndic_Positional_CategoryindicsyllabiccategoryIndic_Syllabic_CategoryinpcinsciscISO_CommentjamoshortnameJamo_Short_NamejgJoining_
+0x140C508A7  10.0V10_011.0V11_012.0V12_012.1V12_113.0V13_014.0V14_015.0V15_015.1V15_116.0V16_02.0V2_02.1V2_13.0V3_03.1V3_13.2V3_24.0V4_04.1V4_15.0V5_05.1V5_15.2V5_26.0V6_06.1V6_16.2V6_26.3V6_37.0V7_08.0V8_09.0V9_0Unassignedunassignedv100v11v110v120v121v130v140v150v151v160v20v21v30v31v32v40v41v50v51v52v60v61v62v63v70v80v90
+0x140C6A940  ASCIIAssigned
+0x140C90E34  cookie
+0x140C90ED1  proxy-authenticate
+0x140C90FBB  set-cookie
+0x140C90FF8  user-agent
+0x140C91029  www-authenticate
+0x140C97CAB  Actalis Authentication Root CA0\r
+0x140C99B0D  -Sectigo Public Server Authentication Root R460\r
+0x140C9D276  -Sectigo Public Server Authentication Root E460
+0x140CA2BE0  cookie2
+0x140CA9248  NewSessionTicket
+0x140CA9305  KeyUpdate
+0x140CA94FD  InvalidKeyUpdate
+0x140CA95DB  EmptyTicketValue
+0x140CA965E  UnknownCertificateExtensionAttemptedDowngradeToTls12WhenTls13IsSupportedBadCertChainExtensionsCipherSuiteDifferedOnRetryDisallowedEncryptedExtensionDuplicateClientHelloExtensionsDuplicateEncryptedExtensionsDuplicateHelloRetryRequestExtensionsDuplicateNewSessionTicketExtensionsDuplicateServerHelloExtensionsDuplicateServerNameTypesEarlyDataAttemptedInSecondClientHelloEarlyDataExtensionWithoutResumptionEarlyDataOfferedWithVariedCipherSuiteEchAcceptanceVariedAfterRetryHandshakeHashVariedAfterRetryIllegalHelloRetryRequestWithEmptyCookieIllegalHelloRetryRequestWithNoChangesIllegalHelloRetryRequestWi
+0x140CAA477  KeyMismatchEcPointsExtensionRequiredExtendedMasterSecretExtensionRequired
+0x140CAA9A8  peer closed connection without sending TLS close_notify: https://docs.rs/rustls/latest/rustls/manual/_03_howto/index.html#unexpected-eof
+0x140CAAA66  TLS 1.2 session tickets may not be sent once the handshake has completed
+0x140CAB0F7  NewSessionTicketExtensions
+0x140CAB338  master secretextended master secretclient finishedserver finished
+0x140CAB452  CLIENT_EARLY_TRAFFIC_SECRETCLIENT_HANDSHAKE_TRAFFIC_SECRETSERVER_HANDSHAKE_TRAFFIC_SECRETCLIENT_TRAFFIC_SECRET_0SERVER_TRAFFIC_SECRET_0EXPORTER_SECRET
+0x140CAE112  ExtendedMasterSecret
+0x140CAE126  CompressCertificateSessionTicketPreSharedKeyEarlyData
+0x140CAE16C  Cookie
+0x140CAE172  PSKKeyExchangeModesTicketEarlyDataInfoCertificateAuthorities
+0x140CAE1B8  PostHandshakeAuthSignatureAlgorithmsCertKeyShareTransportParametersTicketRequestNextProtocolNegotiation
+0x140CAE2A1  client authentication
+0x140CAE2B6  server authentication
+0x140CAE3BE  OwnedSignedData
+0x140CAE70B  revoked_certsissuerissuing_distribution_pointsigned_data
+0x140CAE8AA  KeyUpdateRequest
+0x140CAEAF0  t updates
+0x140CAEB87  KeyUpdate is not supported for QUIC connections
+0x140CB20A8  dbghelp.dll
+0x140CB2533  lock count overflow in reentrant mutex
+0x140CB30D2  cmd.exe /e:ON /v:OFF /d /c "
+0x140CB3558  \cmd.exe
+0x140CB3A80  Local\RustBacktraceMutex00000000
+0x140CB608C  uxtheme.dll
+0x140CB8E08  FailedToGetCursorPosition
+0x140CB9728  // Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-License-Identifier: MIT\n\n// this is a function and not an iife so use it carefully\n\n(function (message) {\n  if (\n    message instanceof ArrayBuffer\n    || ArrayBuffer.isView(message)\n    || Array.isArray(message)\n  ) {\n    return {\n      contentType: 'application/octet-stream',\n      data: message\n    }\n  } else {\n    const data = JSON.stringify(message, (_k, val) => {\n      // if this value changes, make sure to update it in:\n      // 1. ipc.js\n      // 2. core.ts\n      const S
+0x140CBB653  failed to get cursor position
+0x140CBE7F0  HTTP/0.9HTTP/1.0HTTP/1.1HTTP/2.0HTTP/3.0ContinueSwitching ProtocolsProcessingEarly HintsOKCreatedAcceptedNon-Authoritative InformationNo ContentReset ContentPartial ContentMulti-StatusAlready ReportedIM UsedMultiple ChoicesMoved PermanentlyFoundSee OtherNot ModifiedUse ProxyTemporary RedirectPermanent RedirectBad RequestUnauthorizedPayment RequiredForbiddenNot FoundMethod Not AllowedNot AcceptableProxy Authentication RequiredRequest TimeoutConflictGoneLength RequiredPrecondition FailedPayload Too LargeURI Too LongUnsupported Media TypeRange Not SatisfiableExpectation FailedMisdirected RequestU
+0x140CC9B96  CrlExpirednext_updateEmptyEkuExtension
+0x140CCA1BD  CertificateCertificateExtensionsCertificateTbsCertificateCertRevocationListCertRevocationListExtensionCrlDistributionPointCommonNameInnerCommonNameOuterDistributionPointNameExtensionGeneralNameRevocationReasonSignatureSignatureAlgorithmSignedDataSubjectPublicKeyInfoTimeTrustAnchorV1TrustAnchorV1TbsCertificateU8RevokedCertificateRevokedCertificateExtensionRevokedCertEntryIssuingDistributionPoint
+0x140CCBACD  user32.dll
+0x140CCBCB0  ntdll.dll
+0x140CCC8F8  user32.dll
+0x140CCC912  shcore.dll
+0x140D13A88  MUTEX_W32
+0x140D17820  REINDEXEDESCAPEACHECKEYBEFOREIGNOREGEXPLAINSTEADDATABASELECTABLEFTHENDEFERRABLELSEXCLUDELETEMPORARYISNULLSAVEPOINTERSECTIESNOTNULLIKEXCEPTRANSACTIONATURALTERAISEXCLUSIVEXISTSCONSTRAINTOFFSETRIGGERANGENERATEDETACHAVINGLOBEGINNEREFERENCESUNIQUERYWITHOUTERELEASEATTACHBETWEENOTHINGROUPSCASCADEFAULTCASECOLLATECREATECURRENT_DATEIMMEDIATEJOINSERTMATCHPLANALYZEPRAGMATERIALIZEDEFERREDISTINCTUPDATEVALUESVIRTUALWAYSWHENWHERECURSIVEABORTAFTERENAMEANDROPARTITIONAUTOINCREMENTCASTCOLUMNCOMMITCONFLICTCROSSCURRENT_TIMESTAMPRECEDINGFAILASTFILTEREPLACEFIRSTFOLLOWINGFROMFULLIMITIFORDERESTRICTOTHERSOVERETURNINGRIG
+0x140D1C860  on_update
+0x140D1CFA8  VUpdate
+0x140D1D368  ReadCookie
+0x140D1D378  SetCookie
+0x140D1D6D8  CursorLock
+0x140D1D6E8  CursorUnlock
+0x140D1D7B8  CursorHint
+0x140D1D8B8  CreateMutexW
+0x140D1DEB8  sqlite_attach
+0x140D1E818  MAX_ATTACHED=10
+0x140D1EE90  exclusive
+0x140D1EF50  ATTACH x AS %Q
+0x140D1FA40  excluded
+0x140D1FFE8  %d columns assigned %d values
+0x140D20240  SELECT 1 FROM "%w".sqlite_master WHERE name NOT LIKE 'sqliteX_%%' ESCAPE 'X' AND sql NOT LIKE 'create virtual%%' AND sqlite_rename_test(%Q, sql, type, name, %d, %Q, %d)=NULL 
+0x140D202F0  SELECT 1 FROM temp.sqlite_master WHERE name NOT LIKE 'sqliteX_%%' ESCAPE 'X' AND sql NOT LIKE 'create virtual%%' AND sqlite_rename_test(%Q, sql, type, name, 1, %Q, %d)=NULL 
+0x140D203A0  UPDATE "%w".sqlite_master SET sql = sqlite_rename_quotefix(%Q, sql)WHERE name NOT LIKE 'sqliteX_%%' ESCAPE 'X' AND sql NOT LIKE 'create virtual%%'
+0x140D20440  UPDATE temp.sqlite_master SET sql = sqlite_rename_quotefix('temp', sql)WHERE name NOT LIKE 'sqliteX_%%' ESCAPE 'X' AND sql NOT LIKE 'create virtual%%'
+0x140D20540  UPDATE "%w".sqlite_master SET sql = sqlite_rename_table(%Q, type, name, sql, %Q, %Q, %d) WHERE (type!='index' OR tbl_name=%Q COLLATE nocase)AND   name NOT LIKE 'sqliteX_%%' ESCAPE 'X'
+0x140D20600  UPDATE %Q.sqlite_master SET tbl_name = %Q, name = CASE WHEN type='table' THEN %Q WHEN name LIKE 'sqliteX_autoindex%%' ESCAPE 'X'      AND type='index' THEN 'sqlite_autoindex_' || %Q || substr(name,%d+18) ELSE name END WHERE tbl_name=%Q COLLATE nocase AND (type='table' OR type='index' OR type='trigger');
+0x140D20748  UPDATE "%w".sqlite_sequence set name = %Q WHERE name = %Q
+0x140D20790  UPDATE sqlite_temp_schema SET sql = sqlite_rename_table(%Q, type, name, sql, %Q, %Q, 1), tbl_name = CASE WHEN tbl_name=%Q COLLATE nocase AND   sqlite_rename_test(%Q, sql, type, name, 1, 'after rename', 0) THEN %Q ELSE tbl_name END WHERE type IN ('view', 'trigger')
+0x140D209E0  UPDATE "%w".sqlite_master SET sql = printf('%%.%ds, ',sql) || %Q || substr(sql,1+length(printf('%%.%ds',sql))) WHERE type = 'table' AND name = %Q
+0x140D20CC0  UPDATE "%w".sqlite_master SET sql = sqlite_rename_column(sql, type, name, %Q, %Q, %d, %Q, %d, %d) WHERE name NOT LIKE 'sqliteX_%%' ESCAPE 'X'  AND (type != 'index' OR tbl_name = %Q)
+0x140D20D80  UPDATE temp.sqlite_master SET sql = sqlite_rename_column(sql, type, name, %Q, %Q, %d, %Q, %d, 1) WHERE type IN ('trigger', 'view')
+0x140D20EA0  UPDATE "%w".sqlite_master SET sql = sqlite_drop_column(%d, sql, %d) WHERE (type=='table' AND tbl_name=%Q COLLATE nocase)
+0x140D20FC8  SELECT idx,neq,nlt,ndlt,sample FROM %Q.sqlite_stat4
+0x140D21000  SELECT idx,count(*) FROM %Q.sqlite_stat4 GROUP BY idx COLLATE nocase
+0x140D21048  SELECT tbl,idx,stat FROM %Q.sqlite_stat1
+0x140D21078  too many attached databases - max %d
+0x140D210C0  database is already attached
+0x140D210E0  attached databases must use the same text encoding as main database
+0x140D21640  UPDATE %Q.sqlite_master SET type='%s', name=%Q, tbl_name=%Q, rootpage=#%d, sql=%Q WHERE rowid=#%d
+0x140D216A8  CREATE TABLE %Q.sqlite_sequence(name,seq)
+0x140D21770  UPDATE %Q.sqlite_master SET rootpage=%d WHERE #%d AND rootpage=#%d
+0x140D217C8  DELETE FROM %Q.sqlite_sequence WHERE name=%Q
+0x140D21800  DELETE FROM %Q.sqlite_master WHERE tbl_name=%Q and type!='trigger'
+0x140D21B58  INSERT INTO %Q.sqlite_master VALUES('index',%Q,%Q,#%d,%Q);
+0x140D21C20  DELETE FROM %Q.sqlite_master WHERE name=%Q AND type='index'
+0x140D22DA0  INSERT INTO %Q.sqlite_master VALUES('trigger',%Q,%Q,0,'CREATE TRIGGER %q')
+0x140D22E28  DELETE FROM %Q.sqlite_master WHERE name=%Q AND type='trigger'
+0x140D22E70  UPDATE
+0x140D22EE8  cannot UPDATE generated column "%s"
+0x140D22F28  rows updated
+0x140D23018  ATTACH %Q AS %s
+0x140D23050  SELECT sql FROM "%w".sqlite_schema WHERE type='table'AND name<>'sqlite_sequence' AND coalesce(rootpage,1)>0
+0x140D230C0  SELECT sql FROM "%w".sqlite_schema WHERE type='index'
+0x140D23100  SELECT'INSERT INTO %s.'||quote(name)||' SELECT*FROM"%w".'||quote(name)FROM %s.sqlite_schema WHERE type='table'AND coalesce(rootpage,1)>0
+0x140D23190  INSERT INTO %s.sqlite_schema SELECT*FROM "%w".sqlite_schema WHERE type IN('view','trigger') OR(type='table'AND rootpage=0)
+0x140D23230  UPDATE %Q.sqlite_master SET type='table', name=%Q, tbl_name=%Q, rootpage=0, sql=%Q WHERE rowid=#%d
+0x140D238B0  qualified table names are not allowed on INSERT, UPDATE, and DELETE statements within triggers
+0x140D23910  the INDEXED BY clause is not allowed on UPDATE or DELETE statements within triggers
+0x140D23970  the NOT INDEXED clause is not allowed on UPDATE or DELETE statements within triggers
+0x140D24250  fts3cursor
+0x140D24ED8  UPDATE %Q.'%q_segdir' SET idx = ? WHERE level=? AND idx=?
+0x140D24F90  UPDATE %Q.'%q_segdir' SET start_block = ?, root = ?WHERE level = ? AND idx = ?
+0x140D25110  UPDATE OR FAIL %Q.'%q_segdir' SET level=-1,idx=? WHERE level=? AND idx=?
+0x140D25160  UPDATE OR FAIL %Q.'%q_segdir' SET level=? WHERE level=-1
+0x140D25648  SELECT stat FROM %Q.sqlite_stat1 WHERE tbl = '%q_rowid'
+0x140D25790  INSERT INTO"%w"."%w_rowid"(rowid,nodeno)VALUES(?1,?2)ON CONFLICT(rowid)DO UPDATE SET nodeno=excluded.nodeno
+0x140D25830  UPDATE "%w"."%w_rowid"SET 
+0x140D25DD0  SELECT * FROM (SELECT 'sqlite_schema' AS name,1 AS rootpage,'table' AS type UNION ALL SELECT name,rootpage,type FROM "%w".sqlite_schema WHERE rootpage!=0)
+0x140D26A70  cannot UPDATE
+0x140D26B70  no such cursor: %lld
+0x140D5D416  WRbXq

@@ -1,0 +1,24 @@
+/*
+ * Frost-Module.dll - export FROSTWL (called by FrostInj.exe through a remote thread).
+ * Unpacked memory dump, image base 0x7FFB7AAF0000. Address 0x7FFB7AE6F980 = RVA 0x37F980.
+ * The packed DLL's export directory names one export: FROSTWL (ordinal 1, RVA 0x37F980).
+ *
+ * Raw bytes: 48 85 C9 74 25 83 FA 0E 72 20 C7 01 66 72 6F 73 B8 0E 00 00 00 C7 41 04 74 2D 70 61 ...
+ *
+ * The code checks rcx != 0 and edx >= 14, then writes "frost-pair-tok" (14 bytes) to [rcx] and returns 14.
+ * Otherwise it returns 0. This is a fixed token, not a cryptographic challenge.
+ */
+
+00007FFB7AE6F980  test     rcx, rcx
+00007FFB7AE6F983  je       0x7ffb7ae6f9aa
+00007FFB7AE6F985  cmp      edx, 0xe
+00007FFB7AE6F988  jb       0x7ffb7ae6f9aa
+00007FFB7AE6F98A  mov      dword ptr [rcx], 0x736f7266
+00007FFB7AE6F990  mov      eax, 0xe
+00007FFB7AE6F995  mov      dword ptr [rcx + 4], 0x61702d74
+00007FFB7AE6F99C  mov      dword ptr [rcx + 8], 0x742d7269
+00007FFB7AE6F9A3  mov      word ptr [rcx + 0xc], 0x6b6f
+00007FFB7AE6F9A9  ret      
+00007FFB7AE6F9AA  xor      eax, eax
+00007FFB7AE6F9AC  ret      
+00007FFB7AE6F9AD  int3     

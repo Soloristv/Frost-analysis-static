@@ -1,0 +1,266 @@
+# Frost-Module.dll - IPC record format and AES-CTR payload handling
+# Image base 0x7FFB7AAF0000; routine at 0x7FFB7AF7C0F0 (same body as ipc_pipe_disassembly.txt).
+# Addresses are absolute. Where a call returns past a 1-byte junk opcode (for example
+# 0x7FFB7AF7CD5E), the call thunk adds 1 to the return address, so that byte is not executed.
+#
+# Verified record layout (pipe server side, ReadFile on the connected client):
+#   offset 0  4 bytes    length, big-endian (WS2_32 htonl), must be 1..0x4000000 (64 MiB)
+#   offset 4  16 bytes   initial counter block: bytes 0..11 = nonce, bytes 12..15 ignored
+#   offset 20 length     ciphertext; the plaintext has the same length (no padding, no MAC)
+#
+# AES-128-CTR:
+#   key   = first 16 bytes of the 32-byte marker decoded at 0x7FFB7AF7C420-0x7FFB7AF7C5AC:
+#           9c cb 19 95 46 87 58 29 09 a0 19 8a 57 30 18 8d   (bcrypt cbSecret = 0x10)
+#   block = 12-byte nonce from the record + BE32(block index), index starts at 0
+#   ks    = AES-128-ECB-encrypt(key, block)   (BCryptEncrypt, 16 bytes in, no IV, ECB)
+#   plain = cipher XOR ks (min(16, remaining) bytes per ks block)
+#
+# Call thunks resolved with tools/thunk_trace.py and the dump's module/export list:
+#   0x7FFB7B664941 -> 0x7FFBFC3A75E0 = KERNEL32!ReadFile (RVA 0x575E0)   4-byte length read
+#   0x7FFB7B51CA9F -> 0x7FFBFC3A75E0 = KERNEL32!ReadFile                 16-byte counter block read
+#   0x7FFB7B5A7681 -> 0x7FFBFC3A75E0 = KERNEL32!ReadFile                 ciphertext read loop
+#   0x7FFB7B61E5B9 -> 0x7FFBFB766DE0 = WS2_32!htonl (RVA 0x26DE0)        length byte order
+#   0x7FFB7B447624, 0x7FFB7B5E57C4, 0x7FFB7B64EF2A -> 0x7FFB882E7D50   lock helper (outside dump)
+#   0x7FFB7B5AC5C5, 0x7FFB7B47F76C -> 0x7FFB882E7E90                  unlock helper (outside dump)
+#
+# Globals used after decryption:
+#   0x7FFB7B38D600  std::mutex (80 bytes) that guards the callable slot
+#   0x7FFB7B38D650  inline storage for the callable object
+#   0x7FFB7B38D688  pointer to the callable object (NULL in the dump)
+#   0x7FFB7B38D690  std::mutex used with a global vector of 16-byte entries
+#                   (lock 0x7FFB7AF7CB05, unlock 0x7FFB7AF7CD10)
+#   0x7FFB7B19A7B0  cleanup: destroys [0x7FFB7B38D688] via vtable+0x20 and zeroes the slot
+#   0x7FFB7ADB3AE0  mutex lock wrapper called on 0x7FFB7B38D600 (MSVC std::mutex::lock pattern)
+#   0x7FFB7B47F76C  unlock call on 0x7FFB7B38D600 (target 0x7FFB882E7E90)
+
+--- ReadFile: 4-byte big-endian length (htonl) and 16-byte counter block ---
+00007FFB7AF7CD15  mov       r13, qword ptr [rbp + 0x58]
+00007FFB7AF7CD19  mov       r14, qword ptr [rbp + 0x50]
+00007FFB7AF7CD1D  xor       r15d, r15d
+00007FFB7AF7CD20  mov       dword ptr [rbp - 0x40], r15d
+00007FFB7AF7CD24  mov       dword ptr [rbp - 0x44], r15d
+00007FFB7AF7CD28  mov       qword ptr [rsp + 0x20], r15
+00007FFB7AF7CD2D  lea       r9, [rbp - 0x44]
+00007FFB7AF7CD31  mov       r8d, 4
+00007FFB7AF7CD37  lea       rdx, [rbp - 0x40]
+00007FFB7AF7CD3B  mov       rcx, r14
+00007FFB7AF7CD3E  push      rbp
+00007FFB7AF7CD3F  call      0x7ffb7b664941
+00007FFB7AF7CD44  test      eax, eax
+00007FFB7AF7CD46  je        0x7ffb7af7d588
+00007FFB7AF7CD4C  cmp       dword ptr [rbp - 0x44], 4
+00007FFB7AF7CD50  jne       0x7ffb7af7d588
+    ...
+00007FFB7AF7CD56  mov       ecx, dword ptr [rbp - 0x40]
+00007FFB7AF7CD59  call      0x7ffb7b61e5b9
+00007FFB7AF7CD5E  xchg      ebp, eax
+00007FFB7AF7CD5F  mov       esi, eax
+00007FFB7AF7CD61  lea       ecx, [rsi - 1]
+00007FFB7AF7CD64  cmp       ecx, 0x3ffffff
+00007FFB7AF7CD6A  ja        0x7ffb7af7d588
+    ...
+00007FFB7AF7CD70  xorps     xmm0, xmm0
+00007FFB7AF7CD73  movups    xmmword ptr [rbp + 0x150], xmm0
+00007FFB7AF7CD7A  mov       dword ptr [rbp - 0x3c], r15d
+00007FFB7AF7CD7E  mov       qword ptr [rsp + 0x20], r15
+00007FFB7AF7CD83  lea       r9, [rbp - 0x3c]
+00007FFB7AF7CD87  mov       r8d, 0x10
+00007FFB7AF7CD8D  lea       rdx, [rbp + 0x150]
+00007FFB7AF7CD94  mov       rcx, r14
+00007FFB7AF7CD97  push      rax
+00007FFB7AF7CD98  call      0x7ffb7b51ca9f
+00007FFB7AF7CD9D  test      eax, eax
+00007FFB7AF7CD9F  je        0x7ffb7af7d588
+00007FFB7AF7CDA5  cmp       dword ptr [rbp - 0x3c], 0x10
+00007FFB7AF7CDA9  jne       0x7ffb7af7d588
+    ...
+
+--- Allocate 'length' bytes and ReadFile loop for the ciphertext ---
+00007FFB7AF7CDB1  xorps     xmm0, xmm0
+00007FFB7AF7CDB4  movdqu    xmmword ptr [rbp - 0x18], xmm0
+00007FFB7AF7CDB9  mov       qword ptr [rbp - 8], r15
+00007FFB7AF7CDBD  test      esi, esi
+00007FFB7AF7CDBF  je        0x7ffb7af7ce02
+00007FFB7AF7CDC1  mov       ecx, ebx
+00007FFB7AF7CDC3  call      0x7ffb7adf8fb0
+00007FFB7AF7CDC8  mov       qword ptr [rbp - 0x18], rax
+00007FFB7AF7CDCC  mov       qword ptr [rbp - 0x10], rax
+00007FFB7AF7CDD0  add       rax, rbx
+00007FFB7AF7CDD3  mov       qword ptr [rbp - 8], rax
+00007FFB7AF7CDD7  lea       rax, [rbp - 0x18]
+00007FFB7AF7CDDB  mov       qword ptr [rbp + 0x88], rax
+00007FFB7AF7CDE2  mov       rdi, qword ptr [rbp - 0x18]
+00007FFB7AF7CDE6  mov       r8d, ebx
+00007FFB7AF7CDE9  xor       edx, edx
+00007FFB7AF7CDEB  mov       rcx, rdi
+00007FFB7AF7CDEE  call      0x7ffb7b16afd6
+00007FFB7AF7CDF3  lea       rax, [rdi + rsi]
+00007FFB7AF7CDF7  mov       qword ptr [rbp - 0x10], rax
+00007FFB7AF7CDFB  mov       qword ptr [rbp + 0x88], r15
+00007FFB7AF7CE02  mov       rdi, r15
+00007FFB7AF7CE05  test      esi, esi
+00007FFB7AF7CE07  je        0x7ffb7af7ce57
+00007FFB7AF7CE09  nop       dword ptr [rax]
+00007FFB7AF7CE10  mov       dword ptr [rbp + 0x338], r15d
+00007FFB7AF7CE17  mov       r8d, esi
+00007FFB7AF7CE1A  sub       r8d, edi
+00007FFB7AF7CE1D  mov       rdx, qword ptr [rbp - 0x18]
+00007FFB7AF7CE21  add       rdx, rdi
+00007FFB7AF7CE24  mov       qword ptr [rsp + 0x20], r15
+00007FFB7AF7CE29  lea       r9, [rbp + 0x338]
+00007FFB7AF7CE30  mov       rcx, r14
+00007FFB7AF7CE33  call      0x7ffb7b5a7681
+00007FFB7AF7CE38  and       al, byte ptr [rbp + 0x1840fc0]
+00007FFB7AF7CE3E  ??
+00007FFB7AF7CE57  mov       r12, qword ptr [rbp - 0x10]
+    ...
+
+--- BCrypt setup: AES-128 key = first 16 bytes of the marker; ECB for single-block calls ---
+00007FFB7AF7D0DC  mov       r13, qword ptr [rip + 0x453b15]
+00007FFB7AF7D0E3  test      r13, r13
+00007FFB7AF7D0E6  je        0x7ffb7af7d53f
+00007FFB7AF7D0EC  xor       eax, eax
+00007FFB7AF7D0EE  mov       qword ptr [rbp - 0x50], rax
+00007FFB7AF7D0F2  mov       qword ptr [rbp + 0x48], rax
+00007FFB7AF7D0F6  xor       r9d, r9d
+00007FFB7AF7D0F9  xor       r8d, r8d
+00007FFB7AF7D0FC  lea       rdx, [rip + 0x2e2a55]
+00007FFB7AF7D103  lea       rcx, [rbp - 0x50]
+00007FFB7AF7D107  call      r15
+00007FFB7AF7D10A  xor       r15d, r15d
+00007FFB7AF7D10D  test      eax, eax
+00007FFB7AF7D10F  jne       0x7ffb7af7d542
+00007FFB7AF7D115  mov       dword ptr [rsp + 0x20], r15d
+00007FFB7AF7D11A  mov       r9d, 0x20
+00007FFB7AF7D120  lea       r8, [rip + 0x2e2a11]
+00007FFB7AF7D127  lea       rdx, [rip + 0x2e2a32]
+00007FFB7AF7D12E  mov       rcx, qword ptr [rbp - 0x50]
+00007FFB7AF7D132  call      r14
+00007FFB7AF7D135  mov       rcx, qword ptr [rbp - 0x50]
+00007FFB7AF7D139  test      eax, eax
+00007FFB7AF7D13B  je        0x7ffb7af7d147
+00007FFB7AF7D13D  xor       edx, edx
+00007FFB7AF7D13F  call      r13
+00007FFB7AF7D142  jmp       0x7ffb7af7d542
+00007FFB7AF7D147  mov       dword ptr [rsp + 0x30], r15d
+00007FFB7AF7D14C  mov       dword ptr [rsp + 0x28], 0x10
+00007FFB7AF7D154  lea       rax, [rbp + 0xd0]
+00007FFB7AF7D15B  mov       qword ptr [rsp + 0x20], rax
+00007FFB7AF7D160  xor       r9d, r9d
+00007FFB7AF7D163  xor       r8d, r8d
+00007FFB7AF7D166  lea       rdx, [rbp + 0x48]
+00007FFB7AF7D16A  call      rsi
+00007FFB7AF7D16C  test      eax, eax
+00007FFB7AF7D16E  je        0x7ffb7af7d17e
+00007FFB7AF7D170  xor       edx, edx
+00007FFB7AF7D172  mov       rcx, qword ptr [rbp - 0x50]
+00007FFB7AF7D176  call      r13
+00007FFB7AF7D179  jmp       0x7ffb7af7d542
+00007FFB7AF7D17E  movaps    xmm0, xmmword ptr [rbp + 0x150]
+    ...
+
+--- AES-CTR loop: 12-byte nonce + big-endian 32-bit block counter starting at 0 ---
+00007FFB7AF7D17E  movaps    xmm0, xmmword ptr [rbp + 0x150]
+00007FFB7AF7D185  movdqa    xmmword ptr [rbp + 0x30], xmm0
+00007FFB7AF7D18A  mov       esi, r15d
+00007FFB7AF7D18D  mov       rbx, r15
+00007FFB7AF7D190  mov       r15b, 1
+00007FFB7AF7D193  test      r12, r12
+00007FFB7AF7D196  je        0x7ffb7af7d357
+00007FFB7AF7D19C  mov       r14, qword ptr [rbp + 0x330]
+00007FFB7AF7D1A3  xor       r10d, r10d
+00007FFB7AF7D1A6  nop       word ptr [rax + rax]
+00007FFB7AF7D1B0  mov       eax, esi
+00007FFB7AF7D1B2  shr       eax, 0x18
+00007FFB7AF7D1B5  mov       byte ptr [rbp + 0x3c], al
+00007FFB7AF7D1B8  mov       eax, esi
+00007FFB7AF7D1BA  shr       eax, 0x10
+00007FFB7AF7D1BD  mov       byte ptr [rbp + 0x3d], al
+00007FFB7AF7D1C0  mov       eax, esi
+00007FFB7AF7D1C2  shr       eax, 8
+00007FFB7AF7D1C5  mov       byte ptr [rbp + 0x3e], al
+00007FFB7AF7D1C8  mov       byte ptr [rbp + 0x3f], sil
+    ...
+00007FFB7AF7D1CC  mov       dword ptr [rbp + 0x330], r10d
+00007FFB7AF7D1D3  mov       dword ptr [rsp + 0x48], r10d
+00007FFB7AF7D1D8  lea       rax, [rbp + 0x330]
+00007FFB7AF7D1DF  mov       qword ptr [rsp + 0x40], rax
+00007FFB7AF7D1E4  mov       dword ptr [rsp + 0x38], 0x10
+00007FFB7AF7D1EC  lea       rax, [rbp + 0x20]
+00007FFB7AF7D1F0  mov       qword ptr [rsp + 0x30], rax
+00007FFB7AF7D1F5  mov       dword ptr [rsp + 0x28], r10d
+00007FFB7AF7D1FA  mov       qword ptr [rsp + 0x20], r10
+00007FFB7AF7D1FF  xor       r9d, r9d
+00007FFB7AF7D202  mov       r8d, 0x10
+00007FFB7AF7D208  lea       rdx, [rbp + 0x30]
+00007FFB7AF7D20C  mov       rcx, qword ptr [rbp + 0x48]
+00007FFB7AF7D210  call      r14
+00007FFB7AF7D213  test      eax, eax
+00007FFB7AF7D215  jne       0x7ffb7af7d354
+00007FFB7AF7D21B  cmp       dword ptr [rbp + 0x330], 0x10
+00007FFB7AF7D222  jne       0x7ffb7af7d354
+00007FFB7AF7D228  mov       r8, r12
+00007FFB7AF7D22B  sub       r8, rbx
+00007FFB7AF7D22E  xor       r10d, r10d
+00007FFB7AF7D231  cmp       r8, 0x10
+00007FFB7AF7D235  jae       0x7ffb7af7d24f
+    ...
+00007FFB7AF7D344  add       rbx, r8
+00007FFB7AF7D347  inc       esi
+00007FFB7AF7D349  cmp       rbx, r12
+00007FFB7AF7D34C  jb        0x7ffb7af7d1b0
+00007FFB7AF7D352  jmp       0x7ffb7af7d357
+00007FFB7AF7D354  xor       r15b, r15b
+00007FFB7AF7D357  mov       rcx, qword ptr [rbp + 0x48]
+00007FFB7AF7D35B  call      qword ptr [rbp - 0x78]
+00007FFB7AF7D35E  xor       edx, edx
+00007FFB7AF7D360  mov       rcx, qword ptr [rbp - 0x50]
+00007FFB7AF7D364  call      r13
+00007FFB7AF7D367  test      r15b, r15b
+00007FFB7AF7D36A  je        0x7ffb7af7d53f
+    ...
+
+--- Post-decrypt: std::string, mutex lock, callable fetch/invoke, unlock, cleanup ---
+00007FFB7AF7D370  xorps     xmm0, xmm0
+00007FFB7AF7D373  movups    xmmword ptr [rsp + 0x58], xmm0
+00007FFB7AF7D378  xor       r15d, r15d
+00007FFB7AF7D37B  mov       qword ptr [rsp + 0x68], r15
+00007FFB7AF7D380  mov       qword ptr [rsp + 0x70], r15
+00007FFB7AF7D385  mov       r8, qword ptr [rbp - 0x10]
+00007FFB7AF7D389  mov       rdx, qword ptr [rbp - 0x18]
+00007FFB7AF7D38D  sub       r8, rdx
+00007FFB7AF7D390  lea       rcx, [rsp + 0x58]
+00007FFB7AF7D395  call      0x7ffb7abfe2d0
+00007FFB7AF7D39A  nop
+00007FFB7AF7D39B  mov       qword ptr [rbp + 0x198], r15
+00007FFB7AF7D3A2  lea       rdi, [rip + 0x410257]
+00007FFB7AF7D3A9  mov       qword ptr [rbp + 0x248], rdi
+00007FFB7AF7D3B0  mov       rcx, rdi
+00007FFB7AF7D3B3  call      0x7ffb7adb3ae0
+00007FFB7AF7D3B8  nop
+00007FFB7AF7D3B9  mov       qword ptr [rbp + 0x218], r15
+00007FFB7AF7D3C0  mov       rcx, qword ptr [rip + 0x4102c1]
+00007FFB7AF7D3C7  test      rcx, rcx
+00007FFB7AF7D3CA  je        0x7ffb7af7d3df
+00007FFB7AF7D3CC  mov       rax, qword ptr [rcx]
+00007FFB7AF7D3CF  lea       rdx, [rbp + 0x1e0]
+00007FFB7AF7D3D6  call      qword ptr [rax]
+00007FFB7AF7D3D8  mov       qword ptr [rbp + 0x218], rax
+    ...
+00007FFB7AF7D4EC  mov       rcx, rdi
+00007FFB7AF7D4EF  push      rbx
+00007FFB7AF7D4F0  call      0x7ffb7b47f76c
+00007FFB7AF7D4F5  mov       rcx, qword ptr [rbp + 0x198]
+00007FFB7AF7D4FC  test      rcx, rcx
+00007FFB7AF7D4FF  je        0x7ffb7af7d50d
+00007FFB7AF7D501  mov       rax, qword ptr [rcx]
+00007FFB7AF7D504  lea       rdx, [rsp + 0x58]
+00007FFB7AF7D509  call      qword ptr [rax + 0x10]
+00007FFB7AF7D50C  nop
+    ...
+00007FFB7AF7D533  lea       rcx, [rsp + 0x58]
+00007FFB7AF7D538  call      0x7ffb7ab22500
+00007FFB7AF7D53D  jmp       0x7ffb7af7d542
+    ...
+00007FFB7AF7D5D0  mov       r12d, dword ptr [rbp + 0x340]
+00007FFB7AF7D5D7  jmp       0x7ffb7af7c390

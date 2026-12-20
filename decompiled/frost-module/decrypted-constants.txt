@@ -1,0 +1,36 @@
+# Frost-Module.dll (unpacked memory dump, image base 0x7FFB7AAF0000)
+# Constants that are not stored as plain strings. See README.md section 7.
+
+Pipe format string (decoded at 0x7FFB7AF7C2F0-0x7FFB7AF7C30E)
+  rdata bytes at 0x7FFB7B25FC20, 15 bytes, each XOR 0xA3:
+    ff ff 8d ff d3 ca d3 c6 ff 86 d0 fc 86 cf d6
+  result:
+    \\.\pipe\%s_%lu
+  The code formats it with:
+    %s  = 1DFA5F1F06D459BADF777A4FE2AF6E0F   (plain string at 0x7FFB7B25FBF0)
+    %lu = GetCurrentProcessId()             (call at 0x7FFB7AF7C29A)
+  pipe name:
+    \\.\pipe\1DFA5F1F06D459BADF777A4FE2AF6E0F_<pid>
+
+32-byte marker (hex string at 0x7FFB7B25FA00, decoded at 0x7FFB7AF7C420-0x7FFB7AF7C5AC)
+  hex:
+    9CCB19954687582909A0198A5730188D900B9A9D47CFF51CE00D24AA9956C407
+  bytes:
+    9c cb 19 95 46 87 58 29 09 a0 19 8a 57 30 18 8d
+    90 0b 9a 9d 47 cf f5 1c e0 0d 24 aa 99 56 c4 07
+  Used in two ways:
+   - all 32 bytes are the pattern searched for in the memory of the pipe client process
+     (VirtualQueryEx + ReadProcessMemory, 0x7FFB7AF7C895-0x7FFB7AF7CA82);
+   - the first 16 bytes are the AES-128 key for BCryptGenerateSymmetricKey (cbSecret = 0x10
+     at 0x7FFB7AF7D14C, pbSecret = &[rbp+0xd0]); BCryptOpenAlgorithmProvider(L"AES") and
+     ChainingModeECB at 0x7FFB7AF7D0F6-0x7FFB7AF7D16A. The last 16 bytes (90 0b ... c4 07)
+     are not passed to BCrypt.
+  The stack copy of the 32 bytes at [rbp+0xd0] is zeroed (0x20 bytes) at 0x7FFB7AF7D5A4.
+
+IPC record on the wire (see record_format.txt)
+  4 bytes   length, big-endian (htonl), 1..0x4000000
+  16 bytes  counter block: bytes 0..11 = nonce prefix, bytes 12..15 ignored
+  length    AES-128-CTR ciphertext; the plaintext has the same length
+
+Wide string in the same block
+  0x7FFB7B25FBB0  L"_ipc-server"

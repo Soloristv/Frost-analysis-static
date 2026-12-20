@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Frost Setup</title>
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-stage="ready">
+<div class="proto-label" data-proto><b>FrostSetup.exe</b><span>880 x 520 WebView2</span></div>
+
+<div class="window">
+  <div class="wash"></div><div class="wash wash-deep"></div>
+  <header class="titlebar" id="drag">
+    <div class="brand"><img data-logo alt="" draggable="false" /></div>
+    <div class="winctl">
+      <button id="btn-min" aria-label="Minimize" tabindex="-1"><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.3"><path d="M2 6h8"/></svg></button>
+      <button id="btn-close" class="danger" aria-label="Close" tabindex="-1"><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.3"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></button>
+    </div>
+  </header>
+
+  <div class="hero" aria-hidden="true">
+    <div class="f-glass"><img data-logo alt="" draggable="false" /></div>
+    <div class="f-soft"><div class="f-fill"><div class="liq"></div></div></div>
+    <div class="f-shine"></div>
+  </div>
+  <div class="word" aria-label="Frost">FROST</div>
+
+  <footer class="dock">
+    <section class="view" data-view="ready">
+      <div class="txt"><b>Install Frost</b><small>Free · No account, no key</small>
+        <div class="where"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><code id="path" title="Install location">%LOCALAPPDATA%\Frost</code><button class="chg" id="btn-path" type="button">Change</button></div></div>
+      <button class="btn" id="btn-install"><span>Install</span></button>
+    </section>
+
+    <section class="view" data-view="progress">
+      <div class="txt">
+        <div class="line"><b>Installing Frost</b><span class="pct"><i id="pct">0</i>%</span></div>
+        <div class="bar"><div class="fill" id="fill"></div></div>
+        <small id="status">starting...</small>
+      </div>
+      <div class="log" id="log-progress"></div>
+    </section>
+
+    <section class="view" data-view="done">
+      <div class="txt"><b><svg class="tick ok" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Frost is ready</b><small>The latest build is installed.</small></div>
+      <div class="acts">
+        <button class="btn ghost" id="btn-done-close"><span>Close</span></button>
+        <button class="btn" id="btn-launch"><span>Launch Frost</span></button>
+      </div>
+    </section>
+
+    <section class="view" data-view="fail">
+      <div class="txt"><b><svg class="tick bad" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Setup failed</b><small id="fail-msg">The download couldn't be verified. Check your connection and try again.</small></div>
+      <div class="acts">
+        <button class="btn ghost" id="btn-fail-launch" hidden><span>Launch installed</span></button>
+        <button class="btn ghost" id="btn-copy"><span>Copy error</span></button>
+        <button class="btn" id="btn-retry"><span>Try again</span></button>
+      </div>
+      <div class="log" id="log-fail"></div>
+    </section>
+  </footer>
+</div>
+
+<div class="proto-controls" data-proto>
+  <button data-go="ready">ready</button>
+  <button data-go="progress">progress</button>
+  <button data-go="done">done</button>
+  <button data-go="fail">fail</button>
+  <button class="light" id="btn-sim">simulate</button>
+</div>
+
+<script src="logo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

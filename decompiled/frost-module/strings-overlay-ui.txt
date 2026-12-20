@@ -1,0 +1,594 @@
+# Frost-Module.dll (unpacked memory dump of the injected module).
+# Printable strings from the overlay/UI string block, EAs as recorded in the dump.
+0x7FFB7B25D000  spawn
+0x7FFB7B25D018  delay
+0x7FFB7B25D020  : library
+0x7FFB7B25D050  @string
+0x7FFB7B25D060  string.
+0x7FFB7B25D068  globals\t
+0x7FFB7B25D078  Players
+0x7FFB7B25D080  classes\t
+0x7FFB7B25D090  RunService
+0x7FFB7B25D0A0  ReplicatedStorage
+0x7FFB7B25D0B8  TweenService
+0x7FFB7B25D0C8  UserInputService
+0x7FFB7B25D0E0  Lighting
+0x7FFB7B25D0F0  Workspace
+0x7FFB7B25D108  HttpService
+0x7FFB7B25D118  TextLabel
+0x7FFB7B25D124  Frame
+0x7FFB7B25D130  ScreenGui
+0x7FFB7B25D140  TextButton
+0x7FFB7B25D150  Highlight
+0x7FFB7B25D15C  Folder
+0x7FFB7B25D168  Humanoid
+0x7FFB7B25D178  BasePart
+0x7FFB7B25D188  Model
+0x7FFB7B25D190  class
+0x7FFB7B25D198  service
+0x7FFB7B25D1A8  complete\t
+0x7FFB7B25D1CC  event
+0x7FFB7B25D1E0  library
+0x7FFB7B25D1E8  keyword
+0x7FFB7B25D1F0  -- Decompiling 
+0x7FFB7B25D208  Script 
+0x7FFB7B25D218  ##scripts
+0x7FFB7B25D228  Search scripts...
+0x7FFB7B25D23C  ##file
+0x7FFB7B25D248  Scripts
+0x7FFB7B25D250  New script
+0x7FFB7B25D260  ##newscript
+0x7FFB7B25D26C  ##code
+0x7FFB7B25D278  Execute
+0x7FFB7B25D280  %s/##code_%08X
+0x7FFB7B25D294  ##tab
+0x7FFB7B25D2A0  ##execute
+0x7FFB7B25D2AC  ##plus
+0x7FFB7B25D2B8  Decompile again
+0x7FFB7B25D2C8  ##again
+0x7FFB7B25D2D8  ##copy
+0x7FFB7B25D2E0  Edit a copy
+0x7FFB7B25D2EC  ##edit
+0x7FFB7B25D2F4  Clear
+0x7FFB7B25D300  ##clear
+0x7FFB7B25D308  1 line
+0x7FFB7B25D310  Ln %d, Col %d
+0x7FFB7B25D328  %d lines
+0x7FFB7B25D338  Read-only
+0x7FFB7B25D350  %zu warning%s
+0x7FFB7B25D360  Copied
+0x7FFB7B25D378  Line %d: %s
+0x7FFB7B25D384   copy
+0x7FFB7B25D390  ##problem
+0x7FFB7B25D3A0  scripts\t0
+0x7FFB7B25D3B0  scripts\t1
+0x7FFB7B25D3BC  kids\t
+0x7FFB7B25D3C8  info\t
+0x7FFB7B25D3D0  props\t
+0x7FFB7B25D3D8  module
+0x7FFB7B25D3E0  ##menu
+0x7FFB7B25D3E8  ##row
+0x7FFB7B25D3F0  Show properties
+0x7FFB7B25D400  Copy path
+0x7FFB7B25D410  Save every script in it
+0x7FFB7B25D428  Decompile
+0x7FFB7B25D46C  dump\t
+0x7FFB7B25D474  ##find
+0x7FFB7B25D480  Find in game (Enter)
+0x7FFB7B25D498  ##refreshtree
+0x7FFB7B25D4A8  find\t
+0x7FFB7B25D4B0  ##tree
+0x7FFB7B25D4B8  Results
+0x7FFB7B25D4C0  Nothing named like that.
+0x7FFB7B25D4E0  Searching...
+0x7FFB7B25D4F0  number
+0x7FFB7B25D4F8  Loading...
+0x7FFB7B25D508  NumberRange
+0x7FFB7B25D518  EnumItem
+0x7FFB7B25D528  Select something in the Explorer to see its properties.
+0x7FFB7B25D568  Read again
+0x7FFB7B25D578  ##reprops
+0x7FFB7B25D588  ##decompile
+0x7FFB7B25D598  ##copypath
+0x7FFB7B25D5A8  Filter properties
+0x7FFB7B25D5C0  Reading properties...
+0x7FFB7B25D5D8  ##propfilter
+0x7FFB7B25D5E8  ##prop
+0x7FFB7B25D5F0  ##props
+0x7FFB7B25D5F8  Double-click to switch. 
+0x7FFB7B25D618  boolean
+0x7FFB7B25D640  Double-click to change. 
+0x7FFB7B25D660  hidden
+0x7FFB7B25D668  Save all
+0x7FFB7B25D67C  dump\t0
+0x7FFB7B25D688  ##saveall
+0x7FFB7B25D698  Decompile every script into your Workspace folder
+0x7FFB7B25D6D0  Stop after this one
+0x7FFB7B25D6E8  Look again
+0x7FFB7B25D6F8  ##rescan
+0x7FFB7B25D708  ##scriptsfilter
+0x7FFB7B25D718  Filter by name or path
+0x7FFB7B25D730  Saved
+0x7FFB7B25D738  Saving
+0x7FFB7B25D740  %s %d of %d. Workspace/%s
+0x7FFB7B25D760  %s %d of %d, %d failed. Workspace/%s
+0x7FFB7B25D788  Local
+0x7FFB7B25D798  Only scripts that are running now
+0x7FFB7B25D7BC  Module
+0x7FFB7B25D7C8  Also the scripts under CoreGui and CorePackages
+0x7FFB7B25D7F8  Running
+0x7FFB7B25D800  Scripts, the first 20000
+0x7FFB7B25D820  Roblox's own
+0x7FFB7B25D830  This game sent no scripts to your client.
+0x7FFB7B25D860  Looking for scripts...
+0x7FFB7B25D878  ##scriptlist
+0x7FFB7B25D888  Nothing matches the filter.
+0x7FFB7B25D8AC  Output
+0x7FFB7B25D8B4  Errors
+0x7FFB7B25D8C0  Warnings
+0x7FFB7B25D8D0  ##clearconsole
+0x7FFB7B25D8E0  ##kind
+0x7FFB7B25D8E8  Copy what's shown
+0x7FFB7B25D900  ##copyconsole
+0x7FFB7B25D910  ##followchip
+0x7FFB7B25D920  Follow
+0x7FFB7B25D928  Filter
+0x7FFB7B25D930  Keep the newest line in view
+0x7FFB7B25D958  ##consolefilter
+0x7FFB7B25D968  ##console
+0x7FFB7B25D978  ##line
+0x7FFB7B25D980  Nothing printed yet.
+0x7FFB7B25D998  +%d line%s
+0x7FFB7B25D9C4  Record
+0x7FFB7B25D9D0  spycode\t
+0x7FFB7B25D9E0  Incoming
+0x7FFB7B25D9F0  ##record
+0x7FFB7B25DA00  Also record what the server sends (OnClientEvent)
+0x7FFB7B25DA38  ##incoming
+0x7FFB7B25DA44  ##own
+0x7FFB7B25DA58  Hidden %d
+0x7FFB7B25DA68  Also record calls your own scripts make
+0x7FFB7B25DA90  ##clearspy
+0x7FFB7B25DAA0  ##hidden
+0x7FFB7B25DAB0  Listening. Calls show up here as the game makes them.
+0x7FFB7B25DAE8  ##spyfilter
+0x7FFB7B25DAF8  ##remotes
+0x7FFB7B25DB10  Press Record to see the remotes the game calls, with their arguments.
+0x7FFB7B25DB60  ##remote
+0x7FFB7B25DB70  Pick a remote to see its calls.
+0x7FFB7B25DB90  RemoteFunction
+0x7FFB7B25DBA0  Open this call as a script
+0x7FFB7B25DBC0  ##calledit
+0x7FFB7B25DBD0  Copy this call as code
+0x7FFB7B25DBE8  ##callcopy
+0x7FFB7B25DBF8  spyagain\t
+0x7FFB7B25DC08  ##callagain
+0x7FFB7B25DC18  Unblock
+0x7FFB7B25DC20  Make this call again
+0x7FFB7B25DC40  Block
+0x7FFB7B25DC48  ##block
+0x7FFB7B25DC60  Blocked: the game's calls no longer reach the server. Yours still do.
+0x7FFB7B25DCA8  spyblock\t
+0x7FFB7B25DCB8  Keep this remote out of the list
+0x7FFB7B25DCDC  ##hide
+0x7FFB7B25DCE4  ##call
+0x7FFB7B25DCF0  ##calls
+0x7FFB7B25DCF8  blocked
+0x7FFB7B25DD00  OnClientEvent
+0x7FFB7B25DD10  invoke
+0x7FFB7B25DD18  InvokeServer
+0x7FFB7B25DD28  no arguments
+0x7FFB7B25DD40  stats\t
+0x7FFB7B25DD48  %s, %.0f s ago
+0x7FFB7B25DD58  %.0f fps
+0x7FFB7B25DD68  ##performance
+0x7FFB7B25DD88  Frame rate
+0x7FFB7B25DDA8  Slowest frame
+0x7FFB7B25DDC0  Memory
+0x7FFB7B25DDC8  Physics
+0x7FFB7B25DDD0  Instances
+0x7FFB7B25DDE8  Received
+0x7FFB7B25DDF8  Roblox's own memory count
+0x7FFB7B25DE30  ##settings
+0x7FFB7B25DE50  Scale everything in the workspace.
+0x7FFB7B25DE78  See the game behind the panels.
+0x7FFB7B25DE98  ##scale
+0x7FFB7B25DEA0  ##opacity
+0x7FFB7B25DEB0  Opacity
+0x7FFB7B25DEB8  Put the cursor in the editor when the workspace opens.
+0x7FFB7B25DEF0  Type right away
+0x7FFB7B25DF00  Offer names as you type. Ctrl+Space always does.
+0x7FFB7B25DF38  Suggestions
+0x7FFB7B25DF48  Underline what looks wrong as you type.
+0x7FFB7B25DF70  Show mistakes
+0x7FFB7B25DF80  Show them beside the code.
+0x7FFB7B25DFA0  Line numbers
+0x7FFB7B25DFB0  Show when each line was printed.
+0x7FFB7B25DFD8  Console times
+0x7FFB7B25DFE8  Keep the newest line in view.
+0x7FFB7B25E008  Follow the console
+0x7FFB7B25E020  Start the layout over
+0x7FFB7B25E038  You can also drag a tab to move its panel anywhere.
+0x7FFB7B25E06C  Docked
+0x7FFB7B25E078  One window
+0x7FFB7B25E088  ##docked
+0x7FFB7B25E098  ##onewindow
+0x7FFB7B25E0A8  ##errors
+0x7FFB7B25E0B8  Mistakes %d
+0x7FFB7B25E0C8  ##warnings
+0x7FFB7B25E0D8  Warnings %d
+0x7FFB7B25E0E8  This script is too long to check.
+0x7FFB7B25E110  Nothing to check yet.
+0x7FFB7B25E128  Hidden by the switches above.
+0x7FFB7B25E148  Nothing looks wrong here.
+0x7FFB7B25E168  ##problems
+0x7FFB7B25E178  What to save
+0x7FFB7B25E188  ##save
+0x7FFB7B25E190  The map, players' gear, lighting, sounds, GUI and replicated things. Right for most games.
+0x7FFB7B25E1F0  The usual
+0x7FFB7B25E200  Every service there is. Slower, and the file is bigger.
+0x7FFB7B25E238  Everything
+0x7FFB7B25E248  Only the parts of the game that have scripts in them.
+0x7FFB7B25E280  Only with scripts
+0x7FFB7B25E298  What is selected in the Explorer, as a model.
+0x7FFB7B25E2C8  Selected
+0x7FFB7B25E2D8   as a model.
+0x7FFB7B25E2E8  Select something in the Explorer first.
+0x7FFB7B25E310  Decompile the scripts
+0x7FFB7B25E328  Saves 
+0x7FFB7B25E330  Players' characters
+0x7FFB7B25E348  Off is much faster, and leaves them empty.
+0x7FFB7B25E378  My own things
+0x7FFB7B25E388  They are left out otherwise.
+0x7FFB7B25E3A8  Things without a parent
+0x7FFB7B25E3C0  Your GUI, backpack and scripts, in a folder of their own.
+0x7FFB7B25E400  Hide my name
+0x7FFB7B25E410  What scripts keep outside the game's tree.
+0x7FFB7B25E440  Text file (.rbxlx)
+0x7FFB7B25E458  Puts "Roblox" where your name and user id would be.
+0x7FFB7B25E490  Leave the server first
+0x7FFB7B25E4A8  Bigger, but other tools can read it.
+0x7FFB7B25E4D0  File name (optional)
+0x7FFB7B25E4E8  Nothing changes while it saves. You have to join again after.
+0x7FFB7B25E528  Saving...
+0x7FFB7B25E538  ##savename
+0x7FFB7B25E548  ##savegame
+0x7FFB7B25E568  optimized
+0x7FFB7B25E578  save\tmode=
+0x7FFB7B25E588  scripts
+0x7FFB7B25E598  characters
+0x7FFB7B25E5A8  anonymous
+0x7FFB7B25E5B8  unparented
+0x7FFB7B25E5C4  leave
+0x7FFB7B25E5D8  \tname=
+0x7FFB7B25E5E0  \tobject=
+0x7FFB7B25E5F0  Saving, %d:%02d
+0x7FFB7B25E600  Goes to your Workspace folder.
+0x7FFB7B25E620  Saved in %d:%02d
+0x7FFB7B25E638  It didn't work
+0x7FFB7B25E648  ##saveline
+0x7FFB7B25E658  Workspace/
+0x7FFB7B25E668  Editor###__ed
+0x7FFB7B25E690  Explorer###__ex
+0x7FFB7B25E6A0  Editor
+0x7FFB7B25E6A8  Properties###__pr
+0x7FFB7B25E6C0  Explorer
+0x7FFB7B25E6D0  Scripts###__sc
+0x7FFB7B25E6E0  Properties
+0x7FFB7B25E6F0  Console###__co
+0x7FFB7B25E700  Scripts in this game
+0x7FFB7B25E718  Problems###__pb
+0x7FFB7B25E728  Console
+0x7FFB7B25E730  Remotes###__rm
+0x7FFB7B25E740  Problems in the open script
+0x7FFB7B25E760  Performance###__pf
+0x7FFB7B25E778  Remote spy
+0x7FFB7B25E788  Save game###__sv
+0x7FFB7B25E7A0  Performance
+0x7FFB7B25E7B0  Settings###__st
+0x7FFB7B25E7C0  Save the game as a file
+0x7FFB7B25E7D8  ##__bar
+0x7FFB7B25E7E0  Settings
+0x7FFB7B25E7F0  ##panel
+0x7FFB7B25E7F8  Close (Insert)
+0x7FFB7B25E808  ##closewin
+0x7FFB7B25E840  opacity
+0x7FFB7B25E848  scale
+0x7FFB7B25E850  times
+0x7FFB7B25E858  lines
+0x7FFB7B25E860  errors
+0x7FFB7B25E868  follow
+0x7FFB7B25E870  panels
+0x7FFB7B25E878  suggest
+0x7FFB7B25E888  active
+0x7FFB7B25E8B0  layout 
+0x7FFB7B25E8B8  layout
+0x7FFB7B25E8D0  ##__host
+0x7FFB7B25E8E0  invalid string_view position
+0x7FFB7B25F1A0  %error-id%
+0x7FFB7B25F1D0  cloneref
+0x7FFB7B25F1E0  Instance.
+0x7FFB7B25F1F0  FindFirstChildOfClass
+0x7FFB7B25F210  FindFirstAncestorOfClass
+0x7FFB7B25F230  FindFirstChildWhichIsA
+0x7FFB7B25F248  FindFirstAncestorWhichIsA
+0x7FFB7B25F264  rawlen
+0x7FFB7B25F270  Vector3.new
+0x7FFB7B25F288  CFrame.new
+0x7FFB7B25F298  Vector2.new
+0x7FFB7B25F2A8  This compares (not a) with b. For "different", write a ~= b
+0x7FFB7B25F2E8  Color3.new
+0x7FFB7B25F2F8  " is in this table twice, and only the last one counts
+0x7FFB7B25F330  This compares (not a) with b. For "the same", write a == b
+0x7FFB7B25F370  This never runs: error() stops the script before it
+0x7FFB7B25F3B0  This loop never waits, so the game would freeze. Put task.wait() in it
+0x7FFB7B25F3F8  This never runs: the loop before it never ends
+0x7FFB7B25F428  getfenv
+0x7FFB7B25F430  setfenv
+0x7FFB7B25F438   is the old one, task.
+0x7FFB7B25F450   is more exact
+0x7FFB7B25F460  connect is the old name of Connect
+0x7FFB7B25F488  connect
+0x7FFB7B25F490  , this gives 
+0x7FFB7B25F4A4   value
+0x7FFB7B25F4B0  , this gives none
+0x7FFB7B25F4D0   values
+0x7FFB7B25F4D8   here, not 
+0x7FFB7B25F4F4   here
+0x7FFB7B25F500   is never used
+0x7FFB7B25F510  . Did you mean 
+0x7FFB7B25F520  There is no 
+0x7FFB7B25F530  ImGuiWindow has been destroyed
+0x7FFB7B25F550  ImGuiWindow
+0x7FFB7B25F55C  ImGui
+0x7FFB7B25F568  ImGuiWindow(%d)
+0x7FFB7B25F578  ##imgui
+0x7FFB7B25F580  title must not be empty
+0x7FFB7B25F5A8  Checkbox
+0x7FFB7B25F5B4  Button
+0x7FFB7B25F5C0  SliderInt
+0x7FFB7B25F5D0  SliderFloat
+0x7FFB7B25F5E0  ColorPicker
+0x7FFB7B25F5F0  InputText
+0x7FFB7B25F600  SameLine
+0x7FFB7B25F610  Separator
+0x7FFB7B25F620  Destroy
+0x7FFB7B25F628  CollapsingHeader
+0x7FFB7B25F640  ImGuiWindow.__tostring
+0x7FFB7B25F658  destroy
+0x7FFB7B25F660  __type
+0x7FFB7B25F668  __tostring
+0x7FFB7B25F678  __metatable
+0x7FFB7B25F688  The metatable is locked
+0x7FFB7B25F82C  imgui
+0x7FFB7B25F838  Virtual Input - Jump
+0x7FFB7B25F850  Virtual Input - RightAlt
+0x7FFB7B25F870  OS Mouse Jiggle
+0x7FFB7B25F880  OS Key - F13
+0x7FFB7B25F890  unknown
+0x7FFB7B25F898  Idle hook
+0x7FFB7B25F8A4  Player
+0x7FFB7B25F8B0  LocalPlayer
+0x7FFB7B25F8BC  Space
+0x7FFB7B25F8C8  RightAlt
+0x7FFB7B25F8D8  purchasePrompts
+0x7FFB7B25F8E8  antiAfk
+0x7FFB7B25F8F0  inGameUi
+0x7FFB7B25F8FC  rakNet
+0x7FFB7B25F908  dcStyle
+0x7FFB7B25F910  theme
+0x7FFB7B25F928  dcFlags
+0x7FFB7B25F968  CreateToolhelp32Snapshot
+0x7FFB7B25F988  Process32NextW
+0x7FFB7B25F998  Process32FirstW
+0x7FFB7B25F9C8  GetExtendedTcpTable
+0x7FFB7B25FA00  9CCB19954687582909A0198A5730188D900B9A9D47CFF51CE00D24AA9956C407
+0x7FFB7B25FA48  VirtualQueryEx
+0x7FFB7B25FA58  OpenProcess
+0x7FFB7B25FA68  BCryptOpenAlgorithmProvider
+0x7FFB7B25FA88  ReadProcessMemory
+0x7FFB7B25FAA0  BCryptSetProperty
+0x7FFB7B25FAD0  BCryptEncrypt
+0x7FFB7B25FAE0  BCryptGenerateSymmetricKey
+0x7FFB7B25FB00  BCryptCloseAlgorithmProvider
+0x7FFB7B25FB20  BCryptDestroyKey
+0x7FFB7B25FB80  ConnectNamedPipe
+0x7FFB7B25FB98  CreateNamedPipeA
+0x7FFB7B25FBC8  GetNamedPipeClientProcessId
+0x7FFB7B25FBF0  1DFA5F1F06D459BADF777A4FE2AF6E0F
+0x7FFB7B25FC40  _fmm_q:1: 
+0x7FFB7B25FC50  _fmm_q:1: 
+0x7FFB7B25FC88  passthrough NOREF
+0x7FFB7B25FC9C  NOREF
+0x7FFB7B25FCA8  missing
+0x7FFB7B25FCB0  _fmm_q.caps
+0x7FFB7B25FCF0  turn call
+0x7FFB7B25FD00  =_fmm_q
+0x7FFB7B25FD08  OpenScreenshotsFolder
+0x7FFB7B25FD20  SaveScriptProfilingData
+0x7FFB7B25FD38  GetRobuxBalance
+0x7FFB7B25FD48  OpenVideosFolder
+0x7FFB7B25FD60  AddCoreScriptLocal
+0x7FFB7B25FD78  PerformBulkPurchase
+0x7FFB7B25FD90  PerformSubscriptionPurchase
+0x7FFB7B25FDB0  PerformPurchase
+0x7FFB7B25FDC0  PerformPurchaseV2
+0x7FFB7B25FDD8  PromptPurchase
+0x7FFB7B25FDE8  PromptProductPurchase
+0x7FFB7B25FE00  PerformSubscriptionPurchaseV2
+0x7FFB7B25FE20  PerformCancelSubscription
+0x7FFB7B25FE40  PromptBulkPurchase
+0x7FFB7B25FE58  PromptRobloxPurchase
+0x7FFB7B25FE70  PromptGamePassPurchase
+0x7FFB7B25FE88  PromptBundlePurchase
+0x7FFB7B25FEA0  PromptSubscriptionPurchase
+0x7FFB7B25FEC0  PromptCancelSubscription
+0x7FFB7B25FEE0  PromptThirdPartyPurchase
+0x7FFB7B25FF00  PromptPremiumPurchase
+0x7FFB7B25FF18  PromptNativePurchaseWithContext
+0x7FFB7B25FF38  PromptNativePurchaseWithLocalPlayerWithPaymentSessionId
+0x7FFB7B25FF70  PromptNativePurchase
+0x7FFB7B25FF88  PromptNativePurchaseWithLocalPlayer
+0x7FFB7B25FFB0  PrepareCollectiblesPurchase
+0x7FFB7B25FFD0  GetUserSubscriptionPaymentHistoryAsync
+0x7FFB7B25FFF8  PromptNativePurchaseWithPaymentSessionId
+0x7FFB7B260028  PromptCollectiblesPurchase
+0x7FFB7B260048  ReportAbuse
+0x7FFB7B260058  ReportAbuseV3
+0x7FFB7B260068  GetUserSubscriptionDetailsInternalAsync
+0x7FFB7B260090  GetUserSubscriptionStatusAsync
+0x7FFB7B2600B0  OpenBrowserWindow
+0x7FFB7B2600C8  OpenNativeOverlay
+0x7FFB7B2600E0  TakeScreenshot
+0x7FFB7B2600F0  ToggleRecording
+0x7FFB7B260100  SendCommand
+0x7FFB7B260110  EmitHybridEvent
+0x7FFB7B260120  ExecuteJavaScript
+0x7FFB7B260138  ReturnToJavaScript
+0x7FFB7B260150  OpenUrl
+0x7FFB7B260158  DetectUrl
+0x7FFB7B260168  OpenWeChatAuthWindow
+0x7FFB7B260180  BroadcastNotification
+0x7FFB7B260198  StopLuaUrlDelivery
+0x7FFB7B2601B0  SwitchToSettingsApp
+0x7FFB7B2601C8  RegisterLuaUrl
+0x7FFB7B2601D8  StartLuaUrlDelivery
+0x7FFB7B2601F0  GetAndClearLastPendingUrl
+0x7FFB7B260210  IsUrlRegistered
+0x7FFB7B260220  SupportsSwitchToSettingsApp
+0x7FFB7B260240  GetLastLuaUrl
+0x7FFB7B260250  RequestAsync
+0x7FFB7B260260  GetAsync
+0x7FFB7B260270  RequestInternal
+0x7FFB7B260280  requestInternal
+0x7FFB7B260290  PostAsyncFullUrl
+0x7FFB7B2602A8  RequestLimitedAsync
+0x7FFB7B2602C0  PostAsync
+0x7FFB7B2602D0  GetAsyncFullUrl
+0x7FFB7B2602E0  InvokeAsync
+0x7FFB7B2602F0  RegisterOpenCloud
+0x7FFB7B260308  HttpRequestAsync
+0x7FFB7B260320  GetApiV1
+0x7FFB7B260330  DeleteCapture
+0x7FFB7B260340  DeleteCapturesAsync
+0x7FFB7B260358  CaptureScreenshot
+0x7FFB7B260370  CreatePostAsync
+0x7FFB7B260380  GetCaptureSizeAsync
+0x7FFB7B260398  GetCaptureStorageSizeAsync
+0x7FFB7B2603B8  GetCaptureFilePathAsync
+0x7FFB7B2603D0  GetCaptureUploadDataAsync
+0x7FFB7B2603F0  SaveCapturesToExternalStorageAsync
+0x7FFB7B260418  SaveScreenshotCapture
+0x7FFB7B260430  RetrieveCaptures
+0x7FFB7B260448  SaveCaptureToExternalStorage
+0x7FFB7B260468  PostToFeedAsync
+0x7FFB7B260480  PromptSaveCapturesToGallery
+0x7FFB7B2604A0  PromptShareCapture
+0x7FFB7B2604B8  GetProtocolMethodRequestMessageId
+0x7FFB7B2604E0  GetProtocolMethodResponseMessageId
+0x7FFB7B260508  GetLast
+0x7FFB7B260510  GetMessageId
+0x7FFB7B260520  PublishProtocolMethodRequest
+0x7FFB7B260540  PublishProtocolMethodResponse
+0x7FFB7B260560  MakeRequest
+0x7FFB7B260570  Publish
+0x7FFB7B260578  SubscribeToProtocolMethodResponse
+0x7FFB7B2605A0  GetCredentialsHeaders
+0x7FFB7B2605B8  Subscribe
+0x7FFB7B2605C8  SubscribeToProtocolMethodRequest
+0x7FFB7B2605F0  GetDeviceIntegrityTokenYield
+0x7FFB7B260610  NoPromptCreateOutfit
+0x7FFB7B260628  GetDeviceAccessToken
+0x7FFB7B260640  GetDeviceIntegrityToken
+0x7FFB7B260658  NoPromptSaveAvatar
+0x7FFB7B260670  NoPromptSaveAvatarThumbnailCustomization
+0x7FFB7B2606A0  NoPromptDeleteOutfit
+0x7FFB7B2606B8  NoPromptRenameOutfit
+0x7FFB7B2606D0  NoPromptApplyProfileConfiguration
+0x7FFB7B2606F8  PerformCreateOutfitWithDescription
+0x7FFB7B260720  NoPromptSetFavorite
+0x7FFB7B260738  NoPromptUpdateOutfit
+0x7FFB7B260750  PerformSaveAvatarWithDescription
+0x7FFB7B260778  PerformSetFavorite
+0x7FFB7B260790  PerformDeleteOutfit
+0x7FFB7B2607A8  PerformRenameOutfit
+0x7FFB7B2607C0  PromptDeleteOutfit
+0x7FFB7B2607D8  PromptRenameOutfit
+0x7FFB7B2607F0  PerformUpdateOutfit
+0x7FFB7B260808  PromptCreateOutfit
+0x7FFB7B260820  PromptUpdateOutfit
+0x7FFB7B260838  SetAllowInventoryReadAccess
+0x7FFB7B260858  PromptSaveAvatar
+0x7FFB7B260870  PromptSetFavorite
+0x7FFB7B260888  SignalCreateOutfitPermissionDenied
+0x7FFB7B2608B0  SignalDeleteOutfitFailed
+0x7FFB7B2608D0  PromptAllowInventoryReadAccess
+0x7FFB7B2608F0  SignalCreateOutfitFailed
+0x7FFB7B260910  SignalRenameOutfitPermissionDenied
+0x7FFB7B260938  SignalSaveAvatarPermissionDenied
+0x7FFB7B260960  SignalDeleteOutfitPermissionDenied
+0x7FFB7B260988  SignalRenameOutfitFailed
+0x7FFB7B2609A8  SignalUpdateOutfitFailed
+0x7FFB7B2609C8  SignalUpdateOutfitPermissionDenied
+0x7FFB7B2609F0  SignalSetFavoriteFailed
+0x7FFB7B260A08  SignalSetFavoritePermissionDenied
+0x7FFB7B260A30  FetchAssetWithFormat
+0x7FFB7B260A48  RegisterUGCValidationFunction
+0x7FFB7B260A68  GetLocalFileContents
+0x7FFB7B260A80  SetBaseUrl
+0x7FFB7B260A90  DumpToFileAsync
+0x7FFB7B260AA8  PerformManagedUpdate
+0x7FFB7B260AC0  SetPurchasePromptIsShown
+0x7FFB7B260AE0  PromptImportFile
+0x7FFB7B260AF8  PromptImportFiles
+0x7FFB7B260B10  OpenInBrowser_DONOTUSE
+0x7FFB7B260B28  TryInstallPlugin
+0x7FFB7B260B40  OpenWindowV2
+0x7FFB7B260B50  MutateWindow
+0x7FFB7B260B60  UninstallPlugin
+0x7FFB7B260B70  OpenWindow
+0x7FFB7B260B80  OpenFileInWebBrowser
+0x7FFB7B260B98  OpenFolder
+0x7FFB7B260BA8  CloseWindow
+0x7FFB7B260BB8  ListFilesInFolderAsync
+0x7FFB7B260BD0  BrowserService
+0x7FFB7B260BE0  ScriptContext
+0x7FFB7B260BF0  RevealFileInFolder
+0x7FFB7B260C08  PromptJoinAsync
+0x7FFB7B260C18  TestService
+0x7FFB7B260C28  StudioService
+0x7FFB7B260C38  ScriptProfilerService
+0x7FFB7B260C50  MicroProfilerService
+0x7FFB7B260C68  OpenCloudService
+0x7FFB7B260C80  HttpRbxApiService
+0x7FFB7B260C98  AccountService
+0x7FFB7B260CA8  MessageBusService
+0x7FFB7B260CC0  LinkingService
+0x7FFB7B260CD0  WebViewService
+0x7FFB7B260CE0  AvatarEditorService
+0x7FFB7B260CF8  CaptureService
+0x7FFB7B260D08  Purchase
+0x7FFB7B260D18  HttpGet
+0x7FFB7B260D20  FileManagerService
+0x7FFB7B260D34  Prompt
+0x7FFB7B260D40  HttpPostAsync
+0x7FFB7B260D50  GetObjects
+0x7FFB7B260D60  HttpGetAsync
+0x7FFB7B260D70  HttpPost
+0x7FFB7B260D80  UnbindFromRenderStep
+0x7FFB7B260D98  PreloadAsync
+0x7FFB7B260DA8  GetObjectsAsync
+0x7FFB7B260DB8  BindToRenderStep
+0x7FFB7B260DD8  attempt to access blocked function '%s'
+0x7FFB7B2614C0  _fh_q.filter
+0x7FFB7B2614D0  __namecall
+0x7FFB7B2614E0  attempt to access blocked service '%s'
+0x7FFB7B261508  __newindex
+0x7FFB7B261518  invalid bitset position
+0x7FFB7B261568  resume crashed (0x%08lX) at %s
+0x7FFB7B261588  Yield
+0x7FFB7B261590  attempt to yield across a C-call boundary (call this from a thread that can wait)
+0x7FFB7B2615E8   of bytecode
+0x7FFB7B261600  plugin
+0x7FFB7B261610  defer
+0x7FFB7B261668  WaitingHybridScriptsJob

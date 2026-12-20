@@ -1,0 +1,490 @@
+# Frost.exe (unpacked dump), strings in the MCP tool region 0x14067DD00-0x140686F00
+0x14067DD14  {"jsonrpc":"2.0","method":"notifications/initialized"}\n
+0x14067DD4B  {"jsonrpc":"2.0","id":2,"method":"tools/list"}\n
+0x14067DD98  serverInfo
+0x14067DDB2  t answer
+0x14067DDF8  Launch & attachlist_clientsList Roblox clientsThe running Roblox clients (pid), whether Frost is attached to each, and which one the other tools act on.
+0x14067DE90  integer
+0x14067DE97  The client's process id, or 0 for automatic.
+0x14067DED8  set_active_clientChoose the clientWith several Roblox clients open, choose the one every other tool acts on (by pid from list_clients). 0 goes back to automatic (the first attached one).
+0x14067DF92  attach
+0x14067DF98  Attach
+0x14067DF9E  Attach Frost to the running Roblox client (what the Inject button does), so scripts can run.
+0x14067DFFA  list_accountsList saved accountsThe Roblox accounts saved in Frost: name, display name and user id (never their cookies).
+0x14067E073  A saved account's name, display name or user id (list_accounts).
+0x14067E0B3  The game to join. Needed when no account is given.
+0x14067E0E5  launch_robloxLaunch Roblox
+0x14067E0FF  Open Roblox, as a saved account and/or straight into a game, then wait for the client to start. Launching as an account goes through the open Frost app (its cookies never leave it); without an account it joins as whoever the Roblox app is signed in as. Call attach once it's up.
+0x14067E215  Must be true.
+0x14067E222  Which client, with several open (list_clients).
+0x14067E251  Open Roblox again after. Default true.
+0x14067E277  The game to join. Default the one it is in.
+0x14067E2A2  A saved account to launch as. Default whoever the Roblox app is signed in as.
+0x14067E300  Restart RobloxEnd a Roblox client right away, even one that hangs, and join the same game again. Nothing in it is saved first. Call attach once the new one has loaded.
+0x14067E3A7  The Luau source to run. `return` values come back to you.
+0x14067E3E0  Run a file instead of source: Workspace/x.lua, AutoExecute/x.lua, or a saved script's name (list_scripts).
+0x14067E44A  wait_ms
+0x14067E451  How long to wait for it to finish, 0 to 60000 ms. Default 5000.
+0x14067E490  Runexecute_scriptRun scripts
+0x14067E4AC  Run Luau in the attached client with Frost's full environment. Returns what the chunk returns (Instances as paths, tables as JSON), everything it printed, and the error with a traceback if it failed. A script still running after wait_ms keeps running; its later output shows in get_output.
+0x14067E5CD  An instance path like game.Workspace.Map.Door or Players.LocalPlayer.PlayerGui.Main. Door[2] is the second child called Door, and Map["A.B"] works for names with dots or spaces. Results use the same form, so they can be passed back.
+0x14067E6B5  Values: numbers, strings, booleans, lists and tables as JSON; Roblox types as {"Vector3":[x,y,z]}, {"CFrame":[x,y,z]}, {"Color3":[r,g,b]} (0-1), {"UDim2":[xs,xo,ys,yo]}, {"Instance":"path"}, {"Enum":"Material.Neon"}, {"BrickColor":"Bright red"}, {"nil":true}.
+0x14067E7B8  Treat it as a RemoteFunction (InvokeServer). Automatic for RemoteFunctions.
+0x14067E803  Fire OnClientEvent (or a BindableEvent) on this client instead of sending anything.
+0x14067E856  How long to wait for an InvokeServer answer. Default 10000.
+0x14067E8A8  Remote spyFire a remote
+0x14067E8BF  Call a remote yourself: FireServer on a RemoteEvent, InvokeServer on a RemoteFunction (waits for the answer), or with local set, fire its OnClientEvent on this client only. remote_spy shows the arguments the game uses.
+0x14067E9C0  InstancesChange propertiesSet properties of an instance (hidden ones too). Returns each one's value before and after, so a change can be put back.
+0x14067EA52  The class, e.g. Part, Highlight, ScreenGui.
+0x14067EA7D  Where it goes. Default Workspace.
+0x14067EAB0  Create an instance
+0x14067EAC2  Make a new instance on this client (Instance.new), set its properties and parent it. Only this client sees it.
+0x14067EB30  Destroy an instance
+0x14067EB43  Destroy an instance on this client. It can't be brought back.
+0x14067EB80  Only text containing this.
+0x14067EB9A  Also text that isn't visible. Default false.
+0x14067EBC6  Also Roblox's own GUI (CoreGui). Default false.
+0x14067EBF5  At most this many. Default 200.
+0x14067EC14  Read the screen's text
+0x14067EC2A  The text on the player's screen: every visible TextLabel, TextButton and TextBox, top to bottom, with its path and position (click takes the path).
+0x14067ECBD  The Luau source.
+0x14067ECCD  Check a file instead: Workspace/x.lua, AutoExecute/x.lua or a saved script's name.Check syntax
+0x14067ED2B  Compile Luau without running it: says whether it compiles, or the error with its line.
+0x14067ED81  full (everything), optimized (default: what's needed to open it) or scripts (only scripts, decompiled).
+0x14067EDE8  Save only this instance, as a model.
+0x14067EE0C  The file name. Default: the game's name.DiagnosticsSave the gameSave the game (or one instance) to a .rbxl/.rbxm file in Workspace with saveinstance, in the background. script_job status gives the file when it's done.rejoin, hop or join.
+0x14067EEF9  join: the place. Default this one.
+0x14067EF1B  join: one server, from list_servers.
+0x14067EF50  Teleport
+0x14067EF58  Move the attached client: rejoin this server, hop to another public server of this place, or join a place (and with job_id, one server of it).
+0x14067EFE6  The game's name or a word in it.At most this many. Default 10.
+0x14067F038  Find gamesSearch Roblox's games by name: place id, players now, likes and creator. launch_roblox takes the place id.
+0x14067F0AC  The place.
+0x14067F0B6  most (default) or fewest players first.
+0x14067F0DD  10, 25, 50 or 100. Default 25.
+0x14067F110  List serversA place's public servers: job id, players, ping. teleport with action join goes to one.
+0x14067F173  start, status, cancel, list or clear (forgets the finished ones). Default status.
+0x14067F1C4  start: the Luau source.
+0x14067F1DB  start: a file instead of source, as in execute_script.
+0x14067F211  start: a name for the list.
+0x14067F22C  start: stop it after this long, up to 3600000. Default never.
+0x14067F269  status and cancel: the job.
+0x14067F284  Run in the background
+0x14067F299  Run a script as a job that can be checked and stopped later: start gives an id, status gives its result or error, cancel stops it. For loops and anything longer than execute_script waits. Threads the script starts itself with task.spawn are not stopped with it.
+0x14067F39E  Only scripts whose path contains this (case-insensitive).
+0x14067F3D7  At most this many, 1 to 1000. Default 200.
+0x14067F401  Game scriptslist_game_scriptsList game scripts
+0x14067F42F  The game's LocalScripts and ModuleScripts loaded on this client, with paths. Filter by part of the path.
+0x14067F497  max_chars
+0x14067F4A0  Cut the source at this many characters. Default 80000.
+0x14067F4D6  start_line
+0x14067F4E0  First line to return (1-based).
+0x14067F4FF  end_line
+0x14067F507  Last line to return.
+0x14067F51B  outline
+0x14067F522  Only the functions, with their line numbers: a map of a big script.decompile_scriptDecompile a scriptDecompile a game script to Luau source. With start_line/end_line, only those lines, numbered (search_scripts gives line numbers); with outline, only its functions and where they start.Text to find (case-insensitive, plain text unless pattern is set).
+0x14067F681  Treat query as a Lua pattern (e.g. FireServer%("%w+"). Default false.
+0x14067F6C6  path_filter
+0x14067F6D1  Only scripts whose path contains this.
+0x14067F6F7  At most this many matching lines, 1 to 500. Default 60.search_scriptsSearch game scripts
+0x14067F74F  Decompile the game's scripts and find lines containing the text (remotes, function names, strings). Decompiled sources are kept on disk by each script's bytecode, so repeat searches, rejoins and later sessions skip the decompiler until a script changes.
+0x14067F84C  get_script_env
+0x14067F85A  Read a script's variables
+0x14067F873  The globals of a running LocalScript or ModuleScript (getsenv): names, types and values.
+0x14067F8CB  An instance path like game.Workspace.Map.Door or Players.LocalPlayer.PlayerGui.Main (names with dots work). Default game.
+0x14067F944  depthLevels to expand, 1 to 6. Default 2.At most this many instances, 1 to 2000. Default 300.get_children
+0x14067F9AD  Browse the game tree
+0x14067F9C1  The children of an instance, a few levels deep, with their classes.
+0x14067FA04  Only these properties, e.g. ["Position", "@Price"] (@ is an attribute). Default all.
+0x14067FA58  children
+0x14067FA60  Also list its children (up to 200). Default false.get_instanceRead an instance
+0x14067FAAE  An instance's properties (hidden ones too), attributes, tags and child count. A path that doesn't exist is answered with names that look like it.
+0x14067FB3F  Part of the name (case-insensitive).
+0x14067FB63  A class name to match with IsA.
+0x14067FB82  Conditions that must all hold, e.g. ["Anchored=true", "Transparency>0.5", "Material=Neon", "@Price<=100"] (@ is an attribute; a bare name means it is set and not false).
+0x14067FC2B  Properties to return with each result.
+0x14067FC51  Where to search. Default game.
+0x14067FC6F  Only this many levels below root.
+0x14067FC90  At most this many, 1 to 1000. Default 100.
+0x14067FCBA  Skip this many, for the next page.
+0x14067FCDC  Find instances
+0x14067FCEA  Search descendants by name, class (IsA, so BasePart matches every part type) and property values. next_offset in the answer gets the next page.
+0x14067FD79  Wait until it no longer exists. Default false.
+0x14067FDA7  Give up after this long, 0 to 120000. Default 10000.Wait for somethingWait until an instance exists, until its properties meet conditions, or until it is gone.
+0x14067FE46  take, diff, list or drop.
+0x14067FE5F  The snapshot's name. Default default; drop without one drops all.
+0x14067FEA0  take: where. Default game, which is big: a folder is faster.
+0x14067FEDC  take: properties to compare too, e.g. ["Position", "Text", "@Level"].
+0x14067FF21  take: only this many levels.
+0x14067FF3D  diff: another snapshot instead of the game now.
+0x14067FF6C  take: at most this many instances (default 50000). diff: at most this many of each kind (default 100).
+0x14067FFD2  Compare the game over time
+0x14067FFEC  Remember what is under an instance, then see what was added, removed, moved or changed since: take, do something in the game, diff.
+0x14068006F  table or function. Default table.
+0x140680094  table: keys the table must have, e.g. ["Damage", "Cooldown"].
+0x1406800D1  function: part of its name or of a string constant.
+0x140680104  At most this many, 1 to 200. Default 30.
+0x14068012C  Memorysearch_gcSearch memory
+0x140680148  Search the Luau heap (getgc): tables that have all the given keys, or functions whose name or string constants contain the text. Useful for finding a game's config tables and internal functions.
+0x14068020A  How many lines to return, 1 to 1000. Default 80.
+0x14068023A  level
+0x14068023F  all, print, warn or error. Default all.
+0x140680266  contains
+0x14068026E  Only lines containing this (case-insensitive).
+0x14068029C  since
+0x1406802A1  Only what was printed after this: the next_since of an earlier answer.
+0x1406802E7  Wait up to this long for a line that matches, 0 to 60000. Without since, for a new one.
+0x14068033E  Consoleget_outputRead output
+0x14068035A  The most recent lines Roblox printed (print, warn, error), oldest first, optionally filtered.
+0x1406803B7  start, read, summary, stop, clear, block, unblock or replay. Default read.
+0x140680401  include_own
+0x14068040C  start: also record calls your own scripts make. Default false.
+0x14068044A  incoming
+0x140680452  start: also record OnClientEvent (server to client). Default false.
+0x140680495  read: only calls after this index.
+0x1406804B7  remote
+0x1406804BD  read: only remotes whose path contains this. block/unblock: the remote's full path.
+0x140680510  replay: the recorded call's index (from read).
+0x14068053E  read: at most this many, newest kept. Default 100.
+0x140680570  remote_spyRecord the game's own FireServer/InvokeServer calls with their arguments, and with incoming set, what the server sends (OnClientEvent). start, then read (optionally since an index), summary (each remote's call count and argument types), stop or clear. block/unblock stop a remote's calls reaching the server; replay sends a recorded call again. Your own scripts' calls are left out unless include_own is set.
+0x140680712  Only remotes whose path contains this (case-insensitive).
+0x14068074B  Also Roblox's own. Default false.
+0x14068076C  List remotes
+0x140680778  The game's RemoteEvents, UnreliableRemoteEvents and RemoteFunctions with their paths, and how many listeners each has on this client.
+0x1406807FD  The event, e.g. OnClientEvent, Touched or Activated.
+0x140680831  Instead of signal: listeners to this property changing.
+0x140680868  At most this many, 1 to 500. Default 50.See who listens
+0x14068089F  The functions connected to an event, with the script and line each one is from (decompile_script shows the code).
+0x140680910  A folder like Workspace, Workspace/configs or AutoExecute. Default Workspace.
+0x14068095D  Fileslist_filesList files
+0x140680976  Files in Frost's Workspace (what writefile writes) or AutoExecute folder.
+0x1406809BF  e.g. Workspace/settings.json or AutoExecute/esp.lua.read_fileRead files
+0x140680A06  Read a text file from Workspace or AutoExecute.
+0x140680A35  e.g. AutoExecute/esp.lua.
+0x140680A4E  The text to write.
+0x140680A60  append
+0x140680A66  Add to the end instead of replacing. Default false.
+0x140680AC0  write_fileWrite files
+0x140680AD5  Write (or append to) a text file in Workspace or AutoExecute. A .lua file in AutoExecute runs every time Frost attaches. Program files (.exe, .bat, ...) are refused.
+0x140680B7A  The text to replace.
+0x140680B8E  What to put there.
+0x140680BA0  Replace it everywhere. Default false.
+0x140680BF8  Edit files
+0x140680C02  Replace a piece of text in a file in Workspace or AutoExecute. It has to match exactly and be there once, unless all is set.
+0x140680C7E  The file.
+0x140680C87  Its new path, e.g. Workspace/old/esp.lua.
+0x140680CD0  Rename filesRename or move a file within Workspace and AutoExecute. It never replaces another file.e.g. Workspace/old.json.Delete files
+0x140680D57  Delete one file from Workspace or AutoExecute, for good.
+0x140680D8F  list_scriptsList saved scripts
+0x140680DAD  The scripts saved in Frost's editor: Scripts, AutoExecute and the Hub's Saved scripts, by name.
+0x140680E0C  The script's name, e.g. Hello.lua.
+0x140680E40  read_scriptRead saved scripts
+0x140680E5D  The source of a script saved in Frost's editor, by the name list_scripts gives.
+0x140680EAC  A GuiObject path, e.g. Players.LocalPlayer.PlayerGui.Shop.Buy.
+0x140680EEA  Window x, when no path is given.Window y, when no path is given.
+0x140680F2A  button
+0x140680F30  left or right. Default left.
+0x140680F4C  clickClickClick a GUI button (by path, at its centre) or a point in the Roblox window (x, y in pixels from the window's top left).
+0x140680FCE  The text.
+0x140680FD7  A TextBox path.
+0x140680FE6  submitPress Enter afterwards. Default true for a TextBox.type_textType text
+0x140681031  Put text in a TextBox (by path, then submit it as if Enter was pressed), or type it as key presses into whatever has focus.
+0x1406810AC  A letter, digit, F1-F12 or Space, Enter, Escape, Tab, Backspace, Shift, Ctrl, Alt, Up, Down, Left, Right.
+0x140681115  hold_ms
+0x14068111C  How long to hold it, 0 to 10000. Default 50.
+0x140681158  press_keyPress keys
+0x14068116B  Press a key, optionally holding it (e.g. W for 2000 ms to walk forward).
+0x1406811B3  max_width
+0x1406811BC  Scale down to this width, 320 to 1920. Default 1280.Screenshotscreenshot
+0x140681204  A picture of the Roblox window, to see the game and its GUI.
+0x140681240  get_game_infoGame info
+0x140681256  The game the client is in: place and universe ids, name, job id, server type, players (with the local one), time in game, and the executor's name and version.
+0x1406812F4  frost_statusFrost status
+0x14068130C  Frost's state: clients and attachment, the Roblox version Frost supports vs the one running, the executor's identity, and recent freezes, memory warnings and errors from Frost's log.
+0x1406813C2  The place. Default the game the client is in.Game knowledgeget_game_notesRead game notes
+0x14068141A  Notes saved about a game in earlier sessions (remotes, paths, what worked). Read them first when starting on a game.
+0x14068148E  The finding, in a line or two.
+0x1406814C0  save_game_noteSave game notesRemember a finding about the current game for later sessions: a remote and its arguments, a useful path, a function that worked.
+0x14068155D  Rayfield, Fluent, Linoria or Kavo.
+0x14068157F  UI librariesui_library
+0x140681595  Known Roblox UI libraries with their loader and a working example (window, tab, button, toggle, slider), so scripts get a real menu. Without a name, lists them; with one, checks its loader URL is up.
+0x14068165C  mcp-notes
+0x14068166B  action must be start, read, summary, stop, clear, block, unblock or replay
+0x1406816B5  local by, order = {}, {}\nfor i, e in spy.raw do\n\tlocal key = __path(e.remote) .. ':' .. e.method\n\tlocal s = by[key]\n\tif not s then s = { remote = key, calls = 0, args = {}, last_index = 0 } by[key] = s order[#order + 1] = s end\n\ts.calls += 1\n\tif i > s.last_index then s.last_index = i end\n\tfor n = 1, e.args.n do\n\t\tlocal t = typeof(e.args[n])\n\t\ts.args[n] = s.args[n] or {}\n\t\ts.args[n][t] = (s.args[n][t] or 0) + 1\n\tend\nend\nfor _, s in order do\n\tlocal shape = {}\n\tfor n, types in s.args do local list = {} for t, c in types do list[#list + 1] = t .. (c < s.calls and ' (' .. c .. 'x)' or '') end table
+0x140681A08  local spy = getgenv().__fsp_7f3a\nif not spy then error('the spy isn\'t running: call remote_spy with action start', 0) end\n
+0x140681A9A  local since, rf, limit = 
+0x140681ABF  \nlocal out = {}\nfor _, e in spy.log do if e.index > since and (not rf or string.find(string.lower(e.remote), string.lower(rf), 1, true)) then out[#out + 1] = e end end\nwhile #out > limit do table.remove(out, 1) end\nlocal blocked = {} for r in spy.blocked do blocked[#blocked + 1] = __path(r) end\nreturn { recording = spy.on, incoming = spy.incoming or false, total = spy.count, blocked = blocked, calls = out }
+0x140681C5C  local e = spy.raw[
+0x140681C72  ]\nif not e then error('no recorded call with that index (only the last 300 can be replayed)', 0) end\nif e.method == 'FireServer' then e.remote:FireServer(table.unpack(e.args, 1, e.args.n)) return 'Sent ' .. __path(e.remote) .. ':FireServer again.' end\nif e.method == 'InvokeServer' then local r = table.pack(e.remote:InvokeServer(table.unpack(e.args, 1, e.args.n))) local out = {} for i = 1, r.n do out[i] = __ser(r[i], 0, {}, 3) end return { replayed = __path(e.remote) .. ':InvokeServer', returned = out } end\nfiresignal(e.remote.OnClientEvent, table.unpack(e.args, 1, e.args.n))\nreturn 'Fired ' ..
+0x140681EFF  UnblockedBlocked: the game\'s calls to it no longer reach the server (your own scripts\' still do).
+0x140681F62  local G = getgenv()\nlocal spy = G.__fsp_7f3a\nif not spy then\n  spy = { log = {}, raw = {}, blocked = {}, on = false, count = 0 } G.__fsp_7f3a = spy\n  local classes = { RemoteEvent = true, RemoteFunction = true, UnreliableRemoteEvent = true }\n  spy.add = function(remote, m, packed, blocked)\n    spy.count += 1\n    local a = {} for i = 1, packed.n do a[i] = packed[i] == nil and '<nil>' or __ser(packed[i], 0, {}, 3) end\n    table.insert(spy.log, { index = spy.count, time = os.clock(), method = m, remote = __path(remote), args = a, blocked = blocked or nil })\n    spy.raw[spy.count] = { remote = rem
+0x140682462  local r = __find(
+0x140682477  )\nif not (r:IsA('RemoteEvent') or r:IsA('RemoteFunction') or r:IsA('UnreliableRemoteEvent')) then error(__path(r) .. ' is a ' .. r.ClassName .. ', not a remote', 0) end\nspy.blocked[r] = 
+0x140682532  \t\nreturn '
+0x14068253E   ' .. __path(r) .. '
+0x140682556  local spy = getgenv().__fsp_7f3a if spy then table.clear(spy.blocked) end\nreturn 'Unblocked every remote.'
+0x1406825E0  ull path
+0x1406825E8  local spy = getgenv().__fsp_7f3a if spy then table.clear(spy.log) table.clear(spy.raw) end\nreturn 'Cleared.'
+0x140682654  local spy = getgenv().__fsp_7f3a if spy then spy.on = false end\nreturn 'Stopped recording.'
+0x1406826AF  if not spy.incoming then spy.incoming = true\n  local function watch(r) if r:IsA('RemoteEvent') or r:IsA('UnreliableRemoteEvent') then\n    r.OnClientEvent:Connect(function(...) if spy.on and spy.incoming then spy.add(r, 'OnClientEvent', table.pack(...)) end end) end end\n  for _, d in game:GetDescendants() do pcall(watch, d) end\n  game.DescendantAdded:Connect(function(d) pcall(watch, d) end)\nend\n and OnClientEvent
+0x140682850  spy.on = true\nspy.own = 
+0x14068286C  ;return 'Recording the game\'s FireServer/InvokeServer calls
+0x1406828A9  #. Use remote_spy read to see them.'
+0x1406828E8  info: warn: error: 
+0x140682970  CFG\n
+0x140682988  antiAfk
+0x14068298F  purchasePrompts
+0x14068299E  rakNet
+0x1406829A4  inGameUi
+0x1406829AD  antiAfk=
+0x1406829B8  \npurchasePrompts=
+0x1406829CA  \nrakNet=
+0x1406829D4  \n\ninGameUi=
+0x1406829E3  frost-ed
+0x1406829EB  AutoExecute
+0x1406829F7  AutoExecute/
+0x140682A05  Scripts/
+0x140682A10  frost-acc
+0x140682A39  Saved for place 
+0x140682A4D  note is empty
+0x140682A5B  Notes for place 
+0x140682A72  Nothing saved about place 
+0x140682A8D  2 yet. save_game_note keeps findings for next time.
+0x140682AC1  \tkeypress(
+0x140682ACD  )\ntask.wait(
+0x140682ADA  \r)\nkeyrelease(
+0x140682AEC  )\nreturn 'Pressed 
+0x140682B05  local tb = __find(
+0x140682B1B  )\nif not tb:IsA('TextBox') then error(__path(tb) .. ' is a ' .. tb.ClassName .. ', not a TextBox', 0) end\ntb:CaptureFocus()\ntask.wait()\ntb.Text = 
+0x140682BAF  \ntask.wait()\ntb:ReleaseFocus(
+0x140682BCD  $)\nreturn 'Typed into ' .. __path(tb)
+0x140682BF3  local function tap(vk, shift) if shift then keypress(0x10) end keypress(vk) task.wait(0.02) keyrelease(vk) if shift then keyrelease(0x10) end task.wait(0.02) end\n
+0x140682C97  return 'Typed 
+0x140682CA7   characters'
+0x140682CB5  Can't type '
+0x140682CC2  0' as a key press; give the TextBox path instead.
+0x140682D02  right
+0x140682D08  local g = __find(
+0x140682D1D  )\nif not g:IsA('GuiObject') then error(__path(g) .. ' is a ' .. g.ClassName .. ', not a GUI object', 0) end\nif not g.Visible then error(__path(g) .. ' isn\'t visible', 0) end\nlocal sg = g:FindFirstAncestorWhichIsA('ScreenGui')\nlocal inset = (sg and sg.IgnoreGuiInset) and Vector2.zero or game:GetService('GuiService'):GetGuiInset()\nlocal x, y = g.AbsolutePosition.X + g.AbsoluteSize.X / 2 + inset.X, g.AbsolutePosition.Y + g.AbsoluteSize.Y / 2 + inset.Y\n
+0x140682EE4  \rlocal x, y = 
+0x140682EFA  mouse1click()mouse2click()
+0x140682F15  #mousemoveabs(x, y)\ntask.wait(0.05)\n
+0x140682F3A  A\nreturn ('Clicked at ' .. math.floor(x) .. ', ' .. math.floor(y))
+0x140682F7D  Give a path, or x and y.
+0x140682F95  No scripts are saved in Frost.
+0x140682FD1  Wrote 
+0x140682FD8  \n bytes to 
+0x140682FE7  Workspace
+0x140682FF0  \nNo folder 
+0x140682FFD  The folder is empty.
+0x140683017   bytes)
+0x140683020  frost-mcp
+0x14068302D  local Players = game:GetService('Players')\nlocal lp = Players.LocalPlayer\nlocal name = '?' pcall(function() name = game:GetService('MarketplaceService'):GetProductInfo(game.PlaceId).Name end)\nlocal players = {} for _, p in Players:GetPlayers() do players[#players + 1] = p.DisplayName ~= p.Name and (p.Name .. ' (' .. p.DisplayName .. ')') or p.Name end\nlocal server = 'public'\nif game.PrivateServerId ~= '' then server = game.PrivateServerOwnerId ~= 0 and 'private server' or 'reserved server' end\nlocal exec, version = identifyexecutor()\nreturn { place_id = game.PlaceId, universe_id = game.GameId,
+0x14068343B  local keys, limit = {
+0x140683459  \nlocal out = {}\nfor _, t in getgc(true) do\n  if type(t) == 'table' then\n    local all = true\n    for _, k in keys do if rawget(t, k) == nil then all = false break end end\n    if all then out[#out + 1] = __ser(t, 0, {}, 2) if #out >= limit then break end end\n  end\nend\nreturn out
+0x1406835A0  text is needed to search functions
+0x1406835C3  local q, limit = string.lower(
+0x1406835EA  \nlocal out = {}\nlocal own = debug.info(1, 's')\nfor _, f in getgc(false) do\n  if type(f) == 'function' and islclosure(f) and debug.info(f, 's') ~= own then\n    local ok, nm, src, line = pcall(debug.info, f, 'nsl')\n    local hit = ok and nm and string.find(string.lower(nm), q, 1, true)\n    if not hit then local cok, ks = pcall(debug.getconstants, f) if cok then for _, k in ks do if type(k) == 'string' and string.find(string.lower(k), q, 1, true) then hit = true break end end end end\n    if hit then out[#out + 1] = { name = ok and nm or '?', source = ok and src or '?', line = ok and line or 0, up
+0x1406838C4   local inst, only, kids = __find(
+0x1406838F2  \nlocal children\nif kids then children = {} for i, c in inst:GetChildren() do if i > 200 then break end children[i] = { path = __path(c), class = c.ClassName } end end\nif only then\n  local out = {}\n  for _, n in only do\n    if string.sub(n, 1, 1) == '@' then out[n] = __ser(inst:GetAttribute(string.sub(n, 2)), 0, {}, 3)\n    else\n      local ok, v = pcall(function() return inst[n] end)\n      if not ok and gethiddenproperty then ok, v = pcall(gethiddenproperty, inst, n) end\n      out[n] = if ok then (if v == nil then '<nil>' else __ser(v, 0, {}, 3)) else '<no such property>'\n    end\n  end\n  return
+0x140683F6A  "local root, depth, limit = __find(
+0x140683F9A  \nlocal count = 0\nlocal function walk(inst, d)\n  local out = {}\n  for _, c in inst:GetChildren() do\n    count += 1 if count > limit then break end\n    local e = { name = c.Name, class = c.ClassName }\n    local n = #c:GetChildren()\n    if n > 0 then if d < depth then e.children = walk(c, d + 1) else e.child_count = n end end\n    out[#out + 1] = e\n  end\n  return out\nend\nreturn { path = __path(root), class = root.ClassName, children = walk(root, 1), truncated = count > limit }
+0x140684179  local s = __find(
+0x14068418E  )\nlocal ok, env = pcall(getsenv, s)\nif not ok or type(env) ~= 'table' then error('no environment: ' .. tostring(env) .. ' (the script must be running)', 0) end\nlocal out = {}\nfor k, v in env do out[tostring(k)] = { type = typeof(v), value = __ser(v, 0, {}, 1) } end\nreturn out
+0x1406842A3  query is empty
+0x1406842B1  %local ok, e = pcall(string.find, '', 
+0x1406842D8  I) if not ok then error('bad pattern: ' .. tostring(e), 0) end return true
+0x140684324  local pattern = 
+0x140684335  "\nlocal q, pf, limit = pattern and 
+0x14068435A   or string.lower(
+0x14068437A  \nlocal seen, list = {}, {}\nfor _, s in getscripts() do if not seen[s] then seen[s] = true list[#list + 1] = s end end\nif getloadedmodules then for _, s in getloadedmodules() do if not seen[s] then seen[s] = true list[#list + 1] = s end end end\nlocal hits, scanned, failed, started = {}, 0, 0, os.clock()\nfor _, s in list do\n  local p = __path(s)\n  if pf and not string.find(string.lower(p), string.lower(pf), 1, true) then continue end\n  if os.clock() - started > 40 then break end\n  local src = __dsrc(s)\n  if not src then failed += 1 end\n  if src then scanned += 1 local n = 0\n    for line in strin
+0x1406847A4  local s = __find(
+0x1406847B9  )\nif not s:IsA('LuaSourceContainer') then error(__path(s) .. ' is a ' .. s.ClassName .. ', not a script', 0) end\nlocal src, why = __dsrc(s)\nif not src then error('decompile failed: ' .. tostring(why), 0) end\nreturn src
+0x140684897  (lines 
+0x1406848AD  The script has 
+0x1406848BD   lines.
+0x1406848CA  < lines; decompile_script with start_line/end_line reads one)
+0x140684909  local q, limit = 
+0x140684922  \nlocal seen, out = {}, {}\nlocal function add(s) if typeof(s) ~= 'Instance' or seen[s] then return end seen[s] = true\n  local p = __path(s) if q and not string.find(string.lower(p), string.lower(q), 1, true) then return end\n  if #out < limit then out[#out + 1] = { path = p, class = s.ClassName } end end\nfor _, s in getscripts() do add(s) end\nif getloadedmodules then for _, s in getloadedmodules() do add(s) end end\ntable.sort(out, function(a, b) return a.path < b.path end)\nreturn out
+0x140684B09  No accounts are saved in Frost (Accounts page).
+0x140684B39  No Roblox client has pid 
+0x140684B54  . list_clients gives the pids.
+0x140684B90  Automatic: tools act on the first attached client.
+0x140684BC2  , which isn't attached yet: call attach.
+0x140684BEB  Tools now act on pid 
+0x140684C38  \n(automatic: the first attached client; set_active_client picks another)
+0x140684C81  Roblox clients:\n
+0x140684CA9  \n(next_since: 
+0x140684CBC  local f, e = loadstring(
+0x140684CD8  , '=mcp')\nif not f then error('compile error: ' .. tostring(e), 0) end\nlocal r = table.pack(f())\nlocal out = {}\nfor i = 1, r.n do out[i] = r[i] == nil and '<nil>' or r[i] end\nreturn { count = r.n, values = out }
+0x140684DCC  t_output.
+0x140684DD6  Still running after 
+0x140684DEB  : ms (it keeps running; later output shows in get_output).\n
+0x140684E27  Error:\n
+0x140684E33  count
+0x140684E38  Ran in 
+0x140684E42   ms. Returned nothing.\n
+0x140684E5A  values
+0x140684E60  Ran in 
+0x140684E6A   ms. Returned: 
+0x140684E7D  \tPrinted:\n
+0x140684EB9  No saved script is called 
+0x140684ED5  . list_scripts gives the names.
+0x140684F1B  not attachedattached
+0x140684F2F    <- tools act on this one
+0x140684F64  displayName
+0x140684F71  \n, user id 
+0x140684F7F  Roblox didn't answer within 
+0x140684FC0  ui-store.json
+0x140684FCD  FrostInj.exe
+0x140684FF9  Frost.exe.
+0x140685023  injection.
+0x14068502E  Frost couldn't attach. 
+0x140685057  s can run now.
+0x140685065  --pid
+0x140685095  e first.Already attached.
+0x1406850B6  injector exited with code 
+0x1406850F1  Unknown method 
+0x140685102  arguments
+0x14068510C  / is turned off in Frost (Settings, MCP server).
+0x140685158  protocolVersion
+0x140685180  2024-11-05
+0x1406851A8  Frost is a Roblox executor; these tools act on the Roblox client it's attached to. Start with list_clients (launch_roblox to open a game, as a saved account if asked; attach if needed), then get_game_notes to see what earlier sessions learned about this game. Explore with get_children / find_instances / get_instance, read the game's code with list_game_scripts / search_scripts / decompile_script, and watch what it sends with remote_spy (list_remotes and get_connections show what there is). Run code with execute_script: return values come back as JSON, prints and errors (with traceback) too; sc
+0x1406855DA   in as
+0x140685600  both.
+0x140685620  #roblox://experiences/start?placeId=
+0x140685648  Open the Frost app to launch as an account: the account's cookie stays inside it.
+0x14068569A  Asked Roblox to start as 
+0x1406856B4  I, but no new client appeared within 30 s. Check list_clients in a moment.
+0x140685700  , joining place 
+0x140685713  Roblox started (pid 
+0x140685729  ) as 
+0x140685730  !. Call attach once it has loaded.
+0x140685753  No saved account is called 
+0x140685770  . list_accounts gives them.
+0x14068578D  not attached.attached.
+0x1406857A4  Roblox clients (pid): 
+0x1406857BB  ; Frost is 
+0x1406857DB  ning.\nroblox-version.txt
+0x1406857F4  Frost is made for Roblox 
+0x140685812  local n, v = identifyexecutor() return { executor = n, version = v, place = game.PlaceId, job = game.JobId, identity = getthreadidentity() }
+0x1406858CE  rozen).\n\nExecutor: 
+0x1406858E6  Couldn't ask the client: 
+0x140685903  system commit left (\d+) MB
+0x14068593F  Recent problems (newest last):\n
+0x140685960  No recent freezes, memory warnings or errors in Frost's log.
+0x14068599D  Running Roblox (pid 
+0x1406859BF  Frost isn't attached to Roblox. Call attach first, or press Inject in Frost.
+0x140685A0D  .json
+0x140685A13  \nif not isfolder('frost-mcp') then makefolder('frost-mcp') end\nlocal __ok, __res = xpcall(__body, function(e)\n\tlocal lines = {}\n\tfor line in string.gmatch(debug.traceback(), '[^\n]+') do\n\t\tif not string.find(line, '[string ""]', 1, true) then lines[#lines + 1] = line end\n\tend\n\treturn tostring(e) .. '\n' .. table.concat(lines, '\n')\nend)\nlocal __enc, __json = pcall(function() return __HS:JSONEncode({ ok = __ok, value = __ok and __ser(__res, 0, {}, __DEPTH__) or tostring(__res) }) end)\nif not __enc then __json = __HS:JSONEncode({ ok = false, value = 'the result could not be encoded: ' .. tostrin
+0x140685CBD  \nlocal __body = function()\n
+0x140685CDB  \nend\n
+0x140685CE2  Logs.logCouldn't tell which game the client is in; pass place_id.
+0x140685D41  That path leaves the 
+0x140685D57   folder.
+0x140685D61  \rInvalid path 
+0x140685D86  No file or saved script 
+0x140685DA0   (list_files / list_scripts).
+0x140685DD8  mcp remove --scope user frost
+0x140685E10  stdio
+0x140685E61  mcp add --scope user frost -- "
+0x140685E81  " --mcp
+0x140685E8A  Frost couldn't do it.
+0x140685ECC  !Frost doesn't know how to set up 
+0x140685EF1  Unknown key 
+0x140685EFE  b. Use a letter, digit, F1-F12, Space, Enter, Escape, Tab, Backspace, Shift, Ctrl, Alt or an arrow.
+0x140685F81  \\.\pipe\frost-app-
+0x140685FB0  .roblox.combrowser
+0x140685FC5  browser
+0x140685FCC  src-tauri\src\web.rs
+0x140686000  \nRoblox 
+0x14068600D  RobloxOnly roblox.com pages open signed inCouldn't open the browser: 
+0x140686055  logout.ROBLOSECURITY
+0x14068606A  Frost-
+0x140686079  signin
+0x140686081  signin
+0x140686087  https://www.roblox.com/login
+0x1406860A3  https://www.roblox.com/
+0x1406860D8  Sign in to RobloxCreate a Roblox account
+0x140686100  https://www.roblox.com
+0x140686130  "Couldn't open the sign-in window: 
+0x140686155  src-tauri\src\win.rs
+0x140686188  -Local\{570e7899-8d43-4021-8bf7-315e5295a617}-
+0x1406861B8  LOCALAPPDATA
+0x1406861C8  _Player_
+0x1406861D0  crashhandler
+0x1406861DC  src-tauri\src\host.rs
+0x140686228  Client:Disconnect
+0x140686239  universeid:(\d+)
+0x140686268  ! Joining game '([0-9a-fA-F-]+)' place (\d+)
+0x1406862B0  userid:(\d+)
+0x1406862D8  tmplog
+0x140686338  [Scheduler] initialized - ready to execute
+0x140686362  Line $1: 
+0x14068637B   not be run.
+0x1406863B7   again.
+0x1406863DE  ext one.
+0x1406863F6  to run scripts.
+0x140686405  ^\[string "[^"]*"\]:(\d+): 
+0x140686438  _(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z_Player_
+0x140686488  decompiler.exe
+0x1406864E0  The injector took too long.
+0x140686518  multiInstance
+0x140686525  hotkey
+0x14068652B  discordRpc
+0x1406865A0  autoAttach
+0x1406865E0  Roblox detected. Attaching...
+0x1406865FE  Not attaching: 
+0x140686610  Could not attach: 
+0x140686624  indentquotes
+0x140686630  Automatic
+0x140686639  autodoublesingleindentStyle
+0x140686654  Spaces
+0x14068665A  endNewline
+0x140686664  indent=
+0x14068666E  ;tabs=
+0x140686675  ;quotes=
+0x14068667F  \t;newline=
+0x14068668B  ;final_newline=
+0x14068669B  \n;comments=
+0x1406866A8  rebuildHelpers
+0x1406866B6  NO_SYNTH_HELPERS
+0x1406866C6  ifExpressions
+0x1406866D3  COMPACT_STYLE
+0x1406866E0  stdConstants
+0x1406866EC  ASSUME_STANDARD_LIBRARIES
+0x140686705  separateLocals
+0x140686713  DONT_REUSE_VARdcStyle=
+0x14068672B  \t\ndcFlags=
+0x140686739  perGameAx
+0x140686743  Auto-executed 
+0x140686754  Could not auto-execute 
+0x1406867D8   Could not start decompiler.exe: 
+0x140686819  theme=
+0x140686824  antiAfk=
+0x14068682F  \npurchasePrompts=
+0x140686841  \nrakNet=
+0x14068684B  \n\ninGameUi=
+0x140686878  executor_logs
+0x140686885  Frost/3
+0x14068688C  http client
+0x1406868F8  roblox_instances_changedexecutor_attachedrunOnInjectin_game
+0x140686963  tall Frost.
+0x14068696E  Frost-Module.dll
+0x14068697E  Frost-Module.dll is missing next to Frost.exe. Reinstall Frost.
+0x140686A09  lox game first.\tAttached 
+0x140686A29  " clients. The rest didn't come up.
+0x140686A4D  !Frost couldn't attach to Roblox. 
+0x140686AA8  user_id
+0x140686AB3  "https://users.roblox.com/v1/users/
+0x140686AD8  username
+0x140686AE4  .https://games.roblox.com/v1/games?universeIds=
+0x140686B19  9https://thumbnails.roblox.com/v1/games/icons?universeIds=
+0x140686B54  B&returnPolicy=PlaceHolder&size=512x512&format=Png&isCircular=false
+0x140686BD0  imageUrl
+0x140686BD8  Not attached - press Inject first
+0x140686CC0  redirectOutput
+0x140686D18  Script is larger than 8 MB
+0x140686D32  location.txtFROST_APP_DIRui
+0x140686D68  zz--data--api
+0x140686F00  /legacy/js/editor/unc-docs.js

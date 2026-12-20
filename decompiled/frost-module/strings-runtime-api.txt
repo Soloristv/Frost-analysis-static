@@ -1,0 +1,52 @@
+# Frost-Module.dll (unpacked memory dump) - string block next to the UI strings:
+# named-pipe APIs, loader/CRT names, hashes and module bookkeeping keys.
+0x7FFB7B25F908  dcStyle
+0x7FFB7B25F910  theme
+0x7FFB7B25F928  dcFlags
+0x7FFB7B25F968  CreateToolhelp32Snapshot
+0x7FFB7B25F988  Process32NextW
+0x7FFB7B25F998  Process32FirstW
+0x7FFB7B25F9C8  GetExtendedTcpTable
+0x7FFB7B25FA00  9CCB19954687582909A0198A5730188D900B9A9D47CFF51CE00D24AA9956C407
+0x7FFB7B25FA48  VirtualQueryEx
+0x7FFB7B25FA58  OpenProcess
+0x7FFB7B25FA68  BCryptOpenAlgorithmProvider
+0x7FFB7B25FA88  ReadProcessMemory
+0x7FFB7B25FAA0  BCryptSetProperty
+0x7FFB7B25FAD0  BCryptEncrypt
+0x7FFB7B25FAE0  BCryptGenerateSymmetricKey
+0x7FFB7B25FB00  BCryptCloseAlgorithmProvider
+0x7FFB7B25FB20  BCryptDestroyKey
+0x7FFB7B25FB80  ConnectNamedPipe
+0x7FFB7B25FB98  CreateNamedPipeA
+0x7FFB7B25FBC8  GetNamedPipeClientProcessId
+0x7FFB7B25FBF0  1DFA5F1F06D459BADF777A4FE2AF6E0F
+0x7FFB7B25FC40  _fmm_q:1: 
+0x7FFB7B25FC50  _fmm_q:1: 
+0x7FFB7B25FC88  passthrough NOREF
+0x7FFB7B25FC9C  NOREF
+0x7FFB7B25FCA8  missing
+0x7FFB7B25FCB0  _fmm_q.caps
+0x7FFB7B25FCF0  turn call
+0x7FFB7B25FD00  =_fmm_q
+0x7FFB7B25FD08  OpenScreenshotsFolder
+0x7FFB7B25FD20  SaveScriptProfilingData
+0x7FFB7B25FD38  GetRobuxBalance
+0x7FFB7B25FD48  OpenVideosFolder
+0x7FFB7B25FD60  AddCoreScriptLocal
+0x7FFB7B25FD78  PerformBulkPurchase
+0x7FFB7B25FD90  PerformSubscriptionPurchase
+0x7FFB7B25FDB0  PerformPurchase
+0x7FFB7B25FDC0  PerformPurchaseV2
+0x7FFB7B25FDD8  PromptPurchase
+0x7FFB7B25FDE8  PromptProductPurchase
+0x7FFB7B25FE00  PerformSubscriptionPurchaseV2
+0x7FFB7B25FE20  PerformCancelSubscription
+0x7FFB7B25FE40  PromptBulkPurchase
+0x7FFB7B25FE58  PromptRobloxPurchase
+0x7FFB7B25FE70  PromptGamePassPurchase
+0x7FFB7B25FE88  PromptBundlePurchase
+0x7FFB7B25FEA0  PromptSubscriptionPurchase
+0x7FFB7B25FEC0  PromptCancelSubscription
+0x7FFB7B25FEE0  PromptThirdPartyPurchase
+0x7FFB7B25FF00  PromptPremiumPurchase

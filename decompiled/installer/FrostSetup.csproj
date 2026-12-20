@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FrostSetup</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="FrostSetup.ui.index.html" />
+    <None Remove="FrostSetup.ui.app.css" />
+    <None Remove="FrostSetup.ui.logo.js" />
+    <None Remove="FrostSetup.ui.app.js" />
+    <None Remove="FrostSetup.ui.art.webp" />
+    <EmbeddedResource Include="FrostSetup.ui.index.html" LogicalName="FrostSetup.ui.index.html" />
+    <EmbeddedResource Include="FrostSetup.ui.app.css" LogicalName="FrostSetup.ui.app.css" />
+    <EmbeddedResource Include="FrostSetup.ui.logo.js" LogicalName="FrostSetup.ui.logo.js" />
+    <EmbeddedResource Include="FrostSetup.ui.app.js" LogicalName="FrostSetup.ui.app.js" />
+    <EmbeddedResource Include="FrostSetup.ui.art.webp" LogicalName="FrostSetup.ui.art.webp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Web.WebView2.WinForms">
+      <HintPath>..\bundle\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core">
+      <HintPath>..\bundle\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

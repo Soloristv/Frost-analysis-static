@@ -1,0 +1,272 @@
+
+===== sub_140014580  0x140014580 - 0x1400149B5  size=1077 =====
+0000000140014580  mov     [rsp-8+arg_10], rbx
+0000000140014585  mov     [rsp-8+arg_18], rsi
+000000014001458A  push    rbp
+000000014001458B  push    rdi
+000000014001458C  push    r12
+000000014001458E  push    r14
+0000000140014590  push    r15
+0000000140014592  lea     rbp, [rsp-37h]
+0000000140014597  sub     rsp, 0C0h
+000000014001459E  mov     rax, cs:__security_cookie
+00000001400145A5  xor     rax, rsp
+00000001400145A8  mov     [rbp+57h+var_28], rax
+00000001400145AC  mov     rbx, rdx
+00000001400145AF  mov     rdi, rcx
+00000001400145B2  test    rcx, rcx
+00000001400145B5  jz      loc_14001464B
+00000001400145BB  test    rdx, rdx
+00000001400145BE  jz      loc_14001464B
+00000001400145C4  xorps   xmm0, xmm0
+00000001400145C7  movups  xmmword ptr [rbp+57h+Str2], xmm0
+00000001400145CB  xor     r12d, r12d
+00000001400145CE  mov     [rbp+57h+var_90], r12
+00000001400145D2  mov     [rbp+57h+var_88], r12
+00000001400145D6  mov     r8d, 7
+00000001400145DC  lea     rdx, aFrostwl; "FROSTWL"
+00000001400145E3  lea     rcx, [rbp+57h+Str2]
+00000001400145E7  call    sub_14000FBB0
+00000001400145EC  nop
+00000001400145ED  mov     r8, rdi; hProcess
+00000001400145F0  lea     rdx, [rbp+57h+Str2]; Str2
+00000001400145F4  mov     rcx, rbx; lpBaseAddress
+00000001400145F7  call    sub_140013EC0
+00000001400145FC  mov     rbx, rax
+00000001400145FF  mov     rdx, [rbp+57h+var_88]
+0000000140014603  cmp     rdx, 0Fh
+0000000140014607  jbe     short loc_14001463A
+0000000140014609  inc     rdx
+000000014001460C  mov     rcx, qword ptr [rbp+57h+Str2]
+0000000140014610  cmp     rdx, 1000h
+0000000140014617  jb      short loc_140014635
+0000000140014619  mov     r8, [rcx-8]
+000000014001461D  sub     rcx, r8
+0000000140014620  sub     rcx, 8
+0000000140014624  cmp     rcx, 1Fh
+0000000140014628  ja      loc_14001499D
+000000014001462E  add     rdx, 27h ; '''
+0000000140014632  mov     rcx, r8; Block
+0000000140014635  call    j_j_free
+000000014001463A  test    rbx, rbx
+000000014001463D  jnz     short loc_140014675
+000000014001463F  lea     rcx, aPairingFrostwl; "[!] pairing: FROSTWL export not found i"...
+0000000140014646  call    sub_140010020
+000000014001464B  xor     al, al
+000000014001464D  mov     rcx, [rbp+57h+var_28]
+0000000140014651  xor     rcx, rsp; StackCookie
+0000000140014654  call    __security_check_cookie
+0000000140014659  lea     r11, [rsp+0E0h+var_20]
+0000000140014661  mov     rbx, [r11+40h]
+0000000140014665  mov     rsi, [r11+48h]
+0000000140014669  mov     rsp, r11
+000000014001466C  pop     r15
+000000014001466E  pop     r14
+0000000140014670  pop     r12
+0000000140014672  pop     rdi
+0000000140014673  pop     rbp
+0000000140014674  retn
+0000000140014675  mov     [rsp+0E0h+flProtect], 4; flProtect
+000000014001467D  xor     edx, edx; lpAddress
+000000014001467F  mov     r9d, 3000h; flAllocationType
+0000000140014685  mov     r8d, 1000h; dwSize
+000000014001468B  mov     rcx, rdi; hProcess
+000000014001468E  call    cs:VirtualAllocEx; KERNEL32
+0000000140014694  mov     r14, rax
+0000000140014697  test    rax, rax
+000000014001469A  jnz     short loc_1400146B2
+000000014001469C  call    cs:GetLastError; KERNEL32
+00000001400146A2  mov     edx, eax
+00000001400146A4  lea     rcx, aPairingVirtual; "[!] pairing: VirtualAllocEx(output) fai"...
+00000001400146AB  call    sub_140010020
+00000001400146B0  jmp     short loc_14001464B
+00000001400146B2  xorps   xmm0, xmm0
+00000001400146B5  xor     eax, eax
+00000001400146B7  movups  xmmword ptr [rbp+57h+lpBuffer], xmm0
+00000001400146BB  mov     [rbp+57h+var_50], rax
+00000001400146BF  mov     r8, rbx
+00000001400146C2  mov     rdx, r14
+00000001400146C5  lea     rcx, [rbp+57h+lpBuffer]
+00000001400146C9  call    sub_1400143D0
+00000001400146CE  mov     [rsp+0E0h+flProtect], 4; flProtect
+00000001400146D6  xor     edx, edx; lpAddress
+00000001400146D8  mov     r9d, 3000h; flAllocationType
+00000001400146DE  mov     r8d, 1000h; dwSize
+00000001400146E4  mov     rcx, rdi; hProcess
+00000001400146E7  call    cs:VirtualAllocEx; KERNEL32
+00000001400146ED  mov     r15, rax
+00000001400146F0  mov     rcx, rdi; hProcess
+00000001400146F3  test    rax, rax
+00000001400146F6  jz      loc_14001494C
+00000001400146FC  mov     [rbp+57h+NumberOfBytesWritten], r12
+0000000140014700  mov     r8, [rbp+57h+lpBuffer]; lpBuffer
+0000000140014704  mov     r9, [rbp+57h+lpBuffer+8]
+0000000140014708  sub     r9, r8; nSize
+000000014001470B  lea     rax, [rbp+57h+NumberOfBytesWritten]
+000000014001470F  mov     qword ptr [rsp+0E0h+flProtect], rax; lpNumberOfBytesWritten
+0000000140014714  mov     rdx, r15; lpBaseAddress
+0000000140014717  call    cs:WriteProcessMemory; KERNEL32
+000000014001471D  test    eax, eax
+000000014001471F  jz      loc_140014934
+0000000140014725  mov     rax, [rbp+57h+lpBuffer+8]
+0000000140014729  sub     rax, [rbp+57h+lpBuffer]
+000000014001472D  cmp     [rbp+57h+NumberOfBytesWritten], rax
+0000000140014731  jnz     loc_140014934
+0000000140014737  mov     [rbp+57h+flOldProtect], r12d
+000000014001473B  lea     rax, [rbp+57h+flOldProtect]
+000000014001473F  mov     qword ptr [rsp+0E0h+flProtect], rax; lpflOldProtect
+0000000140014744  mov     r9d, 20h ; ' '; flNewProtect
+000000014001474A  mov     r8d, 1000h; dwSize
+0000000140014750  mov     rdx, r15; lpAddress
+0000000140014753  mov     rcx, rdi; hProcess
+0000000140014756  call    cs:VirtualProtectEx; KERNEL32
+000000014001475C  mov     [rsp+0E0h+lpThreadId], r12; lpThreadId
+0000000140014761  mov     [rsp+0E0h+dwCreationFlags], r12d; dwCreationFlags
+0000000140014766  mov     qword ptr [rsp+0E0h+flProtect], r12; lpParameter
+000000014001476B  mov     r9, r15; lpStartAddress
+000000014001476E  xor     r8d, r8d; dwStackSize
+0000000140014771  xor     edx, edx; lpThreadAttributes
+0000000140014773  mov     rcx, rdi; hProcess
+0000000140014776  call    cs:CreateRemoteThread; KERNEL32
+000000014001477C  mov     rsi, rax
+000000014001477F  test    rax, rax
+0000000140014782  jnz     short loc_1400147C7
+0000000140014784  mov     r9d, 8000h; dwFreeType
+000000014001478A  xor     r8d, r8d; dwSize
+000000014001478D  mov     rdx, r15; lpAddress
+0000000140014790  mov     rcx, rdi; hProcess
+0000000140014793  call    cs:VirtualFreeEx; KERNEL32
+0000000140014799  mov     r9d, 8000h; dwFreeType
+000000014001479F  xor     r8d, r8d; dwSize
+00000001400147A2  mov     rdx, r14; lpAddress
+00000001400147A5  mov     rcx, rdi; hProcess
+00000001400147A8  call    cs:VirtualFreeEx; KERNEL32
+00000001400147AE  call    cs:GetLastError; KERNEL32
+00000001400147B4  mov     edx, eax
+00000001400147B6  lea     rcx, aPairingCreater; "[!] pairing: CreateRemoteThread failed "...
+00000001400147BD  call    sub_140010020
+00000001400147C2  jmp     loc_14001495E
+00000001400147C7  mov     edx, 1388h; dwMilliseconds
+00000001400147CC  mov     rcx, rsi; hHandle
+00000001400147CF  call    cs:WaitForSingleObject; KERNEL32
+00000001400147D5  mov     ebx, eax
+00000001400147D7  mov     [rbp+57h+ExitCode], r12d
+00000001400147DB  lea     rdx, [rbp+57h+ExitCode]; lpExitCode
+00000001400147DF  mov     rcx, rsi; hThread
+00000001400147E2  call    cs:GetExitCodeThread; KERNEL32
+00000001400147E8  mov     rcx, rsi; hObject
+00000001400147EB  call    cs:CloseHandle; KERNEL32
+00000001400147F1  xor     sil, sil
+00000001400147F4  test    ebx, ebx
+00000001400147F6  jnz     loc_1400148EE
+00000001400147FC  cmp     [rbp+57h+ExitCode], 0Eh
+0000000140014800  jnz     loc_1400148EE
+0000000140014806  xor     eax, eax
+0000000140014808  mov     [rbp+57h+Buffer], rax
+000000014001480C  mov     [rbp+57h+var_30], eax
+000000014001480F  mov     [rbp+57h+var_2C], ax
+0000000140014813  mov     [rbp+57h+NumberOfBytesRead], r12
+0000000140014817  lea     rax, [rbp+57h+NumberOfBytesRead]
+000000014001481B  mov     qword ptr [rsp+0E0h+flProtect], rax; lpNumberOfBytesRead
+0000000140014820  mov     ebx, 0Eh
+0000000140014825  mov     r9d, ebx; nSize
+0000000140014828  lea     r8, [rbp+57h+Buffer]; lpBuffer
+000000014001482C  mov     rdx, r14; lpBaseAddress
+000000014001482F  mov     rcx, rdi; hProcess
+0000000140014832  call    cs:ReadProcessMemory; KERNEL32
+0000000140014838  test    eax, eax
+000000014001483A  jz      loc_1400148DD
+0000000140014840  cmp     [rbp+57h+NumberOfBytesRead], rbx
+0000000140014844  jnz     loc_1400148DD
+000000014001484A  xor     eax, eax
+000000014001484C  mov     [rbp+57h+var_48], rax
+0000000140014850  mov     [rbp+57h+var_40], eax
+0000000140014853  mov     [rbp+57h+var_3C], ax
+0000000140014857  mov     dword ptr [rbp+57h+NumberOfBytesRead], 736F7266h; "frost-pair-tok"
+000000014001485E  mov     dword ptr [rbp+57h+NumberOfBytesRead+4], 61702D74h
+0000000140014865  mov     [rbp+57h+var_78], 742D7269h
+000000014001486C  mov     [rbp+57h+var_74], 6B6Fh
+0000000140014872  mov     rcx, r12
+0000000140014875  nop     word ptr [rax+rax+00000000h]
+0000000140014880  movzx   eax, byte ptr [rbp+rcx+57h+NumberOfBytesRead]
+0000000140014885  mov     byte ptr [rbp+rcx+57h+var_48], al
+0000000140014889  mov     byte ptr [rbp+rcx+57h+NumberOfBytesRead], sil
+000000014001488E  inc     rcx
+0000000140014891  cmp     rcx, rbx
+0000000140014894  jb      short loc_140014880
+0000000140014896  mov     dword ptr [rbp+57h+NumberOfBytesRead], r12d
+000000014001489A  mov     rdx, r12
+000000014001489D  nop     dword ptr [rax]
+00000001400148A0  movzx   eax, byte ptr [rbp+rdx+57h+var_48]
+00000001400148A5  xor     al, byte ptr [rbp+rdx+57h+Buffer]
+00000001400148A9  movzx   ecx, al
+00000001400148AC  mov     eax, dword ptr [rbp+57h+NumberOfBytesRead]
+00000001400148AF  or      ecx, eax
+00000001400148B1  mov     dword ptr [rbp+57h+NumberOfBytesRead], ecx
+00000001400148B4  inc     rdx
+00000001400148B7  cmp     rdx, rbx
+00000001400148BA  jb      short loc_1400148A0
+00000001400148BC  mov     eax, dword ptr [rbp+57h+NumberOfBytesRead]
+00000001400148BF  test    eax, eax
+00000001400148C1  setz    sil
+00000001400148C5  mov     rax, rbx
+00000001400148C8  lea     rcx, [rbp+57h+var_48]
+00000001400148CC  nop     dword ptr [rax+00h]
+00000001400148D0  mov     byte ptr [rcx], 0
+00000001400148D3  lea     rcx, [rcx+1]
+00000001400148D7  sub     rax, 1
+00000001400148DB  jnz     short loc_1400148D0
+00000001400148DD  lea     rax, [rbp+57h+Buffer]
+00000001400148E1  mov     byte ptr [rax], 0
+00000001400148E4  lea     rax, [rax+1]
+00000001400148E8  sub     rbx, 1
+00000001400148EC  jnz     short loc_1400148E1
+00000001400148EE  mov     r9d, 8000h; dwFreeType
+00000001400148F4  xor     r8d, r8d; dwSize
+00000001400148F7  mov     rdx, r15; lpAddress
+00000001400148FA  mov     rcx, rdi; hProcess
+00000001400148FD  call    cs:VirtualFreeEx; KERNEL32
+0000000140014903  mov     r9d, 8000h; dwFreeType
+0000000140014909  xor     r8d, r8d; dwSize
+000000014001490C  mov     rdx, r14; lpAddress
+000000014001490F  mov     rcx, rdi; hProcess
+0000000140014912  call    cs:VirtualFreeEx; KERNEL32
+0000000140014918  lea     rax, aPairingFrostwl_0; "[*] pairing: FROSTWL ok\n"
+000000014001491F  lea     rcx, aPairingFrostwl_1; "[!] pairing: FROSTWL mismatch (module i"...
+0000000140014926  test    sil, sil
+0000000140014929  cmovnz  rcx, rax
+000000014001492D  call    sub_140010020
+0000000140014932  jmp     short loc_140014961
+0000000140014934  mov     r9d, 8000h; dwFreeType
+000000014001493A  xor     r8d, r8d; dwSize
+000000014001493D  mov     rdx, r15; lpAddress
+0000000140014940  mov     rcx, rdi; hProcess
+0000000140014943  call    cs:VirtualFreeEx; KERNEL32
+0000000140014949  mov     rcx, rdi; hProcess
+000000014001494C  mov     r9d, 8000h; dwFreeType
+0000000140014952  xor     r8d, r8d; dwSize
+0000000140014955  mov     rdx, r14; lpAddress
+0000000140014958  call    cs:VirtualFreeEx; KERNEL32
+000000014001495E  xor     sil, sil
+0000000140014961  mov     rax, [rbp+57h+lpBuffer]
+0000000140014965  test    rax, rax
+0000000140014968  jz      short loc_1400149AC
+000000014001496A  mov     rdx, [rbp+57h+var_50]
+000000014001496E  sub     rdx, rax
+0000000140014971  cmp     rdx, 1000h
+0000000140014978  jb      short loc_1400149A4
+000000014001497A  mov     rcx, [rax-8]; Block
+000000014001497E  sub     rax, rcx
+0000000140014981  sub     rax, 8
+0000000140014985  cmp     rax, 1Fh
+0000000140014989  ja      short loc_14001499D
+000000014001498B  add     rdx, 27h ; '''
+000000014001498F  call    j_j_free
+0000000140014994  movzx   eax, sil
+0000000140014998  jmp     loc_14001464D
+000000014001499D  mov     ecx, 5
+00000001400149A2  int     29h; Win8: RtlFailFast(ecx)
+00000001400149A4  mov     rcx, rax; Block
+00000001400149A7  call    j_j_free
+00000001400149AC  movzx   eax, sil
+00000001400149B0  jmp     loc_14001464D
