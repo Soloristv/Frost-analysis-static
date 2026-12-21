@@ -108,7 +108,7 @@ modified.
 | 22:41:57–22:42:01 | Elevated session, Defender real-time/behavior/IOAV off (`Get-MpComputerStatus`: false/false/false), no exclusion added. Replacement DLL redeployed (`pre_sha=639d0964…`, `post_sha=2d521b72…`). Froststrap CLI (`--player --roblox-version version-c1f9d027352b4852 --game-shortcut 123974602339071`) reported `Already up to date`, started Roblox PID `9080` at 22:42:00.012, exit code 0. |
 | 22:42:02–22:42:27 | PID 9080 loaded and joined place `123974602339071` at 22:42:09.324 (job `7b0a3ce3-4eca-48a2-8ffb-ec620c1b8cc8`, server `10.37.9.227`); player log lines show `UgcExperienceController: join: initialized` at 22:42:08.554 and `! Joining game …` at 22:42:09.324. Read-only probes at 22:42:22–22:42:24: PSAPI `K32EnumProcessModulesEx` 98 modules, omitting `RobloxPlayerBeta.dll`; `VirtualQueryEx` shows hidden mapping at `0x7FFFEDA90000` (7 regions, 58,388,480 bytes, `in_module_list:false`); EXE IAT `RobloxPlayerBeta.dll!run` slot resolves to `0x7FFFEDAA1080`. |
 | 22:42:45.623–22:44:15.9 | IDA 9.5 live trace of `staged\FrostInj.exe --pid 9080` (debuggee PID `1268`, live base `0x7FF7D2640000`). Trace `t=0` maps to JSONL creation at 22:42:45.623. `main` hit at `t=3.394`; `RobloxPlayerBeta.exe` lookup at `t=3.448`; 3 `patch_check` hits at `t=4.003`, `4.017`, `4.031` (all mismatches); `module_inject` hit at `t=4.195`; `RobloxPlayerBeta.dll` lookup at `t=4.045`; `kernel32.dll` lookup at `t=4.234`; `Frost-Module.dll` lookup at `t=4.317`; module-loaded output at `t=4.438` (22:42:50.061, base `0x7FFFEC4E0000`); pairing-mismatch output at `t=9.476` (22:42:55.099); attestation-failed at `t=9.514`; injection-failed at `t=9.532`. Loop ended at the 90 s cap (`t=90.223`) because the debuggee was blocked on its message box. |
-| 22:42:52.503–22:43:03.638 | Roblox PID 9080 player log last line at 22:42:52.503 (file last write 22:42:53.246); Crashpad handler logged client session end at 22:43:03.638 with `Will not add to session state`; no minidump, no WER Application Error event. |
+| 22:42:52.503–22:43:03.699 | Roblox PID 9080 player log last line at 22:42:52.503 (file last write 22:42:53.246); Crashpad handler logged session ID at 22:43:03.638 and `Will not add to session state` at 22:43:03.699; no minidump, no WER Application Error event. |
 | 22:46:49 | Cleanup and restore. No Roblox/Frost/IDA/FrostInj/decompiler processes remained; `RobloxPlayerBeta.dll.frost-orig` copied over `RobloxPlayerBeta.dll` (SHA-256 `639d0964…`, 37,858,816 bytes); `.rosemary-prev` unchanged (`2d7dd9c9…`); staging directory `re\dyn\hostrun\staged` removed. Defender was left in the state the operator set (off); the analysis did not re-enable or add exclusions. |
 
 ## What was verified live
@@ -163,7 +163,7 @@ modified.
    | 4 | `[!] %s @ 0x%llX: signature mismatch, skipped\n` | `moduleGateJz`, `0x32B5E26` |
    | 5 | `[*] base 0x%llX, %d patched, %d skipped\n` | `0x7FF60E2E0000`, 0 patched, 3 skipped |
    | 6 | `[!] nothing was patched, the target's own checks are still live\n` | — |
-   | 7 | `[*] module %ls\n` | wide path to staged `Frost-Module.dll` |
+   | 7 | `[*] module %ls\n` | wide path argument (narrow reader captured only leading `C`; injection then loaded staged `Frost-Module.dll`) |
    | 8 | `[*] %s loaded at 0x%llX\n` | `Frost-Module.dll`, `0x7FFFEC4E0000` |
    | 9 | `[!] pairing: FROSTWL mismatch (module is not the one this build pairs with)\n` | — |
    | 10 | `[!] pairing attestation failed - module is not trusted\n` | — |
