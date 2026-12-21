@@ -4,6 +4,8 @@ Build analyzed: `exec-20261220-210157` (Roblox target `version-c1f9d027352b4852`
 Date: 2026-12-20
 Tools: IDA Pro 9.5 (Hex-Rays, headless `idat.exe`), Python 3, capstone (raw disassembly checks), .NET bundle extraction
 
+Dynamic host-run notes: [DYNAMIC_ANALYSIS.md](DYNAMIC_ANALYSIS.md).
+
 These are my working notes from a static analysis of the Frost Roblox executor. I looked at the files that the installer leaves in `%LOCALAPPDATA%\Frost` and at the DLL it puts into the Roblox folder. No binaries are hosted here; the decompiled code, strings and probes in this repository are the evidence behind each claim.
 
 ## Is Frost safe?
