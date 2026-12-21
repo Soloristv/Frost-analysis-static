@@ -18,11 +18,10 @@ The parts that look bad are normal for an executor:
 - **It updates itself from the author's servers.** Setup calls `https://frostauth-avs.pages.dev/verify`, gets a build tag, decryption key and payload, and runs what comes back. `Frost.exe` has its own update channel on `https://api.projectfrost.live`, and a remote killswitch ("Frost has paused attaching for now.").
 - **It exposes Roblox scripting to AI clients.** The built-in MCP server lets an AI client run Luau, read and decompile game scripts, watch remotes, and write files in the exposed workspace.
 
-Using it also breaks Roblox's Terms of Use and can get the account banned.
 
 The account manager is a normal feature, not a risk in itself. Frost saves accounts the user adds into `accounts.dat` ("Frost account vault"), protected with Windows DPAPI for the current user, launches Roblox with them, and refreshes their cookies through Roblox's own `users.roblox.com` and `auth.roblox.com` endpoints. My IDA probe of the vault functions (`probe-accounts.txt`) shows only those Roblox URLs in that flow; I found no code that sends the vault or cookies to Frost's servers. It is still a file of login cookies on disk, so keep it private.
 
-What I did *not* find: no code that reads browser passwords, Discord tokens, crypto wallets, or documents outside Frost's folders. The update signature scheme is real, even if I did not decode the algorithm. I read the decompiler server logic (HTTP surface, headers, batch parser) and the module's pairing, pipe setup and Luau hook layer, but not the Luau decompiler algorithm or every one of the 6,989 module functions. I did not run Frost, and I did not capture its traffic. A partial static review cannot prove the absence of anything.
+**What I did *not* find: no code that reads browser passwords, Discord tokens, crypto wallets, or documents outside Frost's folders. The update signature scheme is real, even if I did not decode the algorithm. I read the decompiler server logic (HTTP surface, headers, batch parser) and the module's pairing, pipe setup and Luau hook layer, but not the Luau decompiler algorithm or every one of the 6,989 module functions. I did not run Frost, and I did not capture its traffic. A partial static review cannot prove the absence of anything.**
 
 My read: treat Frost as a game cheat with the usual cheat risks (account bans, weakened security, anonymous authors, auto-updates). If you use it, do it on an account you can afford to lose. Section 11 covers removal.
 
